@@ -164,7 +164,7 @@ proxies:
     servername: "www.bing.com"
   - name: "🇯🇵【亚洲】日本03丨测试"
     type: "trojan"
-    server: "57.181.38.31"
+    server: "54.250.157.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -172,7 +172,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇯🇵【亚洲】日本04丨测试"
     type: "trojan"
-    server: "57.181.38.31"
+    server: "54.250.157.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

@@ -1,0 +1,1392 @@
+# tgsub generated config
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "zhuhai.uk 🇸🇬新加坡 04"
+    type: "vless"
+    server: "168.144.128.4"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇸🇬新加坡 16"
+    type: "vless"
+    server: "213.35.123.210"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇹🇭泰国 06"
+    type: "socks5"
+    server: "45.201.39.74"
+    port: 62000
+    username: "y2stTQnf"
+    password: "wj2sNvDu"
+  - name: "zhuhai.uk 🇸🇬新加坡 05"
+    type: "vless"
+    server: "103.170.217.60"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇧🇷巴西 02"
+    type: "vless"
+    server: "43.174.195.1"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇸🇬新加坡 12"
+    type: "vless"
+    server: "134.185.87.38"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇭🇰香港 03"
+    type: "vless"
+    server: "122.10.119.252"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇩🇪德国 06"
+    type: "vless"
+    server: "176.124.221.112"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇬🇧英国 12"
+    type: "ss"
+    server: "144.24.224.112"
+    port: 61312
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "vQW1D4AFQOA5o7ii/2LHvvIdcyab7BlOg41DOz8fHOI="
+    udp: true
+  - name: "zhuhai.uk 🇨🇳中国"
+    type: "vmess"
+    server: "dp8yk.xiaoyan.io"
+    port: 16616
+    uuid: "904f0569-8695-466f-97cf-0de2face1b46"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com"
+  - name: "zhuhai.uk 🇰🇷韩国 03"
+    type: "vless"
+    server: "123.111.169.70"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇸🇬新加坡 13"
+    type: "vless"
+    server: "140.245.114.190"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇨🇦加拿大 03"
+    type: "vless"
+    server: "104.26.14.111"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇪🇸西班牙 13"
+    type: "vless"
+    server: "89.128.206.51"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇺🇸美国 01"
+    type: "vless"
+    server: "104.16.152.143"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇹🇭泰国 10"
+    type: "vless"
+    server: "103.107.53.42"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇸🇬新加坡 06"
+    type: "vless"
+    server: "139.180.144.145"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇦🇹奥地利"
+    type: "vless"
+    server: "159.195.249.188"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇹🇭泰国 09"
+    type: "vless"
+    server: "103.114.203.189"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇨🇭瑞士 02"
+    type: "vless"
+    server: "83.228.193.229"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇩🇪德国 08"
+    type: "vless"
+    server: "88.99.92.84"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇨🇦加拿大 05"
+    type: "vless"
+    server: "104.17.125.98"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇬🇧英国 03"
+    type: "socks5"
+    server: "82.47.154.48"
+    port: 42000
+    username: "userMGEj"
+    password: "KsySvCAP"
+  - name: "zhuhai.uk 🇷🇺俄罗斯"
+    type: "vless"
+    server: "45.90.46.160"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇺🇸美国 06"
+    type: "ss"
+    server: "137.131.48.233"
+    port: 50356
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "a3PPcJa65qkdjt0mH9YBf5j1uAwMP21kNWRPTlI4nFc="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 08"
+    type: "ss"
+    server: "137.131.48.233"
+    port: 50356
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "a3PPcJa65qkdjt0mH9YBf5j1uAwMP21kNWRPTlI4nFc="
+    udp: true
+  - name: "zhuhai.uk 🇮🇱以色列 01"
+    type: "socks5"
+    server: "109.66.136.194"
+    port: 62000
+    username: "r3ZzP8WW"
+    password: "zdnivBaI"
+  - name: "zhuhai.uk 🇬🇧英国 09"
+    type: "ss"
+    server: "134.65.60.109"
+    port: 61312
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "qQiY6ohAB0nZSQtGK8ScY+jaTeJgYxsdERHW0vrXxnY="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 17"
+    type: "ss"
+    server: "137.131.48.233"
+    port: 50356
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "a3PPcJa65qkdjt0mH9YBf5j1uAwMP21kNWRPTlI4nFc="
+    udp: true
+  - name: "zhuhai.uk 🇸🇬新加坡 10"
+    type: "vless"
+    server: "168.138.176.180"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇮🇱以色列 02"
+    type: "socks5"
+    server: "109.66.136.194"
+    port: 62000
+    username: "r3ZzP8WW"
+    password: "zdnivBaI"
+  - name: "zhuhai.uk 🇹🇭泰国 11"
+    type: "vless"
+    server: "103.114.201.154"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇹🇭泰国 04"
+    type: "socks5"
+    server: "87.81.70.159"
+    port: 42000
+    username: "user2523"
+    password: "Ksnervw2"
+  - name: "zhuhai.uk 🇺🇦乌克兰"
+    type: "vless"
+    server: "213.111.148.137"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇩🇪德国 02"
+    type: "ss"
+    server: "92.5.70.180"
+    port: 59924
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "T/JBl9+ncYroIbDdDv16t8J6DqXsIAe0GbzWo6iDdhI="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 01"
+    type: "vless"
+    server: "www.visa.com.hk"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇺🇸美国 03"
+    type: "vless"
+    server: "192.220.13.168"
+    port: 443
+    uuid: "1a21796e-49d4-4e01-8abf-c0d25a12c492"
+    udp: true
+    tls: true
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "zRg53DF3cybEnltwJQoKzR9AtwfzmbneSImpaJeQS3I"
+      short-id: "9873b6a3"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇳🇱荷兰 01"
+    type: "ss"
+    server: "158.178.157.15"
+    port: 45819
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "Lqb/eLDa4LnfF6j965FkZEXTWkH65B083ivjy0xFpiI="
+    udp: true
+  - name: "zhuhai.uk 🇸🇬新加坡 15"
+    type: "vless"
+    server: "152.42.235.119"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇨🇦加拿大 02"
+    type: "vless"
+    server: "172.66.0.118"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇵🇱波兰 02"
+    type: "vless"
+    server: "78.17.173.67"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇺🇸美国 15"
+    type: "socks5"
+    server: "23.230.200.176"
+    port: 62000
+    username: "u1f0cijj"
+    password: "ppyefe3k"
+  - name: "zhuhai.uk 🇺🇸美国 10"
+    type: "socks5"
+    server: "23.230.200.176"
+    port: 62000
+    username: "u1f0cijj"
+    password: "ppyefe3k"
+  - name: "zhuhai.uk 🇩🇪德国 09"
+    type: "vless"
+    server: "165.245.214.113"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇺🇸美国 19"
+    type: "ss"
+    server: "161.153.38.61"
+    port: 50356
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "EP/0kIjk18c43tfkqeJqdVQm8lGArteYkhhwgBJ3q70="
+    udp: true
+  - name: "zhuhai.uk 🇨🇭瑞士 01"
+    type: "vmess"
+    server: "179.43.140.24"
+    port: 42831
+    uuid: "a925a98c-ad7a-40c6-9fdf-130a1de69416"
+    alterId: 0
+    cipher: "auto"
+  - name: "zhuhai.uk 🇯🇵日本 02"
+    type: "vless"
+    server: "168.93.214.71"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇨🇾塞浦路斯"
+    type: "vless"
+    server: "213.111.177.107"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇳🇱荷兰 02"
+    type: "vless"
+    server: "161.35.154.135"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇱🇻拉脱维亚"
+    type: "vless"
+    server: "91.197.2.220"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇯🇵日本 01"
+    type: "vless"
+    server: "84.247.155.106"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇩🇪德国 04"
+    type: "vless"
+    server: "64.226.95.244"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇮🇹意大利 10"
+    type: "vless"
+    server: "45.147.250.39"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇹🇷土耳其 02"
+    type: "vless"
+    server: "213.142.156.246"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇲🇾马来西亚 03"
+    type: "vless"
+    server: "136.0.254.132"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇹🇭泰国 03"
+    type: "socks5"
+    server: "104.234.70.136"
+    port: 42000
+    username: "rnt2L4XO"
+    password: "KT5hiU8o"
+  - name: "zhuhai.uk 🇩🇪德国 03"
+    type: "vless"
+    server: "161.35.221.240"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇯🇵日本 03"
+    type: "vless"
+    server: "5.104.86.1"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇹🇷土耳其 01"
+    type: "vless"
+    server: "155.103.71.111"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇹🇭泰国 08"
+    type: "vless"
+    server: "101.108.49.121"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇺🇸美国 22"
+    type: "vless"
+    server: "141.98.41.28"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇩🇴多米尼加"
+    type: "vless"
+    server: "181.36.229.212"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇨🇦加拿大 01"
+    type: "vless"
+    server: "147.182.158.54"
+    port: 2083
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇫🇮芬兰"
+    type: "vless"
+    server: "37.140.243.173"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇯🇵日本 04"
+    type: "vless"
+    server: "5.104.83.202"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇮🇹意大利 02"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇩🇪德国 05"
+    type: "vless"
+    server: "165.22.28.246"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇪🇸西班牙 07"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇳🇱荷兰 03"
+    type: "vless"
+    server: "188.164.248.143"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇩🇪德国 07"
+    type: "vless"
+    server: "161.35.65.208"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇸🇬新加坡 01"
+    type: "vless"
+    server: "www.visa.com.hk"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇺🇸美国 25"
+    type: "vless"
+    server: "157.230.186.51"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇩🇪德国 10"
+    type: "vless"
+    server: "82.165.143.244"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇨🇦加拿大 04"
+    type: "vless"
+    server: "172.67.67.89"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇰🇷韩国 04"
+    type: "vless"
+    server: "130.94.29.155"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇪🇸西班牙 09"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇧🇷巴西 01"
+    type: "socks5"
+    server: "191.7.129.133"
+    port: 62000
+    username: "uwrgfkwg"
+    password: "0mvrt5jb"
+  - name: "zhuhai.uk 🇮🇹意大利 06"
+    type: "ss"
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇰🇷韩国 05"
+    type: "vless"
+    server: "152.67.210.234"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇺🇸美国 24"
+    type: "vless"
+    server: "191.222.247.89"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇪🇸西班牙 06"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇸🇬新加坡 14"
+    type: "vless"
+    server: "143.198.212.193"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇮🇳印度"
+    type: "vless"
+    server: "5.253.30.228"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇺🇸美国 05"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 04"
+    type: "ss"
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇦🇷阿根廷"
+    type: "vless"
+    server: "131.255.6.88"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇮🇹意大利 08"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇸🇬新加坡 09"
+    type: "vless"
+    server: "159.223.95.46"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇮🇪爱尔兰"
+    type: "vless"
+    server: "23.94.67.209"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇨🇦加拿大 08"
+    type: "vless"
+    server: "bestcf.030101.xyz"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇺🇸美国 23"
+    type: "vless"
+    server: "23.165.105.160"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇰🇷韩国 02"
+    type: "vless"
+    server: "64.176.230.50"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇩🇪德国 11"
+    type: "vless"
+    server: "92.118.8.248"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇪🇸西班牙 10"
+    type: "ss"
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 02"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇸🇬新加坡 08"
+    type: "vless"
+    server: "139.180.154.75"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇪🇸西班牙 08"
+    type: "ss"
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇩印度尼西亚"
+    type: "vless"
+    server: "43.229.254.71"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "it-mil.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "it-mil.862400.xyz"
+  - name: "zhuhai.uk 🇮🇹意大利 07"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 05"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 03"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 02"
+    type: "vless"
+    server: "104.16.152.143"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇺🇸美国 07"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 09"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 03"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 04"
+    type: "vless"
+    server: "162.35.101.177"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "0592efg.us8.h1clayd.click"
+    reality-opts:
+      public-key: "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk"
+      short-id: "bd8f712209a9c283"
+    client-fingerprint: "edge"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "99f2107b03f8"
+  - name: "zhuhai.uk 🇪🇸西班牙 05"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇫🇷法国 01"
+    type: "socks5"
+    server: "144.56.22.78"
+    port: 42000
+    username: "L8wP3kQx"
+    password: "Zn5mR7vA"
+  - name: "zhuhai.uk 🇪🇸西班牙 11"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇹🇭泰国 05"
+    type: "socks5"
+    server: "168.222.8.66"
+    port: 42000
+    username: "JPjarpW3"
+    password: "ao3W5ZML"
+  - name: "zhuhai.uk 🇮🇹意大利 04"
+    type: "socks5"
+    server: "69.16.157.244"
+    port: 1080
+    username: "ufCobhydz4Wd"
+    password: "JdFlrZhqHP"
+  - name: "zhuhai.uk 🇸🇬新加坡 07"
+    type: "vless"
+    server: "185.115.207.58"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇨🇦加拿大 06"
+    type: "vless"
+    server: "104.16.240.177"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇨🇦加拿大 07"
+    type: "vless"
+    server: "104.19.34.37"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+  - name: "zhuhai.uk 🇸🇬新加坡 11"
+    type: "vless"
+    server: "143.198.89.118"
+    port: 443
+    uuid: "9be9e1e4-d1fc-4423-b22d-cd07a4381acb"
+    udp: true
+    tls: true
+    servername: "cj1-e06.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560"
+      headers:
+        Host: "cj1-e06.pages.dev"
+  - name: "zhuhai.uk 🇺🇸美国 26"
+    type: "vless"
+    server: "141.98.41.109"
+    port: 443
+    uuid: "f520bd45-8e26-4a23-a227-2f91acb67928"
+    udp: true
+    tls: true
+    servername: "ap-south.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "ap-south.862400.xyz"
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+      - "zhuhai.uk 🇸🇬新加坡 04"
+      - "zhuhai.uk 🇸🇬新加坡 16"
+      - "zhuhai.uk 🇹🇭泰国 06"
+      - "zhuhai.uk 🇸🇬新加坡 05"
+      - "zhuhai.uk 🇧🇷巴西 02"
+      - "zhuhai.uk 🇸🇬新加坡 12"
+      - "zhuhai.uk 🇭🇰香港 03"
+      - "zhuhai.uk 🇩🇪德国 06"
+      - "zhuhai.uk 🇬🇧英国 12"
+      - "zhuhai.uk 🇨🇳中国"
+      - "zhuhai.uk 🇰🇷韩国 03"
+      - "zhuhai.uk 🇸🇬新加坡 13"
+      - "zhuhai.uk 🇨🇦加拿大 03"
+      - "zhuhai.uk 🇪🇸西班牙 13"
+      - "zhuhai.uk 🇺🇸美国 01"
+      - "zhuhai.uk 🇹🇭泰国 10"
+      - "zhuhai.uk 🇸🇬新加坡 06"
+      - "zhuhai.uk 🇦🇹奥地利"
+      - "zhuhai.uk 🇹🇭泰国 09"
+      - "zhuhai.uk 🇨🇭瑞士 02"
+      - "zhuhai.uk 🇩🇪德国 08"
+      - "zhuhai.uk 🇨🇦加拿大 05"
+      - "zhuhai.uk 🇬🇧英国 03"
+      - "zhuhai.uk 🇷🇺俄罗斯"
+      - "zhuhai.uk 🇺🇸美国 06"
+      - "zhuhai.uk 🇺🇸美国 08"
+      - "zhuhai.uk 🇮🇱以色列 01"
+      - "zhuhai.uk 🇬🇧英国 09"
+      - "zhuhai.uk 🇺🇸美国 17"
+      - "zhuhai.uk 🇸🇬新加坡 10"
+      - "zhuhai.uk 🇮🇱以色列 02"
+      - "zhuhai.uk 🇹🇭泰国 11"
+      - "zhuhai.uk 🇹🇭泰国 04"
+      - "zhuhai.uk 🇺🇦乌克兰"
+      - "zhuhai.uk 🇩🇪德国 02"
+      - "zhuhai.uk 🇮🇹意大利 01"
+      - "zhuhai.uk 🇺🇸美国 03"
+      - "zhuhai.uk 🇳🇱荷兰 01"
+      - "zhuhai.uk 🇸🇬新加坡 15"
+      - "zhuhai.uk 🇨🇦加拿大 02"
+      - "zhuhai.uk 🇵🇱波兰 02"
+      - "zhuhai.uk 🇺🇸美国 15"
+      - "zhuhai.uk 🇺🇸美国 10"
+      - "zhuhai.uk 🇩🇪德国 09"
+      - "zhuhai.uk 🇺🇸美国 19"
+      - "zhuhai.uk 🇨🇭瑞士 01"
+      - "zhuhai.uk 🇯🇵日本 02"
+      - "zhuhai.uk 🇨🇾塞浦路斯"
+      - "zhuhai.uk 🇳🇱荷兰 02"
+      - "zhuhai.uk 🇱🇻拉脱维亚"
+      - "zhuhai.uk 🇯🇵日本 01"
+      - "zhuhai.uk 🇩🇪德国 04"
+      - "zhuhai.uk 🇮🇹意大利 10"
+      - "zhuhai.uk 🇹🇷土耳其 02"
+      - "zhuhai.uk 🇲🇾马来西亚 03"
+      - "zhuhai.uk 🇹🇭泰国 03"
+      - "zhuhai.uk 🇩🇪德国 03"
+      - "zhuhai.uk 🇯🇵日本 03"
+      - "zhuhai.uk 🇹🇷土耳其 01"
+      - "zhuhai.uk 🇹🇭泰国 08"
+      - "zhuhai.uk 🇺🇸美国 22"
+      - "zhuhai.uk 🇩🇴多米尼加"
+      - "zhuhai.uk 🇨🇦加拿大 01"
+      - "zhuhai.uk 🇫🇮芬兰"
+      - "zhuhai.uk 🇯🇵日本 04"
+      - "zhuhai.uk 🇮🇹意大利 02"
+      - "zhuhai.uk 🇩🇪德国 05"
+      - "zhuhai.uk 🇪🇸西班牙 07"
+      - "zhuhai.uk 🇳🇱荷兰 03"
+      - "zhuhai.uk 🇩🇪德国 07"
+      - "zhuhai.uk 🇸🇬新加坡 01"
+      - "zhuhai.uk 🇺🇸美国 25"
+      - "zhuhai.uk 🇩🇪德国 10"
+      - "zhuhai.uk 🇨🇦加拿大 04"
+      - "zhuhai.uk 🇰🇷韩国 04"
+      - "zhuhai.uk 🇪🇸西班牙 09"
+      - "zhuhai.uk 🇧🇷巴西 01"
+      - "zhuhai.uk 🇮🇹意大利 06"
+      - "zhuhai.uk 🇰🇷韩国 05"
+      - "zhuhai.uk 🇺🇸美国 24"
+      - "zhuhai.uk 🇪🇸西班牙 06"
+      - "zhuhai.uk 🇸🇬新加坡 14"
+      - "zhuhai.uk 🇮🇳印度"
+      - "zhuhai.uk 🇺🇸美国 05"
+      - "zhuhai.uk 🇪🇸西班牙 04"
+      - "zhuhai.uk 🇦🇷阿根廷"
+      - "zhuhai.uk 🇮🇹意大利 08"
+      - "zhuhai.uk 🇸🇬新加坡 09"
+      - "zhuhai.uk 🇮🇪爱尔兰"
+      - "zhuhai.uk 🇨🇦加拿大 08"
+      - "zhuhai.uk 🇺🇸美国 23"
+      - "zhuhai.uk 🇰🇷韩国 02"
+      - "zhuhai.uk 🇩🇪德国 11"
+      - "zhuhai.uk 🇪🇸西班牙 10"
+      - "zhuhai.uk 🇪🇸西班牙 02"
+      - "zhuhai.uk 🇸🇬新加坡 08"
+      - "zhuhai.uk 🇪🇸西班牙 08"
+      - "zhuhai.uk 🇮🇩印度尼西亚"
+      - "zhuhai.uk 🇮🇹意大利 07"
+      - "zhuhai.uk 🇮🇹意大利 05"
+      - "zhuhai.uk 🇪🇸西班牙 03"
+      - "zhuhai.uk 🇺🇸美国 02"
+      - "zhuhai.uk 🇺🇸美国 07"
+      - "zhuhai.uk 🇮🇹意大利 09"
+      - "zhuhai.uk 🇮🇹意大利 03"
+      - "zhuhai.uk 🇺🇸美国 04"
+      - "zhuhai.uk 🇪🇸西班牙 05"
+      - "zhuhai.uk 🇫🇷法国 01"
+      - "zhuhai.uk 🇪🇸西班牙 11"
+      - "zhuhai.uk 🇹🇭泰国 05"
+      - "zhuhai.uk 🇮🇹意大利 04"
+      - "zhuhai.uk 🇸🇬新加坡 07"
+      - "zhuhai.uk 🇨🇦加拿大 06"
+      - "zhuhai.uk 🇨🇦加拿大 07"
+      - "zhuhai.uk 🇸🇬新加坡 11"
+      - "zhuhai.uk 🇺🇸美国 26"
+
+rules:
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

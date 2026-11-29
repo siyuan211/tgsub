@@ -1,0 +1,2307 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#090a09">
+<meta name="description" content="公开节点订阅索引：来源订阅、合并订阅与节点目录。">
+<title>节点订阅 · dns68</title>
+<style>
+  :root{
+    --bg:#090a09;
+    --surface:#0f1110;
+    --surface-2:#0c0e0d;
+    --surface-3:#141714;
+    --line:#282c28;
+    --line-soft:#1c201c;
+    --line-strong:#3a3f39;
+    --text:#eceae2;
+    --text-strong:#f7f5ed;
+    --muted:#9a9e96;
+    --faint:#70756d;
+    --accent:#d7c59b;
+    --accent-soft:#a99670;
+    --paper:#e7e2d3;
+    --paper-hover:#f2eddf;
+    --ok:#93bda1;
+    --ok-bg:#121a15;
+    --ok-line:#2a3b30;
+    --warn:#c9ad74;
+    --warn-bg:#1b1811;
+    --warn-line:#3b3220;
+    --slow:#d0936d;
+    --slow-bg:#1c1511;
+    --slow-line:#422d22;
+    --bad:#ca8581;
+    --bad-bg:#1e1414;
+    --bad-line:#442827;
+    --wait:#989d96;
+    --wait-bg:#171a17;
+    --wait-line:#30352f;
+    --radius:4px;
+    --font-ui:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    --font-mono:"Cascadia Mono","SFMono-Regular","Roboto Mono",Consolas,"Liberation Mono",monospace;
+    --font-display:"Iowan Old Style","Palatino Linotype","Book Antiqua",Georgia,"Times New Roman",serif;
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    min-width:320px;
+    color:var(--text);
+    background-color:var(--bg);
+    background-image:
+      linear-gradient(rgba(236,234,226,.022) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(236,234,226,.022) 1px,transparent 1px);
+    background-size:88px 88px;
+    background-position:center top;
+    font:14px/1.65 var(--font-ui);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0 0 auto;
+    height:1px;
+    background:rgba(236,234,226,.18);
+    z-index:60;
+    pointer-events:none;
+  }
+  ::selection{background:#413a2b;color:#fffdf6}
+  a{color:inherit;text-decoration:none}
+  button,input,select{font:inherit}
+  button{cursor:pointer}
+  button:disabled{cursor:wait}
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:2px solid var(--accent);
+    outline-offset:3px;
+  }
+  .shell{
+    width:100%;
+    max-width:1240px;
+    margin-inline:auto;
+    padding-inline:32px;
+  }
+  .sr-only{
+    position:absolute!important;
+    width:1px!important;
+    height:1px!important;
+    padding:0!important;
+    margin:-1px!important;
+    overflow:hidden!important;
+    clip:rect(0,0,0,0)!important;
+    white-space:nowrap!important;
+    border:0!important;
+  }
+  .mono,
+  .mono-label,
+  .section-index,
+  .metric-label em,
+  .tab,
+  .pill,
+  .lat,
+  .cc,
+  .tiny,
+  .pager,
+  .status-card-foot,
+  .export-kicker,
+  .profile-code,
+  .data-caption,
+  .endpoints{
+    font-family:var(--font-mono);
+  }
+
+  /* Header */
+  .site-header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    border-bottom:1px solid var(--line-soft);
+    background:rgba(9,10,9,.94);
+    -webkit-backdrop-filter:blur(14px);
+    backdrop-filter:blur(14px);
+  }
+  .header-inner{
+    min-height:70px;
+    display:flex;
+    align-items:center;
+    gap:30px;
+  }
+  .brand{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    min-width:max-content;
+  }
+  .brand-mark{
+    width:34px;
+    height:34px;
+    display:grid;
+    place-items:center;
+    border:1px solid var(--line-strong);
+    background:var(--surface-2);
+    color:var(--accent);
+  }
+  .brand-mark svg{
+    width:20px;
+    height:20px;
+    display:block;
+  }
+  .brand-copy{
+    display:grid;
+    line-height:1;
+    gap:7px;
+  }
+  .brand-copy strong{
+    color:var(--text-strong);
+    font:600 12px/1 var(--font-mono);
+    letter-spacing:.16em;
+    text-transform:uppercase;
+  }
+  .brand-copy small{
+    color:var(--faint);
+    font:500 8.5px/1 var(--font-mono);
+    letter-spacing:.14em;
+    text-transform:uppercase;
+  }
+  .site-nav{
+    display:flex;
+    align-items:center;
+    gap:24px;
+    margin-left:auto;
+  }
+  .site-nav a{
+    position:relative;
+    color:var(--muted);
+    font-size:12px;
+    letter-spacing:.02em;
+    transition:color .16s ease;
+  }
+  .site-nav a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    right:100%;
+    bottom:-8px;
+    height:1px;
+    background:var(--accent);
+    transition:right .16s ease;
+  }
+  .site-nav a:hover{color:var(--text-strong)}
+  .site-nav a:hover::after{right:0}
+  .header-live{
+    min-width:max-content;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-left:4px;
+    padding-left:20px;
+    border-left:1px solid var(--line);
+    color:var(--muted);
+    font:10px/1 var(--font-mono);
+    letter-spacing:.06em;
+    text-transform:uppercase;
+  }
+  .live-dot{
+    width:5px;
+    height:5px;
+    flex:none;
+    border-radius:50%;
+    background:var(--ok);
+    box-shadow:0 0 0 3px rgba(147,189,161,.08);
+  }
+
+  /* Hero */
+  .hero{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 430px;
+    gap:72px;
+    align-items:stretch;
+    padding:72px 0 26px;
+  }
+  .hero-copy{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-width:0;
+  }
+  .eyebrow{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:23px;
+    color:var(--faint);
+    font:10px/1 var(--font-mono);
+    letter-spacing:.14em;
+    text-transform:uppercase;
+  }
+  .eyebrow::before{
+    content:"";
+    width:34px;
+    height:1px;
+    background:var(--accent-soft);
+  }
+  h1{
+    margin:0;
+    color:var(--text-strong);
+    font-size:clamp(54px,6.2vw,82px);
+    line-height:1.02;
+    font-weight:620;
+    letter-spacing:-.055em;
+  }
+  .hero-lede{
+    max-width:600px;
+    margin:24px 0 0;
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.9;
+  }
+  .hero-lede strong{
+    color:#d4d2c9;
+    font-weight:500;
+  }
+  .hero-meta{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:10px 18px;
+    margin-top:30px;
+    color:var(--faint);
+    font:10px/1.5 var(--font-mono);
+    letter-spacing:.04em;
+    text-transform:uppercase;
+  }
+  .hero-meta span{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+  }
+  .hero-meta span + span::before{
+    content:"/";
+    color:#3f443e;
+    margin-right:10px;
+  }
+  .hero-meta b{
+    color:#c9c7bd;
+    font-weight:500;
+  }
+  .status-card{
+    position:relative;
+    display:flex;
+    flex-direction:column;
+    min-width:0;
+    padding:24px;
+    border:1px solid var(--line);
+    background:var(--surface);
+  }
+  .status-card::before,
+  .status-card::after{
+    content:"";
+    position:absolute;
+    width:13px;
+    height:13px;
+    pointer-events:none;
+  }
+  .status-card::before{
+    top:-1px;
+    left:-1px;
+    border-top:1px solid var(--accent);
+    border-left:1px solid var(--accent);
+  }
+  .status-card::after{
+    right:-1px;
+    bottom:-1px;
+    border-right:1px solid var(--accent);
+    border-bottom:1px solid var(--accent);
+  }
+  .status-card-head{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:18px;
+    padding-bottom:18px;
+    border-bottom:1px solid var(--line-soft);
+  }
+  .status-card-head p{
+    margin:0;
+    display:grid;
+    gap:6px;
+  }
+  .mono-label{
+    color:var(--faint);
+    font-size:9px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+  }
+  .status-card-head strong{
+    color:#d8d6cd;
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.04em;
+  }
+  .live-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    color:var(--ok);
+    font:9px/1 var(--font-mono);
+    letter-spacing:.12em;
+  }
+  .hero-number-wrap{
+    display:flex;
+    align-items:flex-end;
+    gap:13px;
+    padding:27px 0 4px;
+    min-width:0;
+  }
+  .hero-number{
+    display:block;
+    min-width:0;
+    color:var(--text-strong);
+    font:500 clamp(64px,6.5vw,92px)/.88 var(--font-display);
+    letter-spacing:-.055em;
+    font-variant-numeric:tabular-nums;
+    overflow-wrap:anywhere;
+  }
+  .hero-unit{
+    flex:none;
+    padding-bottom:7px;
+    color:var(--faint);
+    font:10px/1.25 var(--font-ui);
+    letter-spacing:.08em;
+  }
+  .hero-unit small{
+    color:var(--muted);
+    font-size:11px;
+    letter-spacing:.14em;
+  }
+  .status-caption{
+    margin:9px 0 22px;
+    color:var(--faint);
+    font-size:11px;
+  }
+  .status-facts{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-top:auto;
+    padding-top:19px;
+    border-top:1px solid var(--line-soft);
+  }
+  .fact{
+    min-width:0;
+  }
+  .fact-label{
+    display:block;
+    margin-bottom:9px;
+    color:var(--faint);
+    font-size:10px;
+    letter-spacing:.08em;
+  }
+  .fact strong{
+    display:block;
+    color:#dddcd4;
+    font:500 20px/1.1 var(--font-mono);
+    font-variant-numeric:tabular-nums;
+    overflow-wrap:anywhere;
+  }
+  .fact strong em{
+    color:var(--faint);
+    font-size:.72em;
+    font-style:normal;
+    font-weight:400;
+  }
+  .fact-time{
+    font-size:15px!important;
+    line-height:1.45!important;
+  }
+  .fact-sub{
+    display:block;
+    margin-top:8px;
+    color:var(--faint);
+    font-size:10px;
+  }
+  .source-meter{
+    position:relative;
+    height:2px;
+    margin-top:12px;
+    background:#272b26;
+    overflow:hidden;
+  }
+  .source-meter i{
+    display:block;
+    width:0;
+    height:100%;
+    background:var(--ok);
+    transition:width .45s ease;
+  }
+  .status-card-foot{
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    margin-top:19px;
+    padding-top:13px;
+    border-top:1px solid var(--line-soft);
+    color:var(--faint);
+    font-size:8.5px;
+    letter-spacing:.09em;
+    text-transform:uppercase;
+  }
+  .status-card-foot strong{
+    color:var(--muted);
+    font-weight:500;
+  }
+
+  /* Metrics */
+  .metric-rail{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    border-block:1px solid var(--line);
+    margin-top:25px;
+  }
+  .metric{
+    position:relative;
+    min-width:0;
+    padding:20px 22px 18px;
+  }
+  .metric + .metric{border-left:1px solid var(--line)}
+  .metric-label{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    color:var(--muted);
+    font-size:11px;
+  }
+  .metric-label em{
+    color:#5f655e;
+    font-size:8px;
+    font-style:normal;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+  }
+  .metric strong{
+    display:block;
+    margin-top:8px;
+    color:#dddcd4;
+    font:500 28px/1 var(--font-display);
+    letter-spacing:-.025em;
+    font-variant-numeric:tabular-nums;
+  }
+
+  /* Sections */
+  .section{
+    margin-top:70px;
+    scroll-margin-top:96px;
+  }
+  .section-head{
+    display:grid;
+    grid-template-columns:50px minmax(0,1fr) minmax(250px,390px);
+    align-items:end;
+    gap:22px;
+    padding-bottom:18px;
+    border-bottom:1px solid var(--line);
+  }
+  .section-index{
+    align-self:start;
+    padding-top:5px;
+    color:var(--accent-soft);
+    font-size:9px;
+    letter-spacing:.09em;
+  }
+  .section-title{
+    min-width:0;
+  }
+  .kicker{
+    display:block;
+    margin-bottom:8px;
+    color:var(--faint);
+    font:9px/1 var(--font-mono);
+    letter-spacing:.13em;
+    text-transform:uppercase;
+  }
+  .section-title h2{
+    margin:0;
+    color:var(--text-strong);
+    font-size:30px;
+    line-height:1.1;
+    font-weight:600;
+    letter-spacing:-.035em;
+  }
+  .section-note{
+    justify-self:end;
+    max-width:390px;
+    margin:0 0 1px;
+    color:var(--faint);
+    font-size:11.5px;
+    line-height:1.75;
+    text-align:right;
+  }
+
+  /* Merged subscription */
+  .merge-board{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) 318px;
+    margin-top:20px;
+    border:1px solid var(--line);
+    background:var(--surface);
+  }
+  .merge-main{
+    min-width:0;
+    padding:26px;
+  }
+  .merge-topline{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    margin-bottom:15px;
+    color:var(--faint);
+    font-size:10px;
+    letter-spacing:.05em;
+  }
+  .merge-topline span:first-child{
+    color:#b3b5ad;
+    font:9px/1 var(--font-mono);
+    letter-spacing:.1em;
+    text-transform:uppercase;
+  }
+  .tabs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:5px;
+  }
+  .tab{
+    min-height:34px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 13px;
+    border:1px solid transparent;
+    background:transparent;
+    color:var(--muted);
+    font-size:10.5px;
+    letter-spacing:.02em;
+    transition:color .15s ease,border-color .15s ease,background .15s ease;
+  }
+  .tab:hover{
+    color:var(--text);
+    border-color:var(--line);
+  }
+  .tab.on{
+    color:var(--text-strong);
+    border-color:var(--line-strong);
+    background:var(--surface-3);
+    box-shadow:inset 0 -1px var(--accent);
+  }
+  .subscribe-row{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto;
+    margin-top:21px;
+    border:1px solid var(--line-strong);
+    background:#090b0a;
+  }
+  .url-line{
+    min-width:0;
+    min-height:58px;
+    display:flex;
+    align-items:center;
+    gap:13px;
+    padding:0 17px;
+  }
+  .url-prefix{
+    flex:none;
+    padding:3px 5px;
+    border:1px solid #343931;
+    color:#787e74;
+    font:8px/1 var(--font-mono);
+    letter-spacing:.08em;
+  }
+  .url-line code{
+    min-width:0;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    color:#d7d5cc;
+    font:12.5px/1.4 var(--font-mono);
+  }
+  .primary-btn{
+    min-width:155px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:9px;
+    padding:0 20px;
+    border:0;
+    border-left:1px solid #d6d1c2;
+    background:var(--paper);
+    color:#111310;
+    font-size:12px;
+    font-weight:600;
+    transition:background .15s ease,color .15s ease;
+  }
+  .primary-btn:hover{background:var(--paper-hover)}
+  .primary-btn:active{background:#ded8c7}
+  .primary-btn svg{
+    width:14px;
+    height:14px;
+    flex:none;
+  }
+  .merge-help{
+    margin:13px 0 0;
+    color:var(--faint);
+    font-size:10.5px;
+    line-height:1.7;
+  }
+  .merge-help b{
+    color:var(--muted);
+    font-weight:500;
+  }
+  .export-panel{
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    padding:25px;
+    border-left:1px solid var(--line);
+    background:var(--surface-2);
+  }
+  .export-kicker{
+    color:var(--accent-soft);
+    font-size:8.5px;
+    letter-spacing:.13em;
+    text-transform:uppercase;
+  }
+  .export-panel dl{
+    display:grid;
+    gap:0;
+    margin:17px 0 0;
+  }
+  .profile-row{
+    display:grid;
+    grid-template-columns:72px minmax(0,1fr);
+    gap:12px;
+    align-items:start;
+    padding:12px 0;
+    border-top:1px solid var(--line-soft);
+  }
+  .profile-row dt{
+    color:var(--faint);
+    font-size:10px;
+  }
+  .profile-row dd{
+    min-width:0;
+    margin:0;
+    color:#d2d1c8;
+    font-size:11.5px;
+    line-height:1.6;
+    text-align:right;
+    overflow-wrap:anywhere;
+  }
+  .profile-row dd.emphasis{
+    color:var(--text-strong);
+    font:500 16px/1.4 var(--font-mono);
+    font-variant-numeric:tabular-nums;
+  }
+  .profile-clients{
+    padding-bottom:3px;
+  }
+  .profile-code{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    margin-top:auto;
+    padding-top:15px;
+    color:#666c64;
+    font-size:8px;
+    letter-spacing:.08em;
+    text-transform:uppercase;
+  }
+  .profile-code strong{
+    color:#8b9188;
+    font-weight:500;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+  }
+
+  /* Shared data surfaces */
+  .data-surface{
+    margin-top:20px;
+    border:1px solid var(--line);
+    background:var(--surface);
+  }
+  .data-caption{
+    min-height:43px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding:0 20px;
+    border-bottom:1px solid var(--line-soft);
+    color:#747a71;
+    font-size:8.5px;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+  }
+  .data-caption strong{
+    color:var(--ok);
+    font-size:8.5px;
+    font-weight:500;
+    letter-spacing:.07em;
+  }
+  .data-note{
+    display:flex;
+    align-items:flex-start;
+    gap:9px;
+    margin:0;
+    padding:14px 20px;
+    border-top:1px solid var(--line-soft);
+    color:var(--faint);
+    font-size:10.5px;
+    line-height:1.7;
+  }
+  .data-note::before{
+    content:"";
+    width:12px;
+    height:1px;
+    flex:none;
+    margin-top:8px;
+    background:var(--accent-soft);
+  }
+  .tiny{
+    min-height:29px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 9px;
+    border:1px solid #30352f;
+    background:#151815;
+    color:#a5aaa1;
+    font-size:9.5px;
+    line-height:1;
+    white-space:nowrap;
+    transition:border-color .15s ease,color .15s ease,background .15s ease;
+  }
+  button.tiny:hover,
+  a.tiny:hover{
+    border-color:#50564d;
+    background:#1a1e1a;
+    color:var(--text-strong);
+  }
+  .tiny.is-copied{
+    border-color:var(--ok-line);
+    background:var(--ok-bg);
+    color:var(--ok);
+  }
+  .muted{
+    color:var(--faint);
+    font-size:10.5px;
+  }
+
+  /* Source table */
+  .srctable{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+  }
+  .srctable thead,
+  .srctable tbody{
+    display:block;
+    width:100%;
+  }
+  .srctable tr{
+    display:grid;
+    grid-template-columns:100px minmax(0,1fr) 64px 210px 94px;
+    align-items:center;
+    gap:20px;
+    padding:0 20px;
+  }
+  .srctable thead tr{
+    min-height:35px;
+    background:#0c0e0d;
+  }
+  .srctable tbody tr{
+    min-height:58px;
+    transition:background .14s ease;
+  }
+  .srctable tbody tr:hover{
+    background:#121512;
+  }
+  .srctable th{
+    padding:9px 0;
+    color:#62685f;
+    font:8.5px/1.4 var(--font-mono);
+    font-weight:500;
+    letter-spacing:.1em;
+    text-align:left;
+    text-transform:uppercase;
+  }
+  .srctable td{
+    min-width:0;
+    padding:13px 0;
+    border-top:1px solid var(--line-soft);
+    vertical-align:middle;
+    font-size:11px;
+    color:var(--muted);
+  }
+  .srctable td:nth-child(1){
+    color:#8b9088;
+    font-size:10px;
+    white-space:nowrap;
+  }
+  .srctable td:nth-child(2){
+    display:flex;
+    align-items:center;
+    gap:7px;
+    overflow:hidden;
+  }
+  .srctable td:nth-child(2) code{
+    min-width:0;
+    flex:1;
+    display:block;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    color:#b8bbb3;
+    font:10.5px/1.5 var(--font-mono);
+  }
+  .srctable td:nth-child(2) .pill,
+  .srctable td:nth-child(2) .tiny{
+    flex:none;
+  }
+  .srctable td:nth-child(3){
+    color:#d0cfc7;
+    font:10.5px/1 var(--font-mono);
+    text-align:right;
+    font-variant-numeric:tabular-nums;
+    white-space:nowrap;
+  }
+  .usage{
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    color:#8f958b;
+    font:9.5px/1.5 var(--font-mono);
+    font-variant-numeric:tabular-nums;
+  }
+  .srctable td:nth-child(5){
+    display:flex;
+    justify-content:flex-end;
+    gap:5px;
+    white-space:nowrap;
+  }
+  .srctable td:nth-child(5) .tiny{
+    min-height:27px;
+    padding:0 8px;
+    background:transparent;
+    border-color:#2a2f2a;
+    color:#9ea49a;
+  }
+
+  /* Pills */
+  .pill{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    min-height:20px;
+    padding:2px 6px;
+    border:1px solid #30342f;
+    background:#171a17;
+    color:#9fa39b;
+    font-size:8px;
+    line-height:1.2;
+    letter-spacing:.03em;
+    white-space:nowrap;
+  }
+  .srctable td:nth-child(2) .pill:not(.bad){
+    border-color:var(--ok-line);
+    background:var(--ok-bg);
+    color:var(--ok);
+  }
+  .srctable td:nth-child(2) .pill.bad,
+  .pill.bad{
+    border-color:var(--bad-line);
+    background:var(--bad-bg);
+    color:var(--bad);
+  }
+  .pill.vless{color:#a7bad0;background:#141a20;border-color:#293442}
+  .pill.vmess{color:#b6a9cb;background:#1a171f;border-color:#352e40}
+  .pill.trojan{color:#9bc2a7;background:#131b16;border-color:#293b2d}
+  .pill.ss{color:#c5b38a;background:#1b1812;border-color:#393122}
+  .pill.socks{color:#a7aaa4;background:#181a18;border-color:#30342f}
+  .pill.hysteria2{color:#c6948e;background:#1e1515;border-color:#412a29}
+  .pill.anytls{color:#c5a6a2;background:#1d1717;border-color:#3c2b2a}
+  .pill.wireguard{color:#98b0ad;background:#131b1a;border-color:#2a3a38}
+
+  /* Node table */
+  .node-toolbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:18px;
+    padding:15px 20px;
+    border-bottom:1px solid var(--line-soft);
+  }
+  .filter-form{
+    min-width:0;
+    flex:1;
+    display:flex;
+    align-items:center;
+    gap:7px;
+  }
+  .search-field{
+    position:relative;
+    min-width:150px;
+    flex:1;
+    max-width:360px;
+  }
+  .search-field svg{
+    position:absolute;
+    top:50%;
+    left:11px;
+    width:13px;
+    height:13px;
+    transform:translateY(-50%);
+    color:#6e746b;
+    pointer-events:none;
+  }
+  input[type="search"],
+  select{
+    height:35px;
+    border:1px solid #30352f;
+    border-radius:0;
+    background:#0b0d0b;
+    color:#d2d1c8;
+    outline:none;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  input[type="search"]{
+    width:100%;
+    padding:0 12px 0 33px;
+    appearance:none;
+    -webkit-appearance:none;
+    font-size:11px;
+  }
+  input[type="search"]::-webkit-search-cancel-button{-webkit-appearance:none}
+  input[type="search"]::placeholder{color:#666c64}
+  input[type="search"]:focus,
+  select:focus{
+    border-color:#70664e;
+    background:#0e100e;
+  }
+  .select-field{
+    position:relative;
+    flex:none;
+  }
+  .select-field select{
+    min-width:128px;
+    padding:0 31px 0 11px;
+    appearance:none;
+    -webkit-appearance:none;
+    font-size:10.5px;
+  }
+  .select-field svg{
+    position:absolute;
+    top:50%;
+    right:10px;
+    width:10px;
+    height:10px;
+    color:#72786f;
+    transform:translateY(-50%);
+    pointer-events:none;
+  }
+  .filter-submit{
+    height:35px;
+    padding:0 14px;
+    border:1px solid var(--line-strong);
+    background:#191c19;
+    color:#d3d2ca;
+    font-size:10.5px;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .filter-submit:hover{
+    border-color:#5c5f56;
+    background:#1e211d;
+  }
+  .reset-link{
+    padding:0 5px;
+    color:var(--faint);
+    font-size:10px;
+    white-space:nowrap;
+  }
+  .reset-link:hover{color:var(--text)}
+  .node-toolbar-aside{
+    flex:none;
+    display:flex;
+    align-items:center;
+    gap:14px;
+  }
+  .result-count{
+    color:var(--faint);
+    font:9px/1 var(--font-mono);
+    letter-spacing:.04em;
+    white-space:nowrap;
+  }
+  .result-count b{
+    color:#c9c8c0;
+    font-size:11px;
+    font-weight:500;
+  }
+  .copy-all-btn{
+    min-height:35px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:7px;
+    padding:0 12px;
+    border:1px solid #47443a;
+    background:transparent;
+    color:#cfcbbf;
+    font-size:10.5px;
+    white-space:nowrap;
+    transition:background .15s ease,border-color .15s ease,color .15s ease;
+  }
+  .copy-all-btn:hover{
+    border-color:#6c6656;
+    background:#181713;
+    color:var(--text-strong);
+  }
+  .copy-all-btn svg{
+    width:12px;
+    height:12px;
+  }
+  .node-table{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:fixed;
+  }
+  .node-table thead,
+  .node-table tbody{
+    display:block;
+    width:100%;
+  }
+  .node-table tr{
+    display:grid;
+    grid-template-columns:76px minmax(145px,1fr) minmax(190px,1.3fr) 58px 80px 76px 54px;
+    align-items:center;
+    gap:15px;
+    padding:0 20px;
+  }
+  .node-table thead tr{
+    min-height:35px;
+    background:#0c0e0d;
+  }
+  .node-table tbody tr{
+    min-height:46px;
+    transition:background .14s ease;
+  }
+  .node-table tbody tr:hover{background:#121512}
+  .node-table th{
+    padding:9px 0;
+    color:#62685f;
+    font:8.5px/1.4 var(--font-mono);
+    font-weight:500;
+    letter-spacing:.1em;
+    text-align:left;
+    text-transform:uppercase;
+  }
+  .node-table td{
+    min-width:0;
+    padding:8px 0;
+    border-top:1px solid var(--line-soft);
+    vertical-align:middle;
+  }
+  .node-table td:nth-child(2){
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    color:#c8c8c0;
+    font-size:11.5px;
+  }
+  .node-table td:nth-child(3){
+    overflow:hidden;
+    text-overflow:ellipsis;
+    white-space:nowrap;
+    color:#8d948a;
+    font:9.5px/1.5 var(--font-mono);
+  }
+  .cc{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:31px;
+    height:20px;
+    border:1px solid #30342f;
+    color:#8f958c;
+    font-size:8px;
+    letter-spacing:.08em;
+  }
+  .lat{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:5px;
+    min-height:21px;
+    padding:2px 6px;
+    border:1px solid var(--wait-line);
+    background:var(--wait-bg);
+    color:var(--wait);
+    font-size:8px;
+    line-height:1.2;
+    white-space:nowrap;
+    font-variant-numeric:tabular-nums;
+  }
+  .lat::before{
+    content:"";
+    width:3px;
+    height:3px;
+    flex:none;
+    border-radius:50%;
+    background:currentColor;
+  }
+  .lat.good{color:var(--ok);background:var(--ok-bg);border-color:var(--ok-line)}
+  .lat.warn{color:var(--warn);background:var(--warn-bg);border-color:var(--warn-line)}
+  .lat.slow{color:var(--slow);background:var(--slow-bg);border-color:var(--slow-line)}
+  .lat.bad{color:var(--bad);background:var(--bad-bg);border-color:var(--bad-line)}
+  .lat.wait{color:var(--wait);background:var(--wait-bg);border-color:var(--wait-line)}
+  .node-table td:nth-child(6),
+  .node-table td:nth-child(7){
+    white-space:nowrap;
+  }
+  .node-table td:nth-child(6) button,
+  .node-table td:nth-child(7) button,
+  .node-table td:nth-child(7) a{
+    min-width:48px;
+  }
+  .node-table td button.is-loading{
+    color:var(--warn);
+    border-color:var(--warn-line);
+  }
+  .node-table td button.is-success{
+    color:var(--ok);
+    border-color:var(--ok-line);
+    background:var(--ok-bg);
+  }
+  .empty-row{
+    padding:34px 20px!important;
+    border-top:1px solid var(--line-soft);
+    color:var(--faint);
+    text-align:center;
+  }
+
+  /* Pagination */
+  .pager{
+    min-height:58px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    padding:12px 20px;
+    border-top:1px solid var(--line-soft);
+    color:var(--faint);
+    font-size:9px;
+    letter-spacing:.04em;
+  }
+  .pager-status{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:6px 15px;
+  }
+  .pager-status b{
+    color:#c8c6bd;
+    font-weight:500;
+  }
+  .pager-status span + span{
+    position:relative;
+    padding-left:15px;
+  }
+  .pager-status span + span::before{
+    content:"/";
+    position:absolute;
+    left:0;
+    color:#41463f;
+  }
+  .pager-actions{
+    display:flex;
+    align-items:center;
+    gap:6px;
+  }
+  .page-btn{
+    min-height:31px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:0 11px;
+    border:1px solid #30352f;
+    background:#131613;
+    color:#a8ada4;
+    font-size:9.5px;
+    transition:border-color .15s ease,color .15s ease,background .15s ease;
+  }
+  .page-btn:hover{
+    border-color:#555a51;
+    background:#181b18;
+    color:var(--text-strong);
+  }
+  .page-btn svg{
+    width:11px;
+    height:11px;
+  }
+
+  /* Footer */
+  .site-footer{
+    margin-top:76px;
+    border-top:1px solid var(--line);
+  }
+  .footer-inner{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:40px;
+    padding-top:25px;
+    padding-bottom:34px;
+  }
+  .footer-copy{
+    max-width:620px;
+  }
+  .footer-copy strong{
+    display:block;
+    margin-bottom:8px;
+    color:#b8b8b0;
+    font:9px/1 var(--font-mono);
+    font-weight:500;
+    letter-spacing:.1em;
+    text-transform:uppercase;
+  }
+  .footer-copy p{
+    margin:0;
+    color:#70756d;
+    font-size:10.5px;
+    line-height:1.8;
+  }
+  .endpoints{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    justify-content:flex-end;
+    gap:6px 13px;
+    padding-top:1px;
+    color:#686e65;
+    font-size:8.5px;
+  }
+  .endpoints a{
+    transition:color .15s ease;
+  }
+  .endpoints a:hover{color:#b8bbb2}
+  .endpoints span{
+    color:#424740;
+  }
+
+  /* Toast */
+  .toast{
+    position:fixed;
+    left:50%;
+    bottom:24px;
+    z-index:100;
+    padding:10px 16px;
+    border:1px solid #4c4a40;
+    background:#171814;
+    color:#e8e4d8;
+    font-size:11px;
+    letter-spacing:.03em;
+    line-height:1;
+    opacity:0;
+    pointer-events:none;
+    transform:translate(-50%,8px);
+    transition:opacity .16s ease,transform .16s ease;
+  }
+  .toast.on{
+    opacity:1;
+    transform:translate(-50%,0);
+  }
+
+  @media (max-width:1050px){
+    .hero{
+      grid-template-columns:minmax(0,1fr) 390px;
+      gap:42px;
+    }
+    .section-head{
+      grid-template-columns:42px minmax(0,1fr) minmax(220px,310px);
+    }
+    .merge-board{
+      grid-template-columns:minmax(0,1fr) 286px;
+    }
+    .node-table tr{
+      grid-template-columns:70px minmax(125px,.9fr) minmax(150px,1.1fr) 52px 76px 70px 48px;
+      gap:12px;
+      padding-inline:16px;
+    }
+    .srctable tr{
+      grid-template-columns:92px minmax(0,1fr) 56px 176px 86px;
+      gap:14px;
+      padding-inline:16px;
+    }
+  }
+
+  @media (max-width:880px){
+    .site-nav{display:none}
+    .header-live{margin-left:auto}
+    .hero{
+      grid-template-columns:1fr;
+      gap:30px;
+      padding-top:47px;
+    }
+    .hero-copy{
+      display:block;
+    }
+    .hero-lede{max-width:680px}
+    .status-card{
+      display:grid;
+      grid-template-columns:minmax(0,1fr) minmax(280px,.9fr);
+      column-gap:36px;
+    }
+    .status-card-head,
+    .hero-number-wrap,
+    .status-caption{
+      grid-column:1;
+    }
+    .status-facts{
+      grid-column:2;
+      grid-row:1 / span 3;
+      align-self:end;
+      margin-top:0;
+      padding-top:0;
+      border-top:0;
+    }
+    .status-card-foot{
+      grid-column:1 / -1;
+    }
+    .section-head{
+      grid-template-columns:36px minmax(0,1fr);
+      align-items:start;
+    }
+    .section-note{
+      grid-column:2;
+      justify-self:start;
+      max-width:560px;
+      text-align:left;
+    }
+    .merge-board{
+      grid-template-columns:1fr;
+    }
+    .export-panel{
+      border-top:1px solid var(--line);
+      border-left:0;
+    }
+    .export-panel dl{
+      grid-template-columns:1fr 1fr;
+      column-gap:24px;
+    }
+    .profile-clients{
+      grid-column:1 / -1;
+    }
+    .profile-code{
+      margin-top:15px;
+    }
+    .node-toolbar{
+      align-items:stretch;
+      flex-direction:column;
+    }
+    .filter-form{max-width:100%}
+    .node-toolbar-aside{
+      justify-content:space-between;
+    }
+  }
+
+  @media (max-width:720px){
+    body{background-size:64px 64px}
+    .shell{padding-inline:16px}
+    .header-inner{
+      min-height:62px;
+      gap:12px;
+    }
+    .brand-mark{width:31px;height:31px}
+    .brand-copy small{display:none}
+    .brand-copy strong{font-size:11px}
+    .header-live{
+      padding-left:0;
+      border-left:0;
+      font-size:8.5px;
+      letter-spacing:.03em;
+    }
+    .hero{
+      padding:37px 0 18px;
+      gap:26px;
+    }
+    h1{
+      font-size:clamp(46px,14vw,60px);
+      letter-spacing:-.06em;
+    }
+    .eyebrow{
+      gap:9px;
+      margin-bottom:18px;
+      font-size:8.5px;
+      letter-spacing:.1em;
+    }
+    .eyebrow::before{width:22px}
+    .hero-lede{
+      margin-top:19px;
+      font-size:13.5px;
+      line-height:1.85;
+    }
+    .hero-meta{
+      margin-top:22px;
+      font-size:8.5px;
+      gap:7px 11px;
+    }
+    .hero-meta span + span::before{margin-right:5px}
+    .status-card{
+      display:flex;
+      padding:19px;
+    }
+    .status-card-head{padding-bottom:15px}
+    .hero-number-wrap{padding-top:22px}
+    .hero-number{font-size:64px}
+    .status-caption{margin-bottom:18px}
+    .status-facts{
+      grid-template-columns:1fr 1fr;
+      gap:15px;
+      padding-top:16px;
+      border-top:1px solid var(--line-soft);
+    }
+    .fact strong{font-size:18px}
+    .fact-time{font-size:13px!important}
+    .status-card-foot{margin-top:16px}
+    .metric-rail{
+      grid-template-columns:1fr 1fr;
+      margin-top:20px;
+    }
+    .metric{padding:16px}
+    .metric:nth-child(odd){border-left:0}
+    .metric:nth-child(n+3){border-top:1px solid var(--line)}
+    .metric-label{font-size:10px}
+    .metric-label em{display:none}
+    .metric strong{margin-top:6px;font-size:25px}
+    .section{
+      margin-top:48px;
+      scroll-margin-top:80px;
+    }
+    .section-head{
+      grid-template-columns:1fr;
+      gap:10px;
+      padding-bottom:15px;
+    }
+    .section-index{
+      padding-top:0;
+      font-size:8px;
+    }
+    .kicker{font-size:8px;margin-bottom:7px}
+    .section-title h2{font-size:25px}
+    .section-note{
+      grid-column:1;
+      font-size:10.5px;
+      line-height:1.7;
+    }
+    .merge-board{margin-top:15px}
+    .merge-main{padding:17px}
+    .merge-topline{
+      align-items:flex-start;
+      margin-bottom:12px;
+    }
+    .merge-topline span:last-child{
+      max-width:145px;
+      text-align:right;
+      line-height:1.55;
+    }
+    .tabs{
+      flex-wrap:nowrap;
+      overflow-x:auto;
+      margin-inline:-17px;
+      padding:0 17px 5px;
+      scrollbar-width:thin;
+      scrollbar-color:#3a3e38 transparent;
+      -webkit-overflow-scrolling:touch;
+    }
+    .tab{
+      flex:none;
+      min-height:33px;
+      padding:0 11px;
+      font-size:9.5px;
+    }
+    .subscribe-row{
+      grid-template-columns:1fr;
+      margin-top:15px;
+    }
+    .url-line{
+      min-height:57px;
+      padding:0 13px;
+    }
+    .url-line code{font-size:11px}
+    .primary-btn{
+      min-height:48px;
+      border-top:1px solid #d6d1c2;
+      border-left:0;
+    }
+    .merge-help{font-size:9.5px}
+    .export-panel{padding:17px}
+    .export-panel dl{grid-template-columns:1fr}
+    .profile-row{
+      grid-template-columns:80px minmax(0,1fr);
+      padding:10px 0;
+    }
+    .profile-clients{grid-column:auto}
+    .profile-code{font-size:7.5px}
+    .data-surface{margin-top:15px}
+    .data-caption{
+      min-height:40px;
+      padding:0 16px;
+      font-size:8px;
+    }
+    .data-note{
+      padding:12px 16px;
+      font-size:9.5px;
+    }
+
+    /* Source rows become stacked ledger entries */
+    .srctable thead{display:none}
+    .srctable tbody{
+      display:grid;
+    }
+    .srctable tr{
+      grid-template-columns:minmax(0,1fr) auto;
+      gap:0 12px;
+      padding:14px 16px;
+      border-top:1px solid var(--line-soft);
+    }
+    .srctable tbody tr:first-child{border-top:0}
+    .srctable tbody tr:hover{background:transparent}
+    .srctable td{
+      padding:0;
+      border:0;
+    }
+    .srctable td:nth-child(1){
+      grid-column:1;
+      grid-row:1;
+      align-self:center;
+      font-size:9px;
+      color:#7d837a;
+    }
+    .srctable td:nth-child(3){
+      grid-column:2;
+      grid-row:1;
+      align-self:center;
+      font-size:9.5px;
+    }
+    .srctable td:nth-child(3)::before{
+      content:"节点 ";
+      color:#5e645c;
+      font-size:8px;
+    }
+    .srctable td:nth-child(2){
+      grid-column:1 / -1;
+      grid-row:2;
+      display:grid;
+      grid-template-columns:minmax(0,1fr) auto auto;
+      gap:6px;
+      margin-top:8px;
+      align-items:center;
+    }
+    .srctable td:nth-child(2) code{
+      font-size:9.5px;
+    }
+    .srctable td:nth-child(4){
+      grid-column:1 / -1;
+      grid-row:3;
+      display:flex;
+      align-items:baseline;
+      gap:8px;
+      margin-top:9px;
+      color:#8f958b;
+      font-size:9.5px;
+    }
+    .srctable td:nth-child(4)::before{
+      content:"用量";
+      flex:none;
+      color:#5e645c;
+      font:8px/1 var(--font-ui);
+    }
+    .srctable td:nth-child(5){
+      grid-column:1 / -1;
+      grid-row:4;
+      justify-content:flex-start;
+      margin-top:9px;
+      gap:6px;
+    }
+    .srctable td:nth-child(5)::before{
+      content:"导入";
+      align-self:center;
+      margin-right:2px;
+      color:#5e645c;
+      font:8px/1 var(--font-ui);
+    }
+    .srctable td:nth-child(5) .tiny{
+      min-height:26px;
+      padding:0 9px;
+    }
+
+    .node-toolbar{
+      gap:11px;
+      padding:14px 16px;
+    }
+    .filter-form{
+      display:grid;
+      grid-template-columns:minmax(0,1fr) auto auto;
+      gap:6px;
+    }
+    .search-field{
+      grid-column:1 / -1;
+      max-width:none;
+    }
+    .search-field svg{left:10px}
+    input[type="search"],
+    select,
+    .filter-submit{height:38px}
+    .select-field select{
+      width:100%;
+      min-width:0;
+      padding-right:28px;
+    }
+    .select-field svg{right:9px}
+    .filter-submit{padding:0 12px}
+    .reset-link{display:none}
+    .node-toolbar-aside{
+      gap:9px;
+    }
+    .copy-all-btn{
+      min-height:34px;
+      flex:1;
+    }
+    .copy-all-btn svg{display:none}
+
+    /* Node rows become compact cards */
+    .node-table thead{display:none}
+    .node-table tbody{display:grid}
+    .node-table tr{
+      grid-template-columns:auto minmax(0,1fr) auto;
+      gap:0 9px;
+      padding:15px 16px;
+      border-top:1px solid var(--line-soft);
+    }
+    .node-table tbody tr:first-child{border-top:0}
+    .node-table tbody tr:hover{background:transparent}
+    .node-table td{
+      padding:0;
+      border:0;
+    }
+    .node-table td:nth-child(1){
+      grid-column:1;
+      grid-row:1;
+      align-self:center;
+    }
+    .node-table td:nth-child(4){
+      grid-column:3;
+      grid-row:1;
+      justify-self:end;
+      align-self:center;
+    }
+    .node-table td:nth-child(2){
+      grid-column:1 / -1;
+      grid-row:2;
+      margin-top:11px;
+      white-space:normal;
+      overflow:visible;
+      text-overflow:clip;
+      color:#deddd4;
+      font-size:13px;
+      line-height:1.55;
+      font-weight:500;
+      overflow-wrap:anywhere;
+    }
+    .node-table td:nth-child(3){
+      grid-column:1 / -1;
+      grid-row:3;
+      margin-top:4px;
+      white-space:normal;
+      overflow:visible;
+      text-overflow:clip;
+      color:#858b82;
+      font-size:9.5px;
+      line-height:1.6;
+      overflow-wrap:anywhere;
+    }
+    .node-table td:nth-child(5){
+      grid-column:1;
+      grid-row:4;
+      margin-top:13px;
+      align-self:center;
+    }
+    .node-table td:nth-child(6){
+      grid-column:2;
+      grid-row:4;
+      margin-top:13px;
+      justify-self:end;
+    }
+    .node-table td:nth-child(7){
+      grid-column:3;
+      grid-row:4;
+      margin-top:13px;
+      justify-self:end;
+    }
+    .node-table td:nth-child(6) button,
+    .node-table td:nth-child(7) button,
+    .node-table td:nth-child(7) a{
+      min-width:52px;
+      min-height:31px;
+    }
+    .lat{min-height:22px;padding:3px 7px;font-size:8.5px}
+    .cc{
+      width:34px;
+      height:22px;
+      font-size:8.5px;
+    }
+    .empty-row{
+      display:block!important;
+      width:100%;
+      padding:28px 16px!important;
+    }
+    .pager{
+      align-items:flex-start;
+      flex-direction:column;
+      gap:11px;
+      padding:14px 16px;
+    }
+    .pager-status{
+      width:100%;
+      justify-content:space-between;
+      gap:6px 10px;
+    }
+    .pager-status span + span{padding-left:10px}
+    .pager-actions{
+      width:100%;
+    }
+    .page-btn{
+      flex:1;
+      min-height:35px;
+    }
+    .site-footer{margin-top:52px}
+    .footer-inner{
+      align-items:flex-start;
+      flex-direction:column;
+      gap:20px;
+      padding-top:21px;
+      padding-bottom:29px;
+    }
+    .footer-copy p{font-size:10px}
+    .endpoints{
+      justify-content:flex-start;
+      font-size:8px;
+    }
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,
+    *::before,
+    *::after{
+      transition-duration:.01ms!important;
+      animation-duration:.01ms!important;
+      animation-iteration-count:1!important;
+    }
+  }
+</style>
+</head>
+<body>
+<a class="sr-only" href="#sources">跳到订阅链接</a>
+
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="dns68 节点订阅首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+          <circle cx="6" cy="12" r="2.2"></circle>
+          <circle cx="18" cy="6" r="2.2"></circle>
+          <circle cx="18" cy="18" r="2.2"></circle>
+          <path d="M8.1 11.1 15.8 6.8M8.1 12.9l7.7 4.3"></path>
+        </svg>
+      </span>
+      <span class="brand-copy">
+        <strong>dns68</strong>
+        <small>public node index</small>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="#merged">合并订阅</a>
+      <a href="#sources">来源订阅</a>
+    </nav>
+
+    <div class="header-live">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span>15 / 16 源在线</span>
+    </div>
+  </div>
+</header>
+
+<main class="shell">
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-copy">
+      <div class="eyebrow">Public feed directory / live index</div>
+      <h1 id="page-title">节点订阅</h1>
+      <p class="hero-lede">
+        汇集公开频道中出现过的订阅链接，按来源逐条保留原始地址。
+        <strong>复制原始链接即可直接使用，也可以按客户端格式导入。</strong>
+      </p>
+      <div class="hero-meta">
+        <span>更新于 <b>11-29 13:44</b></span>
+        <span>刷新间隔 <b>30 分钟</b></span>
+        <span>自动去重 / 格式转换</span>
+      </div>
+    </div>
+
+    <aside class="status-card" aria-label="节点与来源状态">
+      <div class="status-card-head">
+        <p>
+          <span class="mono-label">Network snapshot</span>
+          <strong>当前运行概览</strong>
+        </p>
+        <span class="live-badge"><i class="live-dot" aria-hidden="true"></i>LIVE</span>
+      </div>
+
+      <div class="hero-number-wrap">
+        <span class="hero-number">16</span>
+        <span class="hero-unit">条<br><small>订阅链接</small></span>
+      </div>
+      <p class="status-caption">频道里出现过的订阅链接，全部保留原始地址</p>
+
+      <div class="status-facts">
+        <div class="fact">
+          <span class="fact-label">来源可用</span>
+          <strong><span data-source-ok>15</span><em> / 16</em></strong>
+          <div class="source-meter" aria-hidden="true"><i data-source-meter></i></div>
+        </div>
+        <div class="fact">
+          <span class="fact-label">最近更新</span>
+          <strong class="fact-time">11-29 13:44</strong>
+          <span class="fact-sub">每 30 分钟自动刷新</span>
+        </div>
+      </div>
+
+      <div class="status-card-foot">
+        <span>Last refresh cost</span>
+        <strong>6.8 SEC</strong>
+      </div>
+    </aside>
+  </section>
+
+  <section class="metric-rail" aria-label="索引统计">
+    <div class="metric">
+      <span class="metric-label">协议种类 <em>Protocols</em></span>
+      <strong>8</strong>
+    </div>
+    <div class="metric">
+      <span class="metric-label">覆盖地区 <em>Regions</em></span>
+      <strong>57</strong>
+    </div>
+    <div class="metric">
+      <span class="metric-label">Clash 可导出 <em>Clash ready</em></span>
+      <strong>1,179</strong>
+    </div>
+    <div class="metric">
+      <span class="metric-label">刷新耗时 <em>Seconds</em></span>
+      <strong>6.8</strong>
+    </div>
+  </section>
+
+  <section class="section" id="sources" aria-labelledby="sources-title">
+    <header class="section-head">
+      <span class="section-index">01 / 02</span>
+      <div class="section-title">
+        <span class="kicker">Source ledger</span>
+        <h2 id="sources-title">来源订阅</h2>
+      </div>
+      <p class="section-note">每条原始链接独立保留，可单独导入；某个来源失效不会影响其它来源。</p>
+    </header>
+
+    <div class="data-surface">
+      <div class="data-caption">
+        <span>Feed inventory / 5 columns</span>
+        <strong>15 / 16 ACTIVE</strong>
+      </div>
+
+      <table class="srctable">
+        <thead>
+          <tr>
+            <th scope="col">时间</th>
+            <th scope="col">原始订阅地址</th>
+            <th scope="col">节点</th>
+            <th scope="col" style="width:150px">用量</th>
+            <th scope="col" style="width:186px">导入</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class='mono'>2026-11-29</td><td><code title="https://app.sublink.works/x/Uqye6Zl">https://app.sublink.works/x/Uqye6Zl</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/Uqye6Zl" onclick='copyOne(this)'>复制</button></td><td class='mono'>127</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 27/69 可用</span></td><td><a class='tiny' href='/src/f2b5b531/clash.txt'>Clash</a> <a class='tiny' href='/src/f2b5b531/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/f2b5b531/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=f2b5b531&auto=1'>测速</a> <a class='tiny' href='test/f2b5b531.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-28</td><td><code title="https://app.sublink.works/x/sKq052d">https://app.sublink.works/x/sKq052d</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/sKq052d" onclick='copyOne(this)'>复制</button></td><td class='mono'>64</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#79d3a0;font-size:11px'>实测 30/37 可用</span></td><td><a class='tiny' href='/src/77ebc8f1/clash.txt'>Clash</a> <a class='tiny' href='/src/77ebc8f1/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/77ebc8f1/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=77ebc8f1&auto=1'>测速</a> <a class='tiny' href='test/77ebc8f1.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-27</td><td><code title="https://www.douluoyundingyue.space/dsdsaabi/vip/client/subscribe?token=dea730a56714026a690098f72944052d">https://www.douluoyundingyue.space/dsdsaabi/vip/client/subs…</code> <span class='pill bad'>失效</span> <button class='tiny' data-copy="https://www.douluoyundingyue.space/dsdsaabi/vip/client/subscribe?token=dea730a56714026a690098f72944052d" onclick='copyOne(this)'>复制</button></td><td class='mono'>0</td><td class='usage' title=''><span class='muted'>未提供</span></td><td><span class='muted'>—</span></td></tr>
+<tr><td class='mono'>2026-11-27</td><td><code title="https://rca1b.no-mad-sub.one/link/Z1J9C30Qf3tprYPV?clash=3&amp;extend=1">https://rca1b.no-mad-sub.one/link/Z1J9C30Qf3tprYPV?clash=3&amp;…</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://rca1b.no-mad-sub.one/link/Z1J9C30Qf3tprYPV?clash=3&amp;extend=1" onclick='copyOne(this)'>复制</button></td><td class='mono'><span style='color:#f08a8a'>已用尽</span>7</td><td class='usage' title='50.7 GB / 50.0 GB · 100% · 2035-10-06 到期'>50.7 GB / 50.0 GB · 1…</td><td><a class='tiny' href='/src/6d003f51/clash.txt'>Clash</a> <a class='tiny' href='/src/6d003f51/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/6d003f51/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=6d003f51&auto=1'>测速</a> <a class='tiny' href='test/6d003f51.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-26</td><td><code title="https://zhuhai.uk/subs/TG-%40dns68-9786f004ac50.txt">https://zhuhai.uk/subs/TG-%40dns68-9786f004ac50.txt</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://zhuhai.uk/subs/TG-%40dns68-9786f004ac50.txt" onclick='copyOne(this)'>复制</button></td><td class='mono'>98</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 11/44 可用</span></td><td><a class='tiny' href='/src/e061b714/clash.txt'>Clash</a> <a class='tiny' href='/src/e061b714/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/e061b714/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=e061b714&auto=1'>测速</a> <a class='tiny' href='test/e061b714.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-26</td><td><code title="https://app.sublink.works/x/ZmuuFPi">https://app.sublink.works/x/ZmuuFPi</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/ZmuuFPi" onclick='copyOne(this)'>复制</button></td><td class='mono'>38</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#79d3a0;font-size:11px'>实测 8/12 可用</span></td><td><a class='tiny' href='/src/39cadc4d/clash.txt'>Clash</a> <a class='tiny' href='/src/39cadc4d/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/39cadc4d/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=39cadc4d&auto=1'>测速</a> <a class='tiny' href='test/39cadc4d.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-25</td><td><code title="https://app.sublink.works/x/wYI9eUh">https://app.sublink.works/x/wYI9eUh</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/wYI9eUh" onclick='copyOne(this)'>复制</button></td><td class='mono'>134</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 14/59 可用</span></td><td><a class='tiny' href='/src/498fabba/clash.txt'>Clash</a> <a class='tiny' href='/src/498fabba/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/498fabba/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=498fabba&auto=1'>测速</a> <a class='tiny' href='test/498fabba.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-24</td><td><code title="https://zhuhai.uk/subs/TG-%40dns68-9bd7995b3862.txt">https://zhuhai.uk/subs/TG-%40dns68-9bd7995b3862.txt</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://zhuhai.uk/subs/TG-%40dns68-9bd7995b3862.txt" onclick='copyOne(this)'>复制</button></td><td class='mono'>149</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 32/73 可用</span></td><td><a class='tiny' href='/src/33b94b97/clash.txt'>Clash</a> <a class='tiny' href='/src/33b94b97/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/33b94b97/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=33b94b97&auto=1'>测速</a> <a class='tiny' href='test/33b94b97.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-24</td><td><code title="https://zhuhai.uk/subs/TG-%40dns68-9bd7995b3862.yaml">https://zhuhai.uk/subs/TG-%40dns68-9bd7995b3862.yaml</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://zhuhai.uk/subs/TG-%40dns68-9bd7995b3862.yaml" onclick='copyOne(this)'>复制</button></td><td class='mono'>112</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 11/51 可用</span></td><td><a class='tiny' href='/src/a3a600bc/clash.txt'>Clash</a> <a class='tiny' href='/src/a3a600bc/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/a3a600bc/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=a3a600bc&auto=1'>测速</a> <a class='tiny' href='test/a3a600bc.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-24</td><td><code title="https://app.sublink.works/x/0nc2pOb">https://app.sublink.works/x/0nc2pOb</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/0nc2pOb" onclick='copyOne(this)'>复制</button></td><td class='mono'>37</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 6/15 可用</span></td><td><a class='tiny' href='/src/63294b53/clash.txt'>Clash</a> <a class='tiny' href='/src/63294b53/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/63294b53/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=63294b53&auto=1'>测速</a> <a class='tiny' href='test/63294b53.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-23</td><td><code title="https://app.sublink.works/x/MIJQvT8">https://app.sublink.works/x/MIJQvT8</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/MIJQvT8" onclick='copyOne(this)'>复制</button></td><td class='mono'>85</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#79d3a0;font-size:11px'>实测 14/26 可用</span></td><td><a class='tiny' href='/src/ba0a373e/clash.txt'>Clash</a> <a class='tiny' href='/src/ba0a373e/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/ba0a373e/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=ba0a373e&auto=1'>测速</a> <a class='tiny' href='test/ba0a373e.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-23</td><td><code title="https://link123.52pokemon66.cc/api/v1/client/subscribe?token=72c7888d2c68cc9f74f2e1bb72f88869">https://link123.52pokemon66.cc/api/v1/client/subscribe?toke…</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://link123.52pokemon66.cc/api/v1/client/subscribe?token=72c7888d2c68cc9f74f2e1bb72f88869" onclick='copyOne(this)'>复制</button></td><td class='mono'><span style='color:#f08a8a'>已用尽</span>32</td><td class='usage' title='60.9 GB / 60.0 GB · 100% · 2027-01-23 到期'>60.9 GB / 60.0 GB · 1…<br><span style='color:#dcbe78;font-size:11px'>实测 0/2 可用</span></td><td><a class='tiny' href='/src/7163eaa8/clash.txt'>Clash</a> <a class='tiny' href='/src/7163eaa8/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/7163eaa8/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=7163eaa8&auto=1'>测速</a> <a class='tiny' href='test/7163eaa8.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-22</td><td><code title="https://app.sublink.works/x/g1QaOvr">https://app.sublink.works/x/g1QaOvr</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/g1QaOvr" onclick='copyOne(this)'>复制</button></td><td class='mono'>149</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 18/52 可用</span></td><td><a class='tiny' href='/src/88a03474/clash.txt'>Clash</a> <a class='tiny' href='/src/88a03474/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/88a03474/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=88a03474&auto=1'>测速</a> <a class='tiny' href='test/88a03474.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-21</td><td><code title="https://app.sublink.works/x/uSej3tc">https://app.sublink.works/x/uSej3tc</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/uSej3tc" onclick='copyOne(this)'>复制</button></td><td class='mono'>65</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 8/32 可用</span></td><td><a class='tiny' href='/src/5ad040a9/clash.txt'>Clash</a> <a class='tiny' href='/src/5ad040a9/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/5ad040a9/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=5ad040a9&auto=1'>测速</a> <a class='tiny' href='test/5ad040a9.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-21</td><td><code title="https://app.sublink.works/x/MzCyISv">https://app.sublink.works/x/MzCyISv</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/MzCyISv" onclick='copyOne(this)'>复制</button></td><td class='mono'>58</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 8/25 可用</span></td><td><a class='tiny' href='/src/9262189d/clash.txt'>Clash</a> <a class='tiny' href='/src/9262189d/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/9262189d/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=9262189d&auto=1'>测速</a> <a class='tiny' href='test/9262189d.html'>自检</a></td></tr>
+<tr><td class='mono'>2026-11-20</td><td><code title="https://app.sublink.works/x/Dd24EjW">https://app.sublink.works/x/Dd24EjW</code> <span class='pill'>可用</span> <button class='tiny' data-copy="https://app.sublink.works/x/Dd24EjW" onclick='copyOne(this)'>复制</button></td><td class='mono'>117</td><td class='usage' title=''><span class='muted'>未提供</span><br><span style='color:#dcbe78;font-size:11px'>实测 15/50 可用</span></td><td><a class='tiny' href='/src/14fa2350/clash.txt'>Clash</a> <a class='tiny' href='/src/14fa2350/sub.txt'>URI</a> <button class='tiny' data-copy="https://siyuan.neocities.org/src/14fa2350/clash" onclick='copyOne(this)'>镜像</button> <a class='tiny' href='/test?src=14fa2350&auto=1'>测速</a> <a class='tiny' href='test/14fa2350.html'>自检</a></td></tr>
+        </tbody>
+      </table>
+
+      <p class="data-note">来源按收录日期排列。左侧「复制」是频道里的原始地址；右侧「Clash / URI」走本站镜像，原始地址在你网络里打不开时用镜像导入。</p>
+
+      <div style="margin-top:18px;padding:18px 20px;border:1px solid #24303c;border-radius:10px;
+                  background:#0d1319">
+        <h3 style="margin:0 0 10px;font-size:14px;color:#e6edf5">导入失败？先看这里</h3>
+        <p style="margin:0 0 8px;color:#93a1b2;font-size:13px">
+          在 Clash Verge / Mihomo / v2rayN 里导入<strong style="color:#e6edf5">原始地址</strong>时，
+          如果出现下面任意一种报错：
+        </p>
+        <pre style="margin:0 0 10px;padding:10px 12px;background:#080c11;border:1px solid #1b232c;
+                    border-radius:8px;color:#c98b8b;font-size:12px;white-space:pre-wrap;
+                    font-family:ui-monospace,Menlo,monospace">failed to fetch remote profile ... http2 error: stream error detected
+proxy xxx: ws-opts expected a map, got bool
+proxy xxx is the duplicate name</pre>
+        <p style="margin:0 0 6px;color:#93a1b2;font-size:13px">
+          <strong style="color:#e6edf5">原因</strong>：原始机场域名在你的网络下不稳定，
+          或者它返回的配置本身格式不合法。
+        </p>
+        <p style="margin:0;color:#93a1b2;font-size:13px">
+          <strong style="color:#e6edf5">解决</strong>：用本站镜像 —— 点行尾的
+          <strong style="color:#37d399">Clash</strong> 或 <strong style="color:#37d399">URI</strong>，
+          或者点 <strong style="color:#37d399">复制镜像</strong>。
+          镜像由本站抓取并重新生成，格式已校验，节点内容与原始订阅一致。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="merged" aria-labelledby="merged-title">
+    <header class="section-head">
+      <span class="section-index">02 / 02</span>
+      <div class="section-title">
+        <span class="kicker">Unified endpoint</span>
+        <h2 id="merged-title">合并订阅</h2>
+      </div>
+      <p class="section-note">所有来源去重合并为一份订阅。切换客户端格式后，复制下方对应地址即可导入。</p>
+    </header>
+
+    <div class="merge-board">
+      <div class="merge-main">
+        <div class="merge-topline">
+          <span>Client format</span>
+          <span>选择格式，不会改变节点内容</span>
+        </div>
+
+        <nav class="tabs" aria-label="合并订阅格式">
+          <a class='tab on' href='/?client=clash&type=&q='>Clash</a><a class='tab' href='/?client=uri&type=&q='>URI</a><a class='tab' href='/?client=b64&type=&q='>Base64</a><a class='tab' href='/?client=singbox&type=&q='>sing-box</a><a class='tab' href='/?client=surge&type=&q='>Surge</a><a class='tab' href='/?client=loon&type=&q='>Loon</a><a class='tab' href='/?client=qx&type=&q='>Quantumult X</a>
+        </nav>
+
+        <div class="subscribe-row">
+          <div class="url-line">
+            <span class="url-prefix">URL</span>
+            <code title="https://siyuan.neocities.org/clash.txt">https://siyuan.neocities.org/clash.txt</code>
+          </div>
+          <button class="primary-btn" type="button" data-copy="https://siyuan.neocities.org/clash.txt">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+              <rect x="5.2" y="5.2" width="7.5" height="7.5"></rect>
+              <path d="M3.3 10.8V3.3h7.5"></path>
+            </svg>
+            <span>复制订阅</span>
+          </button>
+        </div>
+
+        <p class="merge-help">
+          当前格式 <b>Clash</b>，包含 <b>1,179</b> 个节点。链接会保留当前客户端与筛选条件。
+        </p>
+      </div>
+
+      <aside class="export-panel" aria-label="导出信息">
+        <span class="export-kicker">Export profile</span>
+        <dl>
+          <div class="profile-row">
+            <dt>当前格式</dt>
+            <dd class="emphasis">Clash</dd>
+          </div>
+          <div class="profile-row">
+            <dt>节点数量</dt>
+            <dd class="emphasis">1,179</dd>
+          </div>
+          <div class="profile-row profile-clients">
+            <dt>适用客户端</dt>
+            <dd>Clash Verge、Mihomo、FlClash、Stash、ClashX</dd>
+          </div>
+        </dl>
+        <div class="profile-code">
+          <span>Client route</span>
+          <strong>clash</strong>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  </main>
+
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <div class="footer-copy">
+      <strong>dns68 / public node index</strong>
+      <p>节点来自公开频道分享，可用性由源站决定。本站只做收集、去重与格式转换，不存储或代理节点流量。</p>
+    </div>
+    <div class="endpoints" aria-label="接口入口">
+      <a href="/api/stats">/api/stats</a>
+      <span>·</span>
+      <a href="/api/nodes">/api/nodes</a>
+      <span>·</span>
+      <a href="/api/sources">/api/sources</a>
+      <span>·</span>
+      <a href="/health">/health</a>
+      <span>·</span>
+      <a href="/mirror">打不开？备用入口</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  var toast = document.getElementById("toast");
+  var toastTimer = 0;
+
+  function showToast(message) {
+    if (!toast) return;
+    window.clearTimeout(toastTimer);
+    toast.textContent = message;
+    toast.classList.add("on");
+    toastTimer = window.setTimeout(function () {
+      toast.classList.remove("on");
+    }, 1800);
+  }
+
+  function legacyCopy(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    area.style.pointerEvents = "none";
+    document.body.appendChild(area);
+    area.select();
+    area.setSelectionRange(0, area.value.length);
+    var ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch (error) {
+      ok = false;
+    }
+    document.body.removeChild(area);
+    return ok;
+  }
+
+  async function writeClipboard(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch (error) {
+        // Fall through to the selection-based fallback.
+      }
+    }
+    return legacyCopy(text);
+  }
+
+  async function copyButton(button) {
+    if (button.dataset.busy === "1") return;
+    var text = button.getAttribute("data-copy") || "";
+    if (!text) return;
+
+    button.dataset.busy = "1";
+    try {
+      var copied = await writeClipboard(text);
+      if (copied) {
+        button.classList.add("is-copied");
+        showToast("已复制");
+        window.setTimeout(function () {
+          button.classList.remove("is-copied");
+        }, 1300);
+      } else {
+        showToast("复制失败，请手动选择");
+      }
+    } finally {
+      window.setTimeout(function () {
+        delete button.dataset.busy;
+      }, 180);
+    }
+  }
+
+  async function copyRemote(button) {
+    if (button.dataset.busy === "1") return;
+    var url = button.getAttribute("data-copy-url");
+    if (!url) return;
+
+    button.dataset.busy = "1";
+    button.disabled = true;
+    button.setAttribute("aria-busy", "true");
+    var originalHTML = button.innerHTML;
+    var label = button.querySelector("span");
+
+    if (label) label.textContent = "获取中";
+    try {
+      var response = await fetch(url, {
+        headers: { "Accept": "text/plain, */*" },
+        credentials: "same-origin"
+      });
+      if (!response.ok) {
+        throw new Error("HTTP " + response.status);
+      }
+      var text = await response.text();
+      if (!text) {
+        throw new Error("订阅内容为空");
+      }
+      var copied = await writeClipboard(text);
+      if (!copied) {
+        throw new Error("浏览器不允许写入剪贴板");
+      }
+      if (label) label.textContent = "已复制";
+      showToast("已复制");
+      window.setTimeout(function () {
+        button.innerHTML = originalHTML;
+      }, 1500);
+    } catch (error) {
+      button.innerHTML = originalHTML;
+      showToast("获取订阅失败");
+    } finally {
+      button.disabled = false;
+      button.removeAttribute("aria-busy");
+      window.setTimeout(function () {
+        delete button.dataset.busy;
+      }, 180);
+    }
+  }
+
+  document.addEventListener("click", function (event) {
+    var copyTarget = event.target.closest("[data-copy]");
+    if (copyTarget) {
+      event.preventDefault();
+      copyButton(copyTarget);
+      return;
+    }
+
+    var remoteTarget = event.target.closest("[data-copy-url]");
+    if (remoteTarget) {
+      event.preventDefault();
+      copyRemote(remoteTarget);
+    }
+  });
+
+  window.testSpeed = async function (button) {
+    if (!button || button.dataset.busy === "1") return;
+    var nid = button.getAttribute("data-nid");
+    if (!nid) {
+      showToast("缺少节点 ID");
+      return;
+    }
+
+    button.dataset.busy = "1";
+    button.disabled = true;
+    button.classList.remove("is-success");
+    button.classList.add("is-loading");
+    button.textContent = "测速中";
+
+    try {
+      var response = await fetch("/api/speed?id=" + encodeURIComponent(nid), {
+        headers: { "Accept": "application/json" },
+        credentials: "same-origin"
+      });
+      var data = await response.json();
+      if (!response.ok || !data || data.ok === false) {
+        throw new Error((data && data.error) || "节点不可用");
+      }
+
+      var mbps = Number(data.mbps);
+      if (!Number.isFinite(mbps)) {
+        throw new Error("返回数据无效");
+      }
+      button.textContent = mbps.toFixed(mbps >= 100 ? 0 : 1) + " Mbps";
+      button.title = "测速结果：" + mbps.toFixed(2) + " Mbps";
+      button.classList.remove("is-loading");
+      button.classList.add("is-success");
+      showToast("测速完成");
+    } catch (error) {
+      button.textContent = "失败";
+      button.title = error && error.message ? error.message : "测速失败";
+      button.classList.remove("is-loading");
+      showToast("测速失败");
+    } finally {
+      button.disabled = false;
+      window.setTimeout(function () {
+        delete button.dataset.busy;
+      }, 220);
+    }
+  };
+
+  // Compatibility with the previous template's inline handlers.
+  window.copyOne = function (button) {
+    copyButton(button);
+  };
+  window.copyThis = window.copyOne;
+  window.copyAll = function (button) {
+    if (!button.getAttribute("data-copy-url")) {
+      button.setAttribute("data-copy-url", "/sub");
+    }
+    copyRemote(button);
+  };
+
+  function updateSourceMeter() {
+    var okNode = document.querySelector("[data-source-ok]");
+    var meter = document.querySelector("[data-source-meter]");
+    if (!okNode || !meter) return;
+
+    var panel = okNode.closest(".fact");
+    var allText = panel ? panel.textContent : "";
+    var ok = parseInt(okNode.textContent.replace(/[^\d]/g, ""), 10);
+    var values = allText.match(/\d+/g) || [];
+    var all = values.length > 1 ? parseInt(values[values.length - 1], 10) : 0;
+
+    if (!Number.isNaN(ok) && !Number.isNaN(all) && all > 0) {
+      var ratio = Math.max(0, Math.min(100, ok / all * 100));
+      meter.style.width = ratio.toFixed(2) + "%";
+    }
+  }
+
+  function addOverflowTitles() {
+    var nodesToCheck = document.querySelectorAll(
+      ".node-table tbody td:nth-child(2), .node-table tbody td:nth-child(3), .usage, .srctable tbody td:nth-child(2) code"
+    );
+    nodesToCheck.forEach(function (node) {
+      if (!node.title && node.scrollWidth > node.clientWidth + 1) {
+        var text = (node.textContent || "").trim().replace(/\s+/g, " ");
+        if (text) node.title = text;
+      }
+    });
+  }
+
+  updateSourceMeter();
+  window.addEventListener("load", addOverflowTitles, { once: true });
+})();
+</script>
+</body>
+</html>

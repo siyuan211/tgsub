@@ -1,0 +1,350 @@
+# tgsub generated config
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "zhuhai.uk 🇺🇸美国 08"
+    type: "ss"
+    server: "189.24.114.82"
+    port: 15033
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇹🇼台湾 03"
+    type: "ss"
+    server: "82.38.47.27"
+    port: 16121
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇹🇼台湾 04"
+    type: "ss"
+    server: "82.38.47.27"
+    port: 16122
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇳🇱荷兰 01"
+    type: "ss"
+    server: "189.24.114.82"
+    port: 16111
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇬🇧英国 04"
+    type: "ss"
+    server: "189.24.114.82"
+    port: 16192
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇻🇳越南 01"
+    type: "ss"
+    server: "82.38.47.27"
+    port: 40101
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港"
+    type: "ss"
+    server: "82.38.47.27"
+    port: 16194
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇹🇼台湾 01"
+    type: "ss"
+    server: "82.38.47.27"
+    port: 15033
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇮🇱以色列"
+    type: "socks5"
+    server: "109.66.136.35"
+    port: 62000
+    username: "r3ZzP8WW"
+    password: "zdnivBaI"
+  - name: "zhuhai.uk 🇦🇪阿联酋"
+    type: "ss"
+    server: "189.24.114.82"
+    port: 15096
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇯🇵日本 01"
+    type: "ss"
+    server: "82.38.47.27"
+    port: 16123
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇨🇦加拿大 01"
+    type: "vless"
+    server: "www.shopify.com"
+    port: 2083
+    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    udp: true
+    tls: true
+    servername: "v2-eh2.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "v2-eh2.pages.dev"
+  - name: "zhuhai.uk 🇮🇳印度"
+    type: "ss"
+    server: "82.38.47.27"
+    port: 16181
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 06"
+    type: "ss"
+    server: "23.144.252.26"
+    port: 16162
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 04"
+    type: "ss"
+    server: "189.24.114.82"
+    port: 40188
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 05"
+    type: "vless"
+    server: "ue.sbbz.tech"
+    port: 80
+    uuid: "41d4f8b3-2a45-4531-a33b-938e2eebb939"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/videos"
+      headers:
+        Host: "v9-y.douyinvod.com"
+  - name: "zhuhai.uk 🇬🇧英国 05"
+    type: "socks5"
+    server: "94.194.164.203"
+    port: 62000
+    username: "rVkkraqT"
+    password: "2j7CCZQb"
+  - name: "zhuhai.uk 🇪🇸西班牙 06"
+    type: "ss"
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 02"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 05"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇦🇷阿根廷 02"
+    type: "ss"
+    server: "189.24.114.82"
+    port: 16035
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇬🇧英国 03"
+    type: "vless"
+    server: "a80b5386.fi2.h1clayd.click"
+    port: 443
+    uuid: "2ccb06b6-9eac-44eb-ade7-c1e5afb8e7df"
+    udp: true
+    tls: true
+    servername: "a80b5386.fi2.h1clayd.click"
+    reality-opts:
+      public-key: "PslSaSQWP4BZZmkL7irab4FMti8sW6BvoC7ytFjJFyc"
+      short-id: "cc678f10161992a9"
+    client-fingerprint: "firefox"
+  - name: "zhuhai.uk 🇪🇸西班牙 03"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 01"
+    type: "ss"
+    server: "23.144.252.26"
+    port: 16163
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 03"
+    type: "ss"
+    server: "23.144.252.26"
+    port: 40188
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇦🇷阿根廷 01"
+    type: "ss"
+    server: "23.144.252.26"
+    port: 16035
+    cipher: "chacha20-ietf-poly1305"
+    password: "d7b9c93d-43a6-4944-9538-327723bb941a"
+    udp: true
+  - name: "zhuhai.uk 🇳🇱荷兰 02"
+    type: "vless"
+    server: "198.13.53.39"
+    port: 443
+    uuid: "8f21c635-ef0a-4b05-8356-f44d463b6e34"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    reality-opts:
+      public-key: "xxPVgbxguyYuVIml6Eh6ZGcDLO1z0OWKZXfDdUGFv1k"
+      short-id: "7a7cc838"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "zhuhai.uk 🇬🇧英国 05 #2"
+    type: "vless"
+    server: "139.162.20.241"
+    port: 443
+    uuid: "7f0270f9-1abc-4c4f-960d-0a23e32f1eb8"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    reality-opts:
+      public-key: "fG1u2AZj5pgSNWO3MBmkoY6K61xBwnuYX3_z1fSeR0o"
+      short-id: "640c807d"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "🇭🇰 香港 IP 16"
+    type: "ss"
+    server: "n.l.e.6.u.h.j.d.1.hk04-ae5.entry.v51124-6.qpon"
+    port: 808
+    cipher: "aes-256-gcm"
+    password: "9a0ddbed-cd60-3c26-833f-34f0664b0722"
+    udp: true
+  - name: "🇭🇰 香港 IP 21"
+    type: "ss"
+    server: "c.6.x.4.1.o.a.d.1.hk03-ae5.entry.v51124-6.qpon"
+    port: 764
+    cipher: "aes-256-gcm"
+    password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
+    udp: true
+  - name: "🇭🇰 香港 ZhongTong 08"
+    type: "ss"
+    server: "r.5.p.4.h.o.a.d.1.hk08-ae5.entry.v51124-6.qpon"
+    port: 18647
+    cipher: "aes-256-gcm"
+    password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
+    udp: true
+  - name: "🇸🇬 新加坡 Akamai 17"
+    type: "vmess"
+    server: "nsg1.anyco.vip"
+    port: 443
+    uuid: "3811b24a-e41a-46ee-b477-a98209be07b1"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "nsg1.anyco.vip"
+  - name: "🇸🇬 新加坡 Nearoute 01"
+    type: "ss"
+    server: "r.s.p.b.1.w.n.d.1.sg02-ae5.entry.v51124-6.qpon"
+    port: 20079
+    cipher: "aes-256-gcm"
+    password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
+    udp: true
+  - name: "🇭🇰 香港 Ikuuu 03"
+    type: "ss"
+    server: "7.z.e.l.y.6.k.d.1.hk01-ae5.entry.v51124-6.qpon"
+    port: 19276
+    cipher: "aes-256-gcm"
+    password: "9a0ddbed-cd60-3c26-833f-34f0664b0722"
+    udp: true
+  - name: "🇭🇰 香港 ZhongTong 07"
+    type: "ss"
+    server: "m.4.0.v.i.e.g.3.b.hk06-ae5.entry.v51124-1.qpon"
+    port: 1413
+    cipher: "aes-256-gcm"
+    password: "ea1bd78b-84bb-3a3b-87c1-516320ce9ddc"
+    udp: true
+  - name: "🇭🇰 香港 IP 09"
+    type: "ss"
+    server: "d.5.k.4.t.o.a.d.1.hk02-ae5.entry.v51124-6.qpon"
+    port: 14564
+    cipher: "aes-256-gcm"
+    password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
+    udp: true
+  - name: "🇭🇰 香港 ZhongTong 03"
+    type: "ss"
+    server: "m.g.v.i.6.v.4.3.b.hk07-ae5.entry.v51124-1.qpon"
+    port: 1420
+    cipher: "aes-256-gcm"
+    password: "ea1bd78b-84bb-3a3b-87c1-516320ce9ddc"
+    udp: true
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+      - "zhuhai.uk 🇺🇸美国 08"
+      - "zhuhai.uk 🇹🇼台湾 03"
+      - "zhuhai.uk 🇹🇼台湾 04"
+      - "zhuhai.uk 🇳🇱荷兰 01"
+      - "zhuhai.uk 🇬🇧英国 04"
+      - "zhuhai.uk 🇻🇳越南 01"
+      - "zhuhai.uk 🇭🇰香港"
+      - "zhuhai.uk 🇹🇼台湾 01"
+      - "zhuhai.uk 🇮🇱以色列"
+      - "zhuhai.uk 🇦🇪阿联酋"
+      - "zhuhai.uk 🇯🇵日本 01"
+      - "zhuhai.uk 🇨🇦加拿大 01"
+      - "zhuhai.uk 🇮🇳印度"
+      - "zhuhai.uk 🇺🇸美国 06"
+      - "zhuhai.uk 🇺🇸美国 04"
+      - "zhuhai.uk 🇺🇸美国 05"
+      - "zhuhai.uk 🇬🇧英国 05"
+      - "zhuhai.uk 🇪🇸西班牙 06"
+      - "zhuhai.uk 🇪🇸西班牙 02"
+      - "zhuhai.uk 🇪🇸西班牙 05"
+      - "zhuhai.uk 🇦🇷阿根廷 02"
+      - "zhuhai.uk 🇬🇧英国 03"
+      - "zhuhai.uk 🇪🇸西班牙 03"
+      - "zhuhai.uk 🇺🇸美国 01"
+      - "zhuhai.uk 🇺🇸美国 03"
+      - "zhuhai.uk 🇦🇷阿根廷 01"
+      - "zhuhai.uk 🇳🇱荷兰 02"
+      - "zhuhai.uk 🇬🇧英国 05 #2"
+      - "🇭🇰 香港 IP 16"
+      - "🇭🇰 香港 IP 21"
+      - "🇭🇰 香港 ZhongTong 08"
+      - "🇸🇬 新加坡 Akamai 17"
+      - "🇸🇬 新加坡 Nearoute 01"
+      - "🇭🇰 香港 Ikuuu 03"
+      - "🇭🇰 香港 ZhongTong 07"
+      - "🇭🇰 香港 IP 09"
+      - "🇭🇰 香港 ZhongTong 03"
+
+rules:
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

@@ -1,0 +1,319 @@
+# tgsub generated config
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "剩余流量：0"
+    type: "trojan"
+    server: "57.181.38.31"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "距离下次重置剩余：24 天"
+    type: "trojan"
+    server: "57.181.38.31"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "套餐到期：2027-01-23"
+    type: "trojan"
+    server: "57.181.38.31"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "建议：感到卡顿请切换到专线节点"
+    type: "trojan"
+    server: "57.181.38.31"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "放丢失官网:https://love3.p6m6.com"
+    type: "trojan"
+    server: "57.181.38.31"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "放丢失官网2:https://web4.52pokemon.cc"
+    type: "trojan"
+    server: "57.181.38.31"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇭🇰【亚洲】香港01丨直连"
+    server: "112.120.119.146"
+    port: 20000
+    udp: true
+    skip-cert-verify: true
+    sni: "www.shopify.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇭🇰【亚洲】香港02丨直连"
+    server: "112.120.119.146"
+    port: 20000
+    udp: true
+    skip-cert-verify: true
+    sni: "www.shopify.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇭🇰【亚洲】香港03丨直连"
+    server: "209.9.200.205"
+    port: 443
+    udp: true
+    skip-cert-verify: true
+    sni: "www.bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇭🇰【亚洲】香港04丨直连"
+    server: "209.9.200.168"
+    port: 443
+    udp: true
+    skip-cert-verify: true
+    sni: "www.bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇸🇬【亚洲】新加坡01丨直连"
+    server: "192.46.224.164"
+    port: 20000
+    udp: true
+    skip-cert-verify: true
+    sni: "www.bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇸🇬【亚洲】新加坡02丨直连"
+    server: "192.46.224.164"
+    port: 20000
+    udp: true
+    skip-cert-verify: true
+    sni: "www.bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇸🇬【亚洲】新加坡03丨直连"
+    server: "192.46.224.218"
+    port: 20000
+    udp: true
+    skip-cert-verify: true
+    sni: "www.bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇸🇬【亚洲】新加坡04丨直连"
+    server: "192.46.224.218"
+    port: 20000
+    udp: true
+    skip-cert-verify: true
+    sni: "www.bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇸🇬 【亚洲】新加坡01丨Vless"
+    type: "vless"
+    server: "47.129.52.19"
+    port: 443
+    uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    servername: "www.shopify.com"
+  - name: "🇸🇬 【亚洲】新加坡02丨Vless"
+    type: "vless"
+    server: "47.129.240.255"
+    port: 443
+    uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: true
+    client-fingerprint: "ios"
+    servername: "www.shopify.com"
+  - name: "🇯🇵【亚洲】日本01丨Vless"
+    type: "vless"
+    server: "43.207.146.240"
+    port: 443
+    uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: true
+    client-fingerprint: "ios"
+    servername: "www.bing.com"
+  - name: "🇯🇵【亚洲】日本02丨Vless"
+    type: "vless"
+    server: "43.207.146.240"
+    port: 443
+    uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: true
+    client-fingerprint: "chrome"
+    servername: "www.bing.com"
+  - name: "🇯🇵【亚洲】日本03丨测试"
+    type: "trojan"
+    server: "57.181.38.31"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇯🇵【亚洲】日本04丨测试"
+    type: "trojan"
+    server: "57.181.38.31"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇰🇷【亚洲】韩国家宽01三网优化 2x"
+    type: "trojan"
+    server: "211.173.70.65"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "m.sinsangmarket.kr"
+    skip-cert-verify: true
+  - name: "🇰🇷【亚洲】韩国家宽02三网优化 2x"
+    type: "trojan"
+    server: "211.173.70.65"
+    port: 443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "m.sinsangmarket.kr"
+    skip-cert-verify: true
+  - name: "🇺🇸【北美洲】美国01原生丨直连【2x】"
+    server: "172.236.227.137"
+    port: 20000
+    udp: true
+    skip-cert-verify: true
+    sni: "bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇺🇸【北美洲】美国02原生丨直连【2x】"
+    server: "172.236.227.112"
+    port: 20000
+    udp: true
+    skip-cert-verify: true
+    sni: "www.bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇭🇰【亚洲】香港01丨V6【1x】"
+    type: "trojan"
+    server: "pokemonv6-01.pikaholo.com"
+    port: 54357
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.lamer.com.hk"
+    skip-cert-verify: true
+  - name: "🇭🇰【亚洲】香港02丨V6【1x】"
+    type: "trojan"
+    server: "pokemonv6-02.pikaholo.com"
+    port: 54357
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.lamer.com.hk"
+    skip-cert-verify: true
+  - name: "🇸🇬【亚洲】新加坡07丨V6【1x】"
+    type: "trojan"
+    server: "pokemonv6-01.pikaholo.com"
+    port: 54258
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇸🇬【亚洲】新加坡08丨V6【1x】"
+    type: "trojan"
+    server: "pokemonv6-02.pikaholo.com"
+    port: 54258
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇯🇵【亚洲】日本01丨V6【1x】"
+    type: "trojan"
+    server: "pokemonv6-01.pikaholo.com"
+    port: 54261
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇯🇵【亚洲】日本02丨V6【1x】"
+    type: "trojan"
+    server: "pokemonv6-02.pikaholo.com"
+    port: 54261
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇺🇸【北美洲】美国01丨V6【1x】"
+    type: "trojan"
+    server: "pokemonv6-01.pikaholo.com"
+    port: 54273
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇺🇸【北美洲】美国02丨V6【1x】"
+    type: "trojan"
+    server: "pokemonv6-02.pikaholo.com"
+    port: 54273
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+      - "剩余流量：0"
+      - "距离下次重置剩余：24 天"
+      - "套餐到期：2027-01-23"
+      - "建议：感到卡顿请切换到专线节点"
+      - "放丢失官网:https://love3.p6m6.com"
+      - "放丢失官网2:https://web4.52pokemon.cc"
+      - "🇭🇰【亚洲】香港01丨直连"
+      - "🇭🇰【亚洲】香港02丨直连"
+      - "🇭🇰【亚洲】香港03丨直连"
+      - "🇭🇰【亚洲】香港04丨直连"
+      - "🇸🇬【亚洲】新加坡01丨直连"
+      - "🇸🇬【亚洲】新加坡02丨直连"
+      - "🇸🇬【亚洲】新加坡03丨直连"
+      - "🇸🇬【亚洲】新加坡04丨直连"
+      - "🇸🇬 【亚洲】新加坡01丨Vless"
+      - "🇸🇬 【亚洲】新加坡02丨Vless"
+      - "🇯🇵【亚洲】日本01丨Vless"
+      - "🇯🇵【亚洲】日本02丨Vless"
+      - "🇯🇵【亚洲】日本03丨测试"
+      - "🇯🇵【亚洲】日本04丨测试"
+      - "🇰🇷【亚洲】韩国家宽01三网优化 2x"
+      - "🇰🇷【亚洲】韩国家宽02三网优化 2x"
+      - "🇺🇸【北美洲】美国01原生丨直连【2x】"
+      - "🇺🇸【北美洲】美国02原生丨直连【2x】"
+      - "🇭🇰【亚洲】香港01丨V6【1x】"
+      - "🇭🇰【亚洲】香港02丨V6【1x】"
+      - "🇸🇬【亚洲】新加坡07丨V6【1x】"
+      - "🇸🇬【亚洲】新加坡08丨V6【1x】"
+      - "🇯🇵【亚洲】日本01丨V6【1x】"
+      - "🇯🇵【亚洲】日本02丨V6【1x】"
+      - "🇺🇸【北美洲】美国01丨V6【1x】"
+      - "🇺🇸【北美洲】美国02丨V6【1x】"
+
+rules:
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

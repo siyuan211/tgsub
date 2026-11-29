@@ -1,0 +1,1049 @@
+# tgsub generated config
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "zhuhai.uk 🇦🇪阿联酋 01"
+    type: "trojan"
+    server: "156.154.245.83"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇦🇪阿联酋 02"
+    type: "trojan"
+    server: "146.70.37.253"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇦🇱阿尔巴尼亚"
+    type: "trojan"
+    server: "89.125.139.115"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇦🇹奥地利"
+    type: "trojan"
+    server: "92.112.48.149"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇧🇬保加利亚"
+    type: "trojan"
+    server: "eu1.998998.best"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇨🇦加拿大 01"
+    type: "vless"
+    server: "www.shopify.com"
+    port: 2083
+    uuid: "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    udp: true
+    tls: true
+    servername: "v2-eh2.pages.dev"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇨🇦加拿大 03"
+    type: "trojan"
+    server: "162.159.198.1"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇨🇦加拿大 04"
+    type: "trojan"
+    server: "172.66.0.172"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇨🇦加拿大 05"
+    type: "trojan"
+    server: "172.66.0.118"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇨🇦加拿大 06"
+    type: "trojan"
+    server: "104.17.145.145"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇨🇦加拿大 07"
+    type: "trojan"
+    server: "104.26.14.111"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇨🇦加拿大 08"
+    type: "trojan"
+    server: "172.67.67.89"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇨🇦加拿大 09"
+    type: "trojan"
+    server: "104.16.240.177"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇨🇦加拿大 10"
+    type: "trojan"
+    server: "104.19.149.171"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇨🇦加拿大 11"
+    type: "trojan"
+    server: "104.17.145.43"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 01"
+    type: "vmess"
+    server: "mix2.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "server10.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇩🇪德国 02"
+    type: "vmess"
+    server: "uk2-2.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "server3.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇩🇪德国 03"
+    type: "trojan"
+    server: "95.81.72.7"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 04"
+    type: "trojan"
+    server: "217.60.240.190"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 05"
+    type: "trojan"
+    server: "130.17.20.113"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 06"
+    type: "trojan"
+    server: "150.241.100.46"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇩🇪德国 07"
+    type: "trojan"
+    server: "188.68.42.49"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 08"
+    type: "trojan"
+    server: "151.244.201.253"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 09"
+    type: "trojan"
+    server: "49.13.220.198"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 10"
+    type: "trojan"
+    server: "188.245.232.134"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 11"
+    type: "trojan"
+    server: "216.126.229.60"
+    port: 2053
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇩🇪德国 12"
+    type: "trojan"
+    server: "217.60.240.153"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇰丹麦"
+    type: "trojan"
+    server: "5.249.255.116"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇴多米尼加"
+    type: "trojan"
+    server: "181.36.229.212"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇪🇪爱沙尼亚 01"
+    type: "vmess"
+    server: "eu3.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "server40.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇪🇪爱沙尼亚 02"
+    type: "trojan"
+    server: "5.45.115.238"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇪🇸西班牙 01"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 02"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 03"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 04"
+    type: "ss"
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 05"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 06"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 07"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 08"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 09"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 10"
+    type: "trojan"
+    server: "185.114.72.31"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇪🇸西班牙 11"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 12"
+    type: "ss"
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 13"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇫🇮芬兰"
+    type: "trojan"
+    server: "2.27.51.233"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇫🇷法国 01"
+    type: "trojan"
+    server: "37.59.114.37"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇫🇷法国 02"
+    type: "trojan"
+    server: "153.56.171.97"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇬🇧英国 01"
+    type: "vmess"
+    server: "eu2.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "server47.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇬🇧英国 02"
+    type: "trojan"
+    server: "209.97.191.125"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇭🇰香港 01"
+    type: "vmess"
+    server: "hk2.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "server15.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇭🇰香港 02"
+    type: "ss"
+    server: "n.l.e.6.u.h.j.d.1.hk04-ae5.entry.v51124-6.qpon"
+    port: 808
+    cipher: "aes-256-gcm"
+    password: "9a0ddbed-cd60-3c26-833f-34f0664b0722"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 03"
+    type: "ss"
+    server: "c.6.x.4.1.o.a.d.1.hk03-ae5.entry.v51124-6.qpon"
+    port: 764
+    cipher: "aes-256-gcm"
+    password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 04"
+    type: "ss"
+    server: "r.5.p.4.h.o.a.d.1.hk08-ae5.entry.v51124-6.qpon"
+    port: 18647
+    cipher: "aes-256-gcm"
+    password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 05"
+    type: "ss"
+    server: "7.z.e.l.y.6.k.d.1.hk01-ae5.entry.v51124-6.qpon"
+    port: 19276
+    cipher: "aes-256-gcm"
+    password: "9a0ddbed-cd60-3c26-833f-34f0664b0722"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 06"
+    type: "ss"
+    server: "m.4.0.v.i.e.g.3.b.hk06-ae5.entry.v51124-1.qpon"
+    port: 1413
+    cipher: "aes-256-gcm"
+    password: "ea1bd78b-84bb-3a3b-87c1-516320ce9ddc"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 07"
+    type: "ss"
+    server: "d.5.k.4.t.o.a.d.1.hk02-ae5.entry.v51124-6.qpon"
+    port: 14564
+    cipher: "aes-256-gcm"
+    password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 08"
+    type: "anytls"
+    server: "5641sdds.df6h451rh.xin"
+    port: 443
+    password: "0324fbc29561"
+    sni: "images.ctfassets.net"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇭🇰香港 09"
+    type: "trojan"
+    server: "82.27.116.181"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇮🇹意大利 01"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 02"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 03"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 04"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 05"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 06"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 07"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 08"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 09"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇯🇵日本 01"
+    type: "trojan"
+    server: "jp3.998998.best"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇯🇵日本 02"
+    type: "trojan"
+    server: "84.247.157.78"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇯🇵日本 03"
+    type: "vless"
+    server: "64.204.49.143"
+    port: 443
+    uuid: "4204c3de-2973-465f-b5ed-f055a81e27ae"
+    udp: true
+  - name: "zhuhai.uk 🇯🇵日本 04"
+    type: "hysteria2"
+    server: "64.204.49.143"
+    port: 443
+    password: "5dc783605a6829f831a21d86bb913c7a"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇯🇵日本 06"
+    type: "vless"
+    server: "172.104.86.181"
+    port: 443
+    uuid: "010431f3-04f6-4404-a801-b93bf2e3c2b2"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇯🇵日本 07"
+    type: "vless"
+    server: "172.105.203.15"
+    port: 443
+    uuid: "c8c9b995-b4b9-4915-9c7d-dee94aa733ba"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇯🇵日本 08"
+    type: "vless"
+    server: "139.162.91.224"
+    port: 443
+    uuid: "ff3038b1-a2f5-428f-89cd-5d5e4efba8e7"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇰🇷韩国"
+    type: "vmess"
+    server: "jp4.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "nat12.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇲🇩摩尔多瓦"
+    type: "trojan"
+    server: "193.36.38.135"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇲🇽墨西哥 01"
+    type: "trojan"
+    server: "38.213.228.91"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇳🇱荷兰 01"
+    type: "vmess"
+    server: "uk3-2.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "server22.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇳🇱荷兰 02"
+    type: "trojan"
+    server: "uk8.998998.best"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇳🇱荷兰 03"
+    type: "vless"
+    server: "uk1-2.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    tls: true
+    servername: "server13.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇵🇱波兰 01"
+    type: "trojan"
+    server: "94.103.0.67"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇵🇱波兰 02"
+    type: "trojan"
+    server: "81.27.103.181"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇸🇬新加坡 01"
+    type: "vmess"
+    server: "nsg1.anyco.vip"
+    port: 443
+    uuid: "3811b24a-e41a-46ee-b477-a98209be07b1"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "nsg1.anyco.vip"
+  - name: "zhuhai.uk 🇸🇬新加坡 02"
+    type: "ss"
+    server: "r.s.p.b.1.w.n.d.1.sg02-ae5.entry.v51124-6.qpon"
+    port: 20079
+    cipher: "aes-256-gcm"
+    password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
+    udp: true
+  - name: "zhuhai.uk 🇸🇬新加坡 04"
+    type: "trojan"
+    server: "172.104.185.40"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇸🇬新加坡 05"
+    type: "trojan"
+    server: "69.8.133.223"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇸🇬新加坡 06"
+    type: "trojan"
+    server: "178.128.118.19"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇸🇬新加坡 07"
+    type: "trojan"
+    server: "94.237.65.232"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 01"
+    type: "trojan"
+    server: "us3-2.998998.best"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇺🇸美国 02"
+    type: "vmess"
+    server: "us5-1.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "server4.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇺🇸美国 03"
+    type: "vless"
+    server: "us1-1.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    tls: true
+    servername: "server5.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇺🇸美国 04"
+    type: "vless"
+    server: "us2-2.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    tls: true
+    servername: "server6.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇺🇸美国 05"
+    type: "vmess"
+    server: "us16-4.998998.best"
+    port: 443
+    uuid: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "server1.9966338.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇺🇸美国 06"
+    type: "vless"
+    server: "www.visa.com.hk"
+    port: 443
+    uuid: "7136540e-26e9-4a6c-8e8e-de879de12901"
+    udp: true
+    tls: true
+    servername: "us-lax.862400.xyz"
+    client-fingerprint: "random"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇺🇸美国 07"
+    type: "vmess"
+    server: "US032012.westmgreen.com"
+    port: 443
+    uuid: "f378a25e-9d84-4c61-ab9d-dc40e5bca6a2"
+    alterId: 0
+    cipher: "auto"
+    udp: true
+    tls: true
+    servername: "US032012.westmgreen.com"
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇺🇸美国 08"
+    type: "ss"
+    server: "129.146.200.42"
+    port: 50356
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "1KRWYoNOBU1OXV+dLChiRageSP9uIRY2wsJPieRC7kY="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 10"
+    type: "anytls"
+    server: "rtifgjdr.df6h451rh.xin"
+    port: 443
+    password: "2902c46c8493"
+    sni: "rtifgjdr.df6h451rh.xin"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 11"
+    type: "trojan"
+    server: "192.236.172.180"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇺🇸美国 12"
+    type: "trojan"
+    server: "129.159.119.161"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 13"
+    type: "trojan"
+    server: "108.165.191.3"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 14"
+    type: "trojan"
+    server: "132.243.28.205"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 15"
+    type: "trojan"
+    server: "137.184.159.228"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇺🇸美国 16"
+    type: "trojan"
+    server: "134.122.0.192"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server39.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 17"
+    type: "trojan"
+    server: "144.202.91.168"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 18"
+    type: "trojan"
+    server: "198.199.115.61"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat3.xxai.dpdns.org"
+  - name: "zhuhai.uk 🇺🇸美国 19"
+    type: "trojan"
+    server: "140.174.50.208"
+    port: 8443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 20"
+    type: "trojan"
+    server: "188.255.156.209"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "server41.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 21"
+    type: "trojan"
+    server: "45.202.240.234"
+    port: 443
+    password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
+    udp: true
+    sni: "nat11.9966338.xyz"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 22"
+    type: "vless"
+    server: "162.35.101.177"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 25"
+    type: "anytls"
+    server: "signal.lovehk.xyz"
+    port: 443
+    password: "0ab55d04-6834-4d6d-ae22-b328a0d6ccaa"
+    sni: "signal.lovehk.xyz"
+  - name: "zhuhai.uk 🇺🇸美国 26"
+    type: "vless"
+    server: "45.76.172.197"
+    port: 443
+    uuid: "b256c867-a020-48e0-be80-1b079f2613a2"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "zhuhai.uk 🇺🇸美国 27"
+    type: "anytls"
+    server: "signal.lovehk.xyz"
+    port: 443
+    password: "98c394b5-2a27-4be2-b5e5-0daab762c058"
+    sni: "signal.lovehk.xyz"
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+      - "zhuhai.uk 🇦🇪阿联酋 01"
+      - "zhuhai.uk 🇦🇪阿联酋 02"
+      - "zhuhai.uk 🇦🇱阿尔巴尼亚"
+      - "zhuhai.uk 🇦🇹奥地利"
+      - "zhuhai.uk 🇧🇬保加利亚"
+      - "zhuhai.uk 🇨🇦加拿大 01"
+      - "zhuhai.uk 🇨🇦加拿大 03"
+      - "zhuhai.uk 🇨🇦加拿大 04"
+      - "zhuhai.uk 🇨🇦加拿大 05"
+      - "zhuhai.uk 🇨🇦加拿大 06"
+      - "zhuhai.uk 🇨🇦加拿大 07"
+      - "zhuhai.uk 🇨🇦加拿大 08"
+      - "zhuhai.uk 🇨🇦加拿大 09"
+      - "zhuhai.uk 🇨🇦加拿大 10"
+      - "zhuhai.uk 🇨🇦加拿大 11"
+      - "zhuhai.uk 🇩🇪德国 01"
+      - "zhuhai.uk 🇩🇪德国 02"
+      - "zhuhai.uk 🇩🇪德国 03"
+      - "zhuhai.uk 🇩🇪德国 04"
+      - "zhuhai.uk 🇩🇪德国 05"
+      - "zhuhai.uk 🇩🇪德国 06"
+      - "zhuhai.uk 🇩🇪德国 07"
+      - "zhuhai.uk 🇩🇪德国 08"
+      - "zhuhai.uk 🇩🇪德国 09"
+      - "zhuhai.uk 🇩🇪德国 10"
+      - "zhuhai.uk 🇩🇪德国 11"
+      - "zhuhai.uk 🇩🇪德国 12"
+      - "zhuhai.uk 🇩🇰丹麦"
+      - "zhuhai.uk 🇩🇴多米尼加"
+      - "zhuhai.uk 🇪🇪爱沙尼亚 01"
+      - "zhuhai.uk 🇪🇪爱沙尼亚 02"
+      - "zhuhai.uk 🇪🇸西班牙 01"
+      - "zhuhai.uk 🇪🇸西班牙 02"
+      - "zhuhai.uk 🇪🇸西班牙 03"
+      - "zhuhai.uk 🇪🇸西班牙 04"
+      - "zhuhai.uk 🇪🇸西班牙 05"
+      - "zhuhai.uk 🇪🇸西班牙 06"
+      - "zhuhai.uk 🇪🇸西班牙 07"
+      - "zhuhai.uk 🇪🇸西班牙 08"
+      - "zhuhai.uk 🇪🇸西班牙 09"
+      - "zhuhai.uk 🇪🇸西班牙 10"
+      - "zhuhai.uk 🇪🇸西班牙 11"
+      - "zhuhai.uk 🇪🇸西班牙 12"
+      - "zhuhai.uk 🇪🇸西班牙 13"
+      - "zhuhai.uk 🇫🇮芬兰"
+      - "zhuhai.uk 🇫🇷法国 01"
+      - "zhuhai.uk 🇫🇷法国 02"
+      - "zhuhai.uk 🇬🇧英国 01"
+      - "zhuhai.uk 🇬🇧英国 02"
+      - "zhuhai.uk 🇭🇰香港 01"
+      - "zhuhai.uk 🇭🇰香港 02"
+      - "zhuhai.uk 🇭🇰香港 03"
+      - "zhuhai.uk 🇭🇰香港 04"
+      - "zhuhai.uk 🇭🇰香港 05"
+      - "zhuhai.uk 🇭🇰香港 06"
+      - "zhuhai.uk 🇭🇰香港 07"
+      - "zhuhai.uk 🇭🇰香港 08"
+      - "zhuhai.uk 🇭🇰香港 09"
+      - "zhuhai.uk 🇮🇹意大利 01"
+      - "zhuhai.uk 🇮🇹意大利 02"
+      - "zhuhai.uk 🇮🇹意大利 03"
+      - "zhuhai.uk 🇮🇹意大利 04"
+      - "zhuhai.uk 🇮🇹意大利 05"
+      - "zhuhai.uk 🇮🇹意大利 06"
+      - "zhuhai.uk 🇮🇹意大利 07"
+      - "zhuhai.uk 🇮🇹意大利 08"
+      - "zhuhai.uk 🇮🇹意大利 09"
+      - "zhuhai.uk 🇯🇵日本 01"
+      - "zhuhai.uk 🇯🇵日本 02"
+      - "zhuhai.uk 🇯🇵日本 03"
+      - "zhuhai.uk 🇯🇵日本 04"
+      - "zhuhai.uk 🇯🇵日本 06"
+      - "zhuhai.uk 🇯🇵日本 07"
+      - "zhuhai.uk 🇯🇵日本 08"
+      - "zhuhai.uk 🇰🇷韩国"
+      - "zhuhai.uk 🇲🇩摩尔多瓦"
+      - "zhuhai.uk 🇲🇽墨西哥 01"
+      - "zhuhai.uk 🇳🇱荷兰 01"
+      - "zhuhai.uk 🇳🇱荷兰 02"
+      - "zhuhai.uk 🇳🇱荷兰 03"
+      - "zhuhai.uk 🇵🇱波兰 01"
+      - "zhuhai.uk 🇵🇱波兰 02"
+      - "zhuhai.uk 🇸🇬新加坡 01"
+      - "zhuhai.uk 🇸🇬新加坡 02"
+      - "zhuhai.uk 🇸🇬新加坡 04"
+      - "zhuhai.uk 🇸🇬新加坡 05"
+      - "zhuhai.uk 🇸🇬新加坡 06"
+      - "zhuhai.uk 🇸🇬新加坡 07"
+      - "zhuhai.uk 🇺🇸美国 01"
+      - "zhuhai.uk 🇺🇸美国 02"
+      - "zhuhai.uk 🇺🇸美国 03"
+      - "zhuhai.uk 🇺🇸美国 04"
+      - "zhuhai.uk 🇺🇸美国 05"
+      - "zhuhai.uk 🇺🇸美国 06"
+      - "zhuhai.uk 🇺🇸美国 07"
+      - "zhuhai.uk 🇺🇸美国 08"
+      - "zhuhai.uk 🇺🇸美国 10"
+      - "zhuhai.uk 🇺🇸美国 11"
+      - "zhuhai.uk 🇺🇸美国 12"
+      - "zhuhai.uk 🇺🇸美国 13"
+      - "zhuhai.uk 🇺🇸美国 14"
+      - "zhuhai.uk 🇺🇸美国 15"
+      - "zhuhai.uk 🇺🇸美国 16"
+      - "zhuhai.uk 🇺🇸美国 17"
+      - "zhuhai.uk 🇺🇸美国 18"
+      - "zhuhai.uk 🇺🇸美国 19"
+      - "zhuhai.uk 🇺🇸美国 20"
+      - "zhuhai.uk 🇺🇸美国 21"
+      - "zhuhai.uk 🇺🇸美国 22"
+      - "zhuhai.uk 🇺🇸美国 25"
+      - "zhuhai.uk 🇺🇸美国 26"
+      - "zhuhai.uk 🇺🇸美国 27"
+
+rules:
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

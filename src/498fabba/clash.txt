@@ -1,0 +1,1502 @@
+# tgsub generated config
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "zhuhai.uk 🇮🇹意大利 01"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 02"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 03"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 04"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇬🇧英国 01"
+    type: "socks5"
+    server: "82.47.154.48"
+    port: 42000
+    username: "userMGEj"
+    password: "KsySvCAP"
+  - name: "zhuhai.uk 🇮🇹意大利 05"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇯🇵日本 01"
+    type: "socks5"
+    server: "103.248.150.66"
+    port: 42000
+    username: "paZFN3JA"
+    password: "EGJDy5Kg"
+  - name: "zhuhai.uk 🇳🇱荷兰 01"
+    type: "socks5"
+    server: "109.66.136.35"
+    port: 62000
+    username: "r3ZzP8WW"
+    password: "zdnivBaI"
+  - name: "zhuhai.uk 🇹🇭泰国 01"
+    type: "socks5"
+    server: "192.204.14.58"
+    port: 42000
+    username: "2FYbAx8H"
+    password: "3ahWX7l1"
+  - name: "zhuhai.uk 🇸🇬新加坡 01"
+    type: "socks5"
+    server: "109.66.136.194"
+    port: 62000
+    username: "r3ZzP8WW"
+    password: "zdnivBaI"
+  - name: "zhuhai.uk 🇺🇸美国 01"
+    type: "socks5"
+    server: "23.230.200.176"
+    port: 62000
+    username: "u1f0cijj"
+    password: "ppyefe3k"
+  - name: "zhuhai.uk 🇺🇸美国 02"
+    type: "anytls"
+    server: "rtifgjdr.df6h451rh.xin"
+    port: 443
+    password: "2902c46c8493"
+    udp: true
+    sni: "rtifgjdr.df6h451rh.xin"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇯🇵日本 02"
+    type: "vless"
+    server: "172.104.86.181"
+    port: 443
+    uuid: "010431f3-04f6-4404-a801-b93bf2e3c2b2"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    reality-opts:
+      public-key: "ujYDprigWFLxcj4BtitDNa-hoPjIbpSzrnEcqp3cgjk"
+      short-id: "c8559ca1"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "zhuhai.uk 🇺🇸美国 03"
+    type: "vless"
+    server: "45.76.172.197"
+    port: 443
+    uuid: "b256c867-a020-48e0-be80-1b079f2613a2"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    reality-opts:
+      public-key: "Ag8SQ5QdqfHO9pKWA93kqGmH5EQo7Xm5Z4RbPnwPBBE"
+      short-id: "ff3597db"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "zhuhai.uk 🇯🇵日本 03"
+    type: "vless"
+    server: "172.105.203.15"
+    port: 443
+    uuid: "c8c9b995-b4b9-4915-9c7d-dee94aa733ba"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    reality-opts:
+      public-key: "HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA"
+      short-id: "0784b134"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "zhuhai.uk 🇯🇵日本 04"
+    type: "vless"
+    server: "139.162.91.224"
+    port: 443
+    uuid: "ff3038b1-a2f5-428f-89cd-5d5e4efba8e7"
+    udp: true
+    tls: true
+    servername: "itunes.apple.com"
+    reality-opts:
+      public-key: "wmbc3kcjbG9-A9Fi7zaHuRVPH7A7UQkKNNvqyqJtMEk"
+      short-id: "e5b03494"
+    client-fingerprint: "chrome"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "itunes.apple.com"
+  - name: "zhuhai.uk 🇺🇸美国 04"
+    type: "vless"
+    server: "83.141.92.168"
+    port: 443
+    uuid: "a7595994-695d-484e-bfcb-e9fbb73cfa39"
+    udp: true
+    tls: true
+    servername: "sladovna.russianpiwo.fun"
+    reality-opts:
+      public-key: "kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY"
+      short-id: "7a7d19880a9ee786"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇺🇸美国 06"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 07"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 08"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 10"
+    type: "ss"
+    server: "202.50.253.18"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 11"
+    type: "ss"
+    server: "47.85.227.36"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "3NBsnBLanPfG6i3S2GTHineswr6EeSJPb0PCeMQoGoA="
+    udp: true
+  - name: "zhuhai.uk 🇹🇼台湾 01"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 19482
+    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
+    udp: true
+    tls: true
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 02"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 51283
+    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
+    udp: true
+    tls: true
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 03"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 19482
+    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
+    udp: true
+    tls: true
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 04"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 51283
+    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
+    udp: true
+    tls: true
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇷🇺俄罗斯 01"
+    type: "vless"
+    server: "178.248.236.229"
+    port: 443
+    uuid: "a71d6c6d-c95e-4ec1-a892-22e21733bf09"
+    udp: true
+    tls: true
+    servername: "144.hexdey.com"
+    reality-opts:
+      public-key: "_3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0"
+      short-id: "d05a120d3506d2cc"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇷🇺俄罗斯 02"
+    type: "vless"
+    server: "136.148.83.71"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    servername: "wccfu-ru-79dc.my-fade.cloud"
+  - name: "zhuhai.uk 🇳🇱荷兰 02"
+    type: "vless"
+    server: "45.94.36.2"
+    port: 443
+    uuid: "f69e272f-e0e5-4e9d-b180-5be63930cde9"
+    udp: true
+    tls: true
+    servername: "nl.memepn.com"
+    reality-opts:
+      public-key: "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ"
+      short-id: "868419504747f6de"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇭🇰香港 01"
+    type: "vless"
+    server: "31.58.191.93"
+    port: 443
+    uuid: "86420b69-84f9-4726-ab17-fb0a7bc05d8f"
+    udp: true
+    tls: true
+    servername: "n4.fernstatic.com"
+    reality-opts:
+      public-key: "0MSoevDfxrS1SB5IVdzFT2sMmicWY3Q1FjgZWbqsvXo"
+      short-id: "3b1a6acf74e481e7"
+    client-fingerprint: "chrome"
+  - name: "zhuhai.uk 🇬🇧英国 02"
+    type: "vless"
+    server: "2.26.251.236"
+    port: 443
+    uuid: "c16e8cdb-65dd-4049-bc65-14c051b8a6c6"
+    udp: true
+    tls: true
+    servername: "mental-deprivation.ru"
+    reality-opts:
+      public-key: "1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4"
+      short-id: "4ff31b18d1bd8227"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇩🇪德国 01"
+    type: "ss"
+    server: "47.254.128.109"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "zhuhai.uk 🇩🇪德国 02"
+    type: "vless"
+    server: "2.26.251.236"
+    port: 443
+    uuid: "c16e8cdb-65dd-4049-bc65-14c051b8a6c6"
+    udp: true
+    tls: true
+    servername: "mental-deprivation.ru"
+    reality-opts:
+      public-key: "1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4"
+      short-id: "4ff31b18d1bd8227"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇩🇪德国 03"
+    type: "vless"
+    server: "13.141.36.15"
+    port: 443
+    uuid: "2ccb06b6-9eac-44eb-ade7-c1e5afb8e7df"
+    udp: true
+    tls: true
+    servername: "a80b5386.fi2.h1clayd.click"
+    reality-opts:
+      public-key: "PslSaSQWP4BZZmkL7irab4FMti8sW6BvoC7ytFjJFyc"
+      short-id: "cc678f10161992a9"
+    client-fingerprint: "chrome"
+  - name: "zhuhai.uk 🇩🇪德国 04"
+    type: "vless"
+    server: "a80b5386.fi2.h1clayd.click"
+    port: 443
+    uuid: "2ccb06b6-9eac-44eb-ade7-c1e5afb8e7df"
+    udp: true
+    tls: true
+    servername: "a80b5386.fi2.h1clayd.click"
+    reality-opts:
+      public-key: "PslSaSQWP4BZZmkL7irab4FMti8sW6BvoC7ytFjJFyc"
+      short-id: "cc678f10161992a9"
+    client-fingerprint: "firefox"
+  - name: "zhuhai.uk 🇮🇹意大利 06"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 07"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 08"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 01"
+    type: "vless"
+    server: "196.196.149.81"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    udp: true
+    tls: true
+    servername: "7aa271t.es1.h1clayd.click"
+    reality-opts:
+      public-key: "ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE"
+      short-id: "42426c882c5fcd41"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇪🇸西班牙 02"
+    type: "vless"
+    server: "196.196.149.81"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    udp: true
+    tls: true
+    servername: "7aa271t.es1.h1clayd.click"
+    reality-opts:
+      public-key: "ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE"
+      short-id: "42426c882c5fcd41"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇰🇷韩国 01"
+    type: "vless"
+    server: "krd.80782636.xyz"
+    port: 443
+    uuid: "db906786-8c49-4b17-9182-cea680ef954d"
+    udp: true
+    tls: true
+    servername: "krd.80782636.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/kw7x2mq9"
+      headers:
+        Host: "krd.80782636.xyz"
+  - name: "zhuhai.uk 🇰🇷韩国 02"
+    type: "vless"
+    server: "krd.80782636.xyz"
+    port: 443
+    uuid: "db906786-8c49-4b17-9182-cea680ef954d"
+    udp: true
+    tls: true
+    servername: "krd.80782636.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/kw7x2mq9"
+      headers:
+        Host: "krd.80782636.xyz"
+  - name: "zhuhai.uk 🇰🇷韩国 03"
+    type: "vless"
+    server: "8.220.198.29"
+    port: 443
+    uuid: "91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7"
+    udp: true
+    tls: true
+    servername: "www.cloudflare.com"
+    reality-opts:
+      public-key: "8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4"
+      short-id: "ad9e6079"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇭🇰香港 02"
+    type: "vless"
+    server: "172.66.213.98"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "jp4-cdn.nomtf.com"
+    network: "ws"
+    ws-opts:
+      path: "/yn-jp-c31bb94b64f5a54d"
+      headers:
+        Host: "jp4-cdn.nomtf.com"
+  - name: "zhuhai.uk 🇲🇾马来西亚 01"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20047
+    password: "85dd0cc3-fa1b-49be-9e38-a56e8d76ab4b"
+    udp: true
+    sni: "hk.catxstar.com"
+  - name: "zhuhai.uk 🇲🇾马来西亚 02"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20047
+    password: "7ad79fc1-d708-45cb-8bfc-a3cbe1400957"
+    udp: true
+    sni: "hk.catxstar.com"
+  - name: "zhuhai.uk 🇭🇰香港 03"
+    type: "vless"
+    server: "172.66.213.98"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "jp7-cdn.rip.lgbt"
+    network: "ws"
+    ws-opts:
+      path: "/yn-osaka-92dc297651589d772d83a712"
+      headers:
+        Host: "jp7-cdn.rip.lgbt"
+  - name: "zhuhai.uk 🇯🇵日本 05"
+    type: "vless"
+    server: "jp.075661.xyz"
+    port: 46935
+    uuid: "7a87d516-058e-495a-bc09-e527178639b4"
+    udp: true
+    tls: true
+    servername: "yahoo.com"
+    reality-opts:
+      public-key: "MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4"
+      short-id: "e582410c5e3ccd68"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇦🇪阿联酋 01"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20123
+    password: "7ad79fc1-d708-45cb-8bfc-a3cbe1400957"
+    udp: true
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇦🇪阿联酋 02"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20123
+    password: "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9"
+    udp: true
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇮🇳印度 01"
+    type: "vless"
+    server: "104.25.252.78"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇭🇰香港 04"
+    type: "vless"
+    server: "172.66.213.98"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "us5-cdn.xyn.lgbt"
+    network: "ws"
+    ws-opts:
+      path: "/yn-lax-fb366a66e8526ebc4a311464"
+      headers:
+        Host: "us5-cdn.xyn.lgbt"
+  - name: "zhuhai.uk 🇳🇱荷兰 03"
+    type: "vless"
+    server: "krossh-nyxaet-emae.whitenw.net"
+    port: 10473
+    uuid: "53d229e0-3d9a-4ca8-9e2d-9be298534773"
+    udp: true
+    tls: true
+    servername: "wn-nl2.static-s3.org"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "wn-adaptcloud"
+  - name: "zhuhai.uk 🇹🇼台湾 05"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20208
+    password: "85dd0cc3-fa1b-49be-9e38-a56e8d76ab4b"
+    udp: true
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇬🇧英国 03"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20186
+    password: "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9"
+    udp: true
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇬🇧英国 04"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20186
+    password: "85dd0cc3-fa1b-49be-9e38-a56e8d76ab4b"
+    udp: true
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇭🇰香港 05"
+    type: "vless"
+    server: "172.66.213.98"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "us6-cdn.nomtf.com"
+    network: "ws"
+    ws-opts:
+      path: "/yn-den-a7176c54e27810a2072f5c9c"
+      headers:
+        Host: "us6-cdn.nomtf.com"
+  - name: "zhuhai.uk 🇹🇼台湾 06"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20087
+    password: "82a1c880-a864-4966-9cdd-d606ef82a83b"
+    udp: true
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇰🇷韩国 04"
+    type: "vmess"
+    server: "kr.075661.xyz"
+    port: 19283
+    uuid: "3153def6-eecb-414d-88aa-7e59ea525e5d"
+    alterId: 0
+    cipher: "auto"
+    tls: true
+    servername: "kr.075661.xyz"
+    client-fingerprint: "chrome"
+  - name: "zhuhai.uk 🇸🇬新加坡 02"
+    type: "vless"
+    server: "172.64.146.181"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "usc1-cdn.nomtf.com"
+    network: "ws"
+    ws-opts:
+      path: "/d331b1b3145a184565f33eca817fe15bab68"
+      headers:
+        Host: "usc1-cdn.nomtf.com"
+  - name: "zhuhai.uk 🇰🇷韩国 05"
+    type: "vless"
+    server: "104.25.128.15"
+    port: 443
+    uuid: "db906786-8c49-4b17-9182-cea680ef954d"
+    udp: true
+    tls: true
+    servername: "krc.80782636.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/kw7x2mq9"
+      headers:
+        Host: "krc.80782636.xyz"
+  - name: "zhuhai.uk 🇮🇳印度 02"
+    type: "vless"
+    server: "172.64.146.19"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇭🇰香港 06"
+    type: "vless"
+    server: "172.66.213.98"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "sg3-cdn.rip.lgbt"
+    network: "ws"
+    ws-opts:
+      path: "/yn-918c84a83df0"
+      headers:
+        Host: "sg3-cdn.rip.lgbt"
+  - name: "zhuhai.uk 🇭🇰香港 07"
+    type: "vless"
+    server: "172.66.213.98"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "hk3-cdn.nomtf.com"
+    network: "ws"
+    ws-opts:
+      path: "/yn-c51a4c0aa4c1"
+      headers:
+        Host: "hk3-cdn.nomtf.com"
+  - name: "zhuhai.uk 🇸🇬新加坡 03"
+    type: "vless"
+    server: "172.64.146.181"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "sg5-cdn.mtflevel.com"
+    network: "ws"
+    ws-opts:
+      path: "/yn-sgora-7900aa59a2ec7bad755a495c"
+      headers:
+        Host: "sg5-cdn.mtflevel.com"
+  - name: "zhuhai.uk 🇻🇳越南"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20081
+    password: "7ad79fc1-d708-45cb-8bfc-a3cbe1400957"
+    udp: true
+    sni: "hk.catxstar.com"
+  - name: "zhuhai.uk 🇮🇳印度 03"
+    type: "vmess"
+    server: "3xui.995677.xyz"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/vmess/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+    tls: true
+    servername: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇮🇳印度 04"
+    type: "vless"
+    server: "162.159.237.41"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇮🇳印度 05"
+    type: "vless"
+    server: "104.20.26.186"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇮🇳印度 06"
+    type: "vless"
+    server: "104.18.15.246"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇮🇳印度 07"
+    type: "vless"
+    server: "104.17.140.21"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇷🇺俄罗斯 03"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 40040
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇷🇺俄罗斯 04"
+    type: "vless"
+    server: "cdn585.whitenw.net"
+    port: 7489
+    uuid: "53d229e0-3d9a-4ca8-9e2d-9be298534773"
+    udp: true
+    tls: true
+    servername: "cdn13.cloud-cdn.xyz"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "vlgrpc"
+  - name: "zhuhai.uk 🇨🇦加拿大"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 21195
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇮🇳印度 08"
+    type: "vless"
+    server: "172.66.132.236"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇮🇳印度 09"
+    type: "vless"
+    server: "104.17.244.183"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇮🇳印度 10"
+    type: "vless"
+    server: "104.26.8.250"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇮🇳印度 11"
+    type: "vless"
+    server: "162.159.237.112"
+    port: 443
+    uuid: "84d4b268-0a82-4c9d-9517-03ea78e8d505"
+    udp: true
+    tls: true
+    servername: "3xui.995677.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505"
+      headers:
+        Host: "3xui.995677.xyz"
+  - name: "zhuhai.uk 🇹🇼台湾 07"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jssg1.xmsalgirn.com"
+    reality-opts:
+      public-key: "i61R7WrZLeo3pOjltwX6omMBEngQwcabr4VT4s7-FU0"
+      short-id: "43b3b75e292ab1"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 08"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jssg3.xmsalgirn.com"
+    reality-opts:
+      public-key: "pkVHkpCKlf2666zz_res4thnz-X15KUqq4bvWoV87H0"
+      short-id: "3219e0faaa"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 09"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jssg5.xmsalgirn.com"
+    reality-opts:
+      public-key: "WhHAug66SH8VzDt_1t1l1RDd99caagAeHDCOosDaAng"
+      short-id: "b5809e30c429e0"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 10"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jshk3.xmsalgirn.com"
+    reality-opts:
+      public-key: "_JfaT7Ub-w_bG0TR2-5vGf7syJ9IqTP6-jI01w06aWE"
+      short-id: "544029"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 11"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jshk5.xmsalgirn.com"
+    reality-opts:
+      public-key: "rRdeJ9vupSI9r9bYlqxXGjRDXMhTC40KTUezEA2tE3k"
+      short-id: "2ae9edefe7"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 12"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jstw1.xmsalgirn.com"
+    reality-opts:
+      public-key: "ndsfVtYSvfovh7HMyTYH3Uo9RSf1h65aiQLPKFQEDQE"
+      short-id: "f8dc"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 13"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jstw4.xmsalgirn.com"
+    reality-opts:
+      public-key: "XcJ4776wboaYb4gS0TzMBq0IBMnHAjhrNukbDkJVzUg"
+      short-id: "67aa"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 14"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsjp5.xmsalgirn.com"
+    reality-opts:
+      public-key: "6XcwLZIw7LYOByImZVXShVJoelaAQ-M2rPTviyjjah4"
+      short-id: "bae8ef1761"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 15"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jstw3.xmsalgirn.com"
+    reality-opts:
+      public-key: "BEz5RnuNZfuzSNfEY2Y-lBH9pXJT4DLgEBkRTSUIYxI"
+      short-id: "77beeb2a669473db"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 16"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jstw2.xmsalgirn.com"
+    reality-opts:
+      public-key: "8dhLjyiH3GqmFtxXa486joviJUr7cRYzudT_D9JzXzQ"
+      short-id: "aa0dacaac63a66"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 17"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsjp3.xmsalgirn.com"
+    reality-opts:
+      public-key: "dyN2sD_86CSE-nhoOZqpfvEIyVT0eP-mTbSgodoMGSg"
+      short-id: "019e4c0dcc"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 18"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jshk2.xmsalgirn.com"
+    reality-opts:
+      public-key: "l9HkJmXsWW7g5haO-f6GAWmfr4FojAnkpj8NGJd6UDI"
+      short-id: "2a834f"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 19"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsjp1.xmsalgirn.com"
+    reality-opts:
+      public-key: "_2S-HNC4vU4nMdwECBUevzfdbAs_8rXVE_IUZPXnLEA"
+      short-id: "2559"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 20"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsjp4.xmsalgirn.com"
+    reality-opts:
+      public-key: "28ReprMZE8Hs703k4dLU4euJFbsrRm215itfgMZO_Vs"
+      short-id: "7fa67bb1075dae21"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 21"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsjp2.xmsalgirn.com"
+    reality-opts:
+      public-key: "TzDQCV_k64qIT_xFBmJ7KCGjUXNsu2o0pag7i5WGvVE"
+      short-id: "eea7df83c80a"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 22"
+    type: "ss"
+    server: "dlyqv8kg.jhm.qwer123.net"
+    port: 36603
+    cipher: "aes-128-gcm"
+    password: "78f30e05-8bbb-4460-a7e1-df58039d4282"
+    udp: true
+    plugin: "obfs-local;obfs=http;obfs-host=f646e6bf4cb428c6cfaf5389d43d5e09.baidu.com"
+  - name: "zhuhai.uk 🇹🇼台湾 23"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jstw5.xmsalgirn.com"
+    reality-opts:
+      public-key: "hNZDSXUNGYTTC_PfHZqW2xcFX_AVj5ndN9EYeha5-Xc"
+      short-id: "7d91da"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 24"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsus3.xmsalgirn.com"
+    reality-opts:
+      public-key: "Bfozk50fwfl8VzhuO5ZSd-MpKHzBW2ZuwMllOB2lUjE"
+      short-id: "4688acb5c4a5"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 25"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsus2.xmsalgirn.com"
+    reality-opts:
+      public-key: "SEbgJADlGO_mlPgLC0CL3wk0BIpMLUxddxvWD2U9uEM"
+      short-id: "61054c9883c7"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 26"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsus1.xmsalgirn.com"
+    reality-opts:
+      public-key: "dooWMBhQcpHoGB_wrIpOhYFel_yl5zUNwVB_pBZyjm0"
+      short-id: "0f0a5525436d573c"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 27"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsus4.xmsalgirn.com"
+    reality-opts:
+      public-key: "lalClM4GIJPdYR-dHd6_rCOf-l1Gdxn0v166ua_S3Ek"
+      short-id: "b1fb2e5e"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 28"
+    type: "vless"
+    server: "16rgr.bblog-sbed.stagbleenodecc.com"
+    port: 443
+    uuid: "5c9233e1-3c55-405b-8f7e-90fb9379b72c"
+    udp: true
+    tls: true
+    servername: "jsus5.xmsalgirn.com"
+    reality-opts:
+      public-key: "fW1zQk3fk62snjTTAnsxCzb8MRaNRiTxoAo6f8skDTQ"
+      short-id: "dd5e"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇳🇬尼日利亚"
+    type: "trojan"
+    server: "sclass-01.catcat321.com"
+    port: 20103
+    password: "82a1c880-a864-4966-9cdd-d606ef82a83b"
+    udp: true
+    sni: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇩🇪德国 05"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 22084
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇩🇪德国 06"
+    type: "ss"
+    server: "dlyqv8kg.jhm.qwer123.net"
+    port: 36611
+    cipher: "aes-128-gcm"
+    password: "78f30e05-8bbb-4460-a7e1-df58039d4282"
+    udp: true
+    plugin: "obfs-local;obfs=http;obfs-host=f646e6bf4cb428c6cfaf5389d43d5e09.baidu.com"
+  - name: "zhuhai.uk 🇩🇪德国 07"
+    type: "vless"
+    server: "mercedess-ie-ass-moi-interes.xrent.cloud"
+    port: 10469
+    uuid: "53d229e0-3d9a-4ca8-9e2d-9be298534773"
+    udp: true
+    tls: true
+    servername: "wn-de2.static-s3.org"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "wn-adaptcloud"
+  - name: "zhuhai.uk 🇮🇹意大利 09"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 10"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇸🇬新加坡 04"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 40022
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇯🇵日本 06"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 22069
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇯🇵日本 07"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 22044
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇯🇵日本 08"
+    type: "ss"
+    server: "dlyqv8kg.jhm.qwer123.net"
+    port: 36609
+    cipher: "aes-128-gcm"
+    password: "78f30e05-8bbb-4460-a7e1-df58039d4282"
+    udp: true
+    plugin: "obfs-local;obfs=http;obfs-host=f646e6bf4cb428c6cfaf5389d43d5e09.baidu.com"
+  - name: "zhuhai.uk 🇯🇵日本 09"
+    type: "ss"
+    server: "dlyqv8kg.jhm.qwer123.net"
+    port: 36610
+    cipher: "aes-128-gcm"
+    password: "78f30e05-8bbb-4460-a7e1-df58039d4282"
+    udp: true
+    plugin: "obfs-local;obfs=http;obfs-host=f646e6bf4cb428c6cfaf5389d43d5e09.baidu.com"
+  - name: "zhuhai.uk 🇫🇷法国"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 21191
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇵🇱波兰"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 35031
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇹🇭泰国 02"
+    type: "vmess"
+    server: "8.213.211.160"
+    port: 18565
+    uuid: "853a251f-de85-40cc-84a6-ab8748c7258c"
+    alterId: 0
+    cipher: "auto"
+  - name: "zhuhai.uk 🇹🇭泰国 03"
+    type: "vmess"
+    server: "47.87.64.133"
+    port: 18565
+    uuid: "853a251f-de85-40cc-84a6-ab8748c7258c"
+    alterId: 0
+    cipher: "auto"
+  - name: "zhuhai.uk 🇮🇪爱尔兰"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 21196
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇪🇪爱沙尼亚"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 35194
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇷🇴罗马尼亚"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 35038
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 12"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 40032
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 13"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 40030
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇺🇸美国 14"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 40031
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇬🇧英国 05"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 21193
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇦🇱阿尔巴尼亚"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 35190
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇰🇷韩国 06"
+    type: "ss"
+    server: "119.28.150.131"
+    port: 4434
+    cipher: "aes-256-gcm"
+    password: "dXP0rIi4TPrbqxR938oQDw=="
+    udp: true
+  - name: "zhuhai.uk 🇰🇷韩国 07"
+    type: "ss"
+    server: "8.220.208.78"
+    port: 8388
+    cipher: "chacha20-ietf-poly1305"
+    password: "wenz@1997"
+    udp: true
+  - name: "zhuhai.uk 🇰🇷韩国 08"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 40027
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 08"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 22090
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 09"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 40000
+    cipher: "aes-128-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 10"
+    type: "ss"
+    server: "d8ea736ec7fd7037.lebufflonfermegroup.us"
+    port: 22061
+    cipher: "aes-256-gcm"
+    password: "dffdede3-30a5-480f-af34-c0549e2ed815"
+    udp: true
+  - name: "zhuhai.uk 🇭🇰香港 11"
+    type: "ss"
+    server: "dlyqv8kg.jhm.qwer123.net"
+    port: 36602
+    cipher: "aes-128-gcm"
+    password: "78f30e05-8bbb-4460-a7e1-df58039d4282"
+    udp: true
+    plugin: "obfs-local;obfs=http;obfs-host=f646e6bf4cb428c6cfaf5389d43d5e09.baidu.com"
+  - name: "zhuhai.uk 🇹🇼台湾 29"
+    type: "vless"
+    server: "36.235.60.105"
+    port: 443
+    uuid: "366449c5-ac1e-4314-8142-27a6b1c8c0fb"
+    udp: true
+    tls: true
+    servername: "www.cht.com.tw"
+    reality-opts:
+      public-key: "bpJtQPN7e5Umx2n5syvDiZNsS6ZFP51fI-jYV60OnWU"
+      short-id: "77a925f36d18c642"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "end-gfw-kr3-VLESS"
+    type: "vless"
+    server: "43.202.42.44"
+    port: 2087
+    uuid: "bf5129f1-31f5-4edf-a07a-27ec31b26c1d"
+    udp: true
+    tls: true
+    servername: "www.roverdyn.com"
+    reality-opts:
+      public-key: "AAYhSMyOgyytc9fhznqZtWFV-XZJ9t1vwV6vzGaWUi0"
+      short-id: "3208691e9b9f3369"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+      - "zhuhai.uk 🇮🇹意大利 01"
+      - "zhuhai.uk 🇮🇹意大利 02"
+      - "zhuhai.uk 🇮🇹意大利 03"
+      - "zhuhai.uk 🇮🇹意大利 04"
+      - "zhuhai.uk 🇬🇧英国 01"
+      - "zhuhai.uk 🇮🇹意大利 05"
+      - "zhuhai.uk 🇯🇵日本 01"
+      - "zhuhai.uk 🇳🇱荷兰 01"
+      - "zhuhai.uk 🇹🇭泰国 01"
+      - "zhuhai.uk 🇸🇬新加坡 01"
+      - "zhuhai.uk 🇺🇸美国 01"
+      - "zhuhai.uk 🇺🇸美国 02"
+      - "zhuhai.uk 🇯🇵日本 02"
+      - "zhuhai.uk 🇺🇸美国 03"
+      - "zhuhai.uk 🇯🇵日本 03"
+      - "zhuhai.uk 🇯🇵日本 04"
+      - "zhuhai.uk 🇺🇸美国 04"
+      - "zhuhai.uk 🇺🇸美国 06"
+      - "zhuhai.uk 🇺🇸美国 07"
+      - "zhuhai.uk 🇺🇸美国 08"
+      - "zhuhai.uk 🇺🇸美国 10"
+      - "zhuhai.uk 🇺🇸美国 11"
+      - "zhuhai.uk 🇹🇼台湾 01"
+      - "zhuhai.uk 🇹🇼台湾 02"
+      - "zhuhai.uk 🇹🇼台湾 03"
+      - "zhuhai.uk 🇹🇼台湾 04"
+      - "zhuhai.uk 🇷🇺俄罗斯 01"
+      - "zhuhai.uk 🇷🇺俄罗斯 02"
+      - "zhuhai.uk 🇳🇱荷兰 02"
+      - "zhuhai.uk 🇭🇰香港 01"
+      - "zhuhai.uk 🇬🇧英国 02"
+      - "zhuhai.uk 🇩🇪德国 01"
+      - "zhuhai.uk 🇩🇪德国 02"
+      - "zhuhai.uk 🇩🇪德国 03"
+      - "zhuhai.uk 🇩🇪德国 04"
+      - "zhuhai.uk 🇮🇹意大利 06"
+      - "zhuhai.uk 🇮🇹意大利 07"
+      - "zhuhai.uk 🇮🇹意大利 08"
+      - "zhuhai.uk 🇪🇸西班牙 01"
+      - "zhuhai.uk 🇪🇸西班牙 02"
+      - "zhuhai.uk 🇰🇷韩国 01"
+      - "zhuhai.uk 🇰🇷韩国 02"
+      - "zhuhai.uk 🇰🇷韩国 03"
+      - "zhuhai.uk 🇭🇰香港 02"
+      - "zhuhai.uk 🇲🇾马来西亚 01"
+      - "zhuhai.uk 🇲🇾马来西亚 02"
+      - "zhuhai.uk 🇭🇰香港 03"
+      - "zhuhai.uk 🇯🇵日本 05"
+      - "zhuhai.uk 🇦🇪阿联酋 01"
+      - "zhuhai.uk 🇦🇪阿联酋 02"
+      - "zhuhai.uk 🇮🇳印度 01"
+      - "zhuhai.uk 🇭🇰香港 04"
+      - "zhuhai.uk 🇳🇱荷兰 03"
+      - "zhuhai.uk 🇹🇼台湾 05"
+      - "zhuhai.uk 🇬🇧英国 03"
+      - "zhuhai.uk 🇬🇧英国 04"
+      - "zhuhai.uk 🇭🇰香港 05"
+      - "zhuhai.uk 🇹🇼台湾 06"
+      - "zhuhai.uk 🇰🇷韩国 04"
+      - "zhuhai.uk 🇸🇬新加坡 02"
+      - "zhuhai.uk 🇰🇷韩国 05"
+      - "zhuhai.uk 🇮🇳印度 02"
+      - "zhuhai.uk 🇭🇰香港 06"
+      - "zhuhai.uk 🇭🇰香港 07"
+      - "zhuhai.uk 🇸🇬新加坡 03"
+      - "zhuhai.uk 🇻🇳越南"
+      - "zhuhai.uk 🇮🇳印度 03"
+      - "zhuhai.uk 🇮🇳印度 04"
+      - "zhuhai.uk 🇮🇳印度 05"
+      - "zhuhai.uk 🇮🇳印度 06"
+      - "zhuhai.uk 🇮🇳印度 07"
+      - "zhuhai.uk 🇷🇺俄罗斯 03"
+      - "zhuhai.uk 🇷🇺俄罗斯 04"
+      - "zhuhai.uk 🇨🇦加拿大"
+      - "zhuhai.uk 🇮🇳印度 08"
+      - "zhuhai.uk 🇮🇳印度 09"
+      - "zhuhai.uk 🇮🇳印度 10"
+      - "zhuhai.uk 🇮🇳印度 11"
+      - "zhuhai.uk 🇹🇼台湾 07"
+      - "zhuhai.uk 🇹🇼台湾 08"
+      - "zhuhai.uk 🇹🇼台湾 09"
+      - "zhuhai.uk 🇹🇼台湾 10"
+      - "zhuhai.uk 🇹🇼台湾 11"
+      - "zhuhai.uk 🇹🇼台湾 12"
+      - "zhuhai.uk 🇹🇼台湾 13"
+      - "zhuhai.uk 🇹🇼台湾 14"
+      - "zhuhai.uk 🇹🇼台湾 15"
+      - "zhuhai.uk 🇹🇼台湾 16"
+      - "zhuhai.uk 🇹🇼台湾 17"
+      - "zhuhai.uk 🇹🇼台湾 18"
+      - "zhuhai.uk 🇹🇼台湾 19"
+      - "zhuhai.uk 🇹🇼台湾 20"
+      - "zhuhai.uk 🇹🇼台湾 21"
+      - "zhuhai.uk 🇹🇼台湾 22"
+      - "zhuhai.uk 🇹🇼台湾 23"
+      - "zhuhai.uk 🇹🇼台湾 24"
+      - "zhuhai.uk 🇹🇼台湾 25"
+      - "zhuhai.uk 🇹🇼台湾 26"
+      - "zhuhai.uk 🇹🇼台湾 27"
+      - "zhuhai.uk 🇹🇼台湾 28"
+      - "zhuhai.uk 🇳🇬尼日利亚"
+      - "zhuhai.uk 🇩🇪德国 05"
+      - "zhuhai.uk 🇩🇪德国 06"
+      - "zhuhai.uk 🇩🇪德国 07"
+      - "zhuhai.uk 🇮🇹意大利 09"
+      - "zhuhai.uk 🇮🇹意大利 10"
+      - "zhuhai.uk 🇸🇬新加坡 04"
+      - "zhuhai.uk 🇯🇵日本 06"
+      - "zhuhai.uk 🇯🇵日本 07"
+      - "zhuhai.uk 🇯🇵日本 08"
+      - "zhuhai.uk 🇯🇵日本 09"
+      - "zhuhai.uk 🇫🇷法国"
+      - "zhuhai.uk 🇵🇱波兰"
+      - "zhuhai.uk 🇹🇭泰国 02"
+      - "zhuhai.uk 🇹🇭泰国 03"
+      - "zhuhai.uk 🇮🇪爱尔兰"
+      - "zhuhai.uk 🇪🇪爱沙尼亚"
+      - "zhuhai.uk 🇷🇴罗马尼亚"
+      - "zhuhai.uk 🇺🇸美国 12"
+      - "zhuhai.uk 🇺🇸美国 13"
+      - "zhuhai.uk 🇺🇸美国 14"
+      - "zhuhai.uk 🇬🇧英国 05"
+      - "zhuhai.uk 🇦🇱阿尔巴尼亚"
+      - "zhuhai.uk 🇰🇷韩国 06"
+      - "zhuhai.uk 🇰🇷韩国 07"
+      - "zhuhai.uk 🇰🇷韩国 08"
+      - "zhuhai.uk 🇭🇰香港 08"
+      - "zhuhai.uk 🇭🇰香港 09"
+      - "zhuhai.uk 🇭🇰香港 10"
+      - "zhuhai.uk 🇭🇰香港 11"
+      - "zhuhai.uk 🇹🇼台湾 29"
+      - "end-gfw-kr3-VLESS"
+
+rules:
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

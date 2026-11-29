@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>节点自检 · zhuhai.uk · 2026-11-26 · 98 节点</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0a0c10;color:#e6ebf2;
+ font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:#7fd4ff;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:34px 20px 70px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+ padding-bottom:16px;border-bottom:1px solid #1a2028;margin-bottom:20px}
+.crumb{font-size:13px;color:#7d8899}
+h1{margin:6px 0 4px;font-size:24px;letter-spacing:-.01em}
+.meta{color:#6f7b89;font-size:12.5px;font-family:ui-monospace,Menlo,monospace}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid #242f3b;
+ background:#131a22;color:#c9d6e3;padding:9px 16px;transition:.15s}
+button:hover{border-color:#3a5270;color:#fff}
+button.primary{background:linear-gradient(180deg,#1f7d5c,#186248);border-color:#2b8f6a;color:#eafff5;font-weight:600}
+button:disabled{opacity:.55;cursor:default}
+.stats{display:flex;flex-wrap:wrap;gap:0;border:1px solid #1a2028;border-radius:10px;overflow:hidden;margin-bottom:18px}
+.stats>div{flex:1 1 120px;padding:12px 16px;border-left:1px solid #1a2028}
+.stats>div:first-child{border-left:0}
+.stats b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.stats span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6f7b89}
+table{width:100%;border-collapse:collapse;background:#0e131a;border:1px solid #1a2028;border-radius:10px;overflow:hidden}
+th{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6f7b89;
+ padding:10px 12px;background:#0c1116;border-bottom:1px solid #1a2028;font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid #151c24;font-size:13px}
+tr:last-child td{border-bottom:0}
+tr:hover td{background:#111820}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:#8b9aab}
+.pill{display:inline-block;font-family:ui-monospace,Menlo,monospace;font-size:10.5px;
+ letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:4px;background:#161e27;color:#8b9cad}
+.lat{font-family:ui-monospace,Menlo,monospace;font-size:12px;padding:2px 7px;border-radius:4px}
+.lat.good{background:#12241b;color:#79d3a0}
+.lat.warn{background:#2a2415;color:#dcbe78}
+.lat.slow{background:#2a1a1a;color:#e0918c}
+.lat.bad{background:#2a1414;color:#f08a8a}
+.lat.wait{background:#161e27;color:#7c8894}
+.tiny{padding:6px 11px;border-radius:7px;border:1px solid #212b36;background:#131a22;color:#93a1b2;font-size:12px}
+.tiny:hover{border-color:#3a5270;color:#fff}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,12px);opacity:0;
+ background:#14201a;border:1px solid #2b6a52;color:#b9f5d8;padding:9px 16px;border-radius:8px;
+ font-size:13px;transition:.2s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+footer{margin-top:26px;color:#5f6a76;font-size:12px}
+
+.bar-wrap{margin:6px 0 16px}
+.bar-bg{height:8px;border-radius:99px;background:#141c25;overflow:hidden}
+.bar-fill{height:100%;width:0;background:linear-gradient(90deg,#2bb98a,#4de0a8);transition:width .4s}
+.bar-text{margin-top:6px;font-size:12px;color:#7c8894;font-family:ui-monospace,Menlo,monospace}
+</style></head><body><div class="wrap">
+<div class="top">
+  <div>
+    <div class="crumb"><a href="/">← 返回订阅列表</a> / 单源自检</div>
+    <h1>zhuhai.uk · 2026-11-26 · 98 节点</h1>
+    <div class="meta">https://zhuhai.uk/subs/TG-%40dns68-9786f004ac50.txt</div>
+  </div>
+  <div class="meta">2026-11-26</div>
+</div>
+
+<div class="stats">
+  <div><b id="s-total">98</b><span>节点</span></div>
+  <div><b id="s-alive">—</b><span>可连</span></div>
+  <div><b id="s-dead">—</b><span>超时</span></div>
+  <div><b id="s-avg">—</b><span>平均延迟</span></div>
+</div>
+
+<div class="bar">
+  <button class="primary" style="display:none" id="btn-probe" onclick="probeAll()">测全部延迟</button>
+  <button class="primary" style="display:none" id="btn-batch" onclick="batchAll()">测全部速度</button>
+  <button onclick="location.reload()">刷新页面</button>
+  <span class="meta" id="probe-note">这是镜像页，只展示最近一次的探测结果；测速请回主站</span>
+  <span class="meta" id="batch-note"></span>
+</div>
+
+<div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" id="bar-fill"></div></div></div>
+<table>
+  <thead><tr>
+    <th style="width:74px">协议</th><th>节点名称</th><th style="width:200px">地址</th>
+    <th style="width:84px">延迟</th><th style="width:96px">速度</th><th style="width:96px">单测</th>
+  </tr></thead>
+  <tbody>
+  <tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇯🇵日本 03</td><td class='mono'>47.245.32.129:5555</td><td><span class='lat good'>126 ms</span></td><td class='mono' data-speed='c163d0673643'>—</td><td><button class='tiny' data-nid='c163d0673643' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>anytls</span></td><td>zhuhai.uk 🇺🇸美国 01</td><td class='mono'>rtifgjdr.df6h451rh.xin:443</td><td><span class='lat slow'>947 ms</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇭🇰香港 02</td><td class='mono'>aws-link4.lxyun.xyz:443</td><td><span class='lat slow'>964 ms</span></td><td class='mono' data-speed='1f00fdd8cf8b'>—</td><td><button class='tiny' data-nid='1f00fdd8cf8b' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>zhuhai.uk 🇸🇬新加坡 01</td><td class='mono'>8.222.172.146:54327</td><td><span class='lat good'>176 ms</span></td><td class='mono' data-speed='ded46ccf15a9'>—</td><td><button class='tiny' data-nid='ded46ccf15a9' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇸🇬新加坡 03</td><td class='mono'>aws-link9.lxyun.xyz:443</td><td><span class='lat slow'>671 ms</span></td><td class='mono' data-speed='811a8c884f03'>—</td><td><button class='tiny' data-nid='811a8c884f03' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇯🇵日本 02</td><td class='mono'>aws-link23.lxyun.xyz:443</td><td><span class='lat slow'>1096 ms</span></td><td class='mono' data-speed='30d5a9a4a447'>—</td><td><button class='tiny' data-nid='30d5a9a4a447' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>anytls</span></td><td>zhuhai.uk 🇯🇵日本 05</td><td class='mono'>media.gosthk.site:57180</td><td><span class='lat slow'>6786 ms</span></td><td class='mono' data-speed='b9cd7b34204c'>—</td><td><button class='tiny' data-nid='b9cd7b34204c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>socks</span></td><td>zhuhai.uk 🇹🇭泰国 04</td><td class='mono'>192.204.15.192:42000</td><td><span class='lat good'>190 ms</span></td><td class='mono' data-speed='6d1febbe4144'>—</td><td><button class='tiny' data-nid='6d1febbe4144' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇭🇰香港 01</td><td class='mono'>aws-link1.lxyun.xyz:443</td><td><span class='lat slow'>6506 ms</span></td><td class='mono' data-speed='2b80e1fba5b4'>—</td><td><button class='tiny' data-nid='2b80e1fba5b4' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>socks</span></td><td>zhuhai.uk 🇬🇧英国 01</td><td class='mono'>82.47.152.174:42000</td><td><span class='lat warn'>201 ms</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇩🇪德国 03</td><td class='mono'>78.159.240.62:2053</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='db7a548bce05'>—</td><td><button class='tiny' data-nid='db7a548bce05' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>socks</span></td><td>zhuhai.uk 🇮🇱以色列 02</td><td class='mono'>109.66.136.194:62000</td><td><span class='lat warn'>232 ms</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇷🇺俄罗斯 09</td><td class='mono'>45.150.37.169:443</td><td><span class='lat slow'>784 ms</span></td><td class='mono' data-speed='163757ae1058'>—</td><td><button class='tiny' data-nid='163757ae1058' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇳🇱荷兰 04</td><td class='mono'>51.194.118.38:443</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='6347ac3df749'>—</td><td><button class='tiny' data-nid='6347ac3df749' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>vps-trojan-ws-cf</td><td class='mono'>3x-sub.linzhonghong.com:443</td><td><span class='lat good'>28 ms</span></td><td class='mono' data-speed='410876d5922c'>—</td><td><button class='tiny' data-nid='410876d5922c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>zhuhai.uk 🇯🇵日本 01</td><td class='mono'>JP032004.ssgreen.org:443</td><td><span class='lat good'>24 ms</span></td><td class='mono' data-speed='c0c4afe3445c'>—</td><td><button class='tiny' data-nid='c0c4afe3445c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>vps-vless-ws-cf</td><td class='mono'>3x-sub.linzhonghong.com:443</td><td><span class='lat good'>28 ms</span></td><td class='mono' data-speed='2dc4b39adf00'>—</td><td><button class='tiny' data-nid='2dc4b39adf00' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>socks</span></td><td>zhuhai.uk 🇬🇧英国 13</td><td class='mono'>82.47.152.174:42000</td><td><span class='lat warn'>201 ms</span></td><td class='mono' data-speed='875c71526368'>—</td><td><button class='tiny' data-nid='875c71526368' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>zhuhai.uk 🇬🇧英国 04</td><td class='mono'>yg2.needss.top:12007</td><td><span class='lat good'>161 ms</span></td><td class='mono' data-speed='4610563887dd'>—</td><td><button class='tiny' data-nid='4610563887dd' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇷🇺俄罗斯 08</td><td class='mono'>213.183.45.23:8450</td><td><span class='lat slow'>1051 ms</span></td><td class='mono' data-speed='6d79283dfdca'>—</td><td><button class='tiny' data-nid='6d79283dfdca' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>hysteria2</span></td><td>zhuhai.uk 🇬🇷希腊 01</td><td class='mono'>128.254.186.190:13337</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>zhuhai.uk 🇺🇸美国 04</td><td class='mono'>US032023.ssgreen.org:443</td><td><span class='lat good'>14 ms</span></td><td class='mono' data-speed='94e60af826ee'>—</td><td><button class='tiny' data-nid='94e60af826ee' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>zhuhai.uk 🇬🇧英国 10</td><td class='mono'>yg2.needss.top:12007</td><td><span class='lat good'>161 ms</span></td><td class='mono' data-speed='65c0211e81b7'>—</td><td><button class='tiny' data-nid='65c0211e81b7' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇩🇪德国 02</td><td class='mono'>free.fugui.lol:19482</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='5a463e15a573'>—</td><td><button class='tiny' data-nid='5a463e15a573' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇳🇱荷兰 02</td><td class='mono'>140.235.99.129:8443</td><td><span class='lat slow'>611 ms</span></td><td class='mono' data-speed='9fda395b4a78'>—</td><td><button class='tiny' data-nid='9fda395b4a78' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇩🇪德国 04</td><td class='mono'>5.83.142.50:443</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='ff1c2cfb9778'>—</td><td><button class='tiny' data-nid='ff1c2cfb9778' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇪🇸西班牙 08</td><td class='mono'>202.50.253.90:19999</td><td><span class='lat good'>160 ms</span></td><td class='mono' data-speed='96d794faa971'>—</td><td><button class='tiny' data-nid='96d794faa971' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇯🇵日本 04</td><td class='mono'>8.216.9.217:5555</td><td><span class='lat good'>123 ms</span></td><td class='mono' data-speed='943f99cf8c37'>—</td><td><button class='tiny' data-nid='943f99cf8c37' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇱🇹立陶宛</td><td class='mono'>213.183.45.23:8450</td><td><span class='lat slow'>1051 ms</span></td><td class='mono' data-speed='ac861a38a87c'>—</td><td><button class='tiny' data-nid='ac861a38a87c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇪🇸西班牙 07</td><td class='mono'>202.50.253.72:19999</td><td><span class='lat good'>198 ms</span></td><td class='mono' data-speed='e76a4d56a654'>—</td><td><button class='tiny' data-nid='e76a4d56a654' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>zhuhai.uk 🇺🇸美国 15</td><td class='mono'>US032020.ssgreen.org:443</td><td><span class='lat good'>27 ms</span></td><td class='mono' data-speed='e65a0745af37'>—</td><td><button class='tiny' data-nid='e65a0745af37' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇷🇺俄罗斯 07</td><td class='mono'>176.114.95.249:443</td><td><span class='lat good'>169 ms</span></td><td class='mono' data-speed='805ca21fae83'>—</td><td><button class='tiny' data-nid='805ca21fae83' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇪🇸西班牙 04</td><td class='mono'>202.50.253.45:19999</td><td><span class='lat good'>173 ms</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>socks</span></td><td>zhuhai.uk 🇬🇧英国 06</td><td class='mono'>94.194.165.32:62000</td><td><span class='lat good'>87 ms</span></td><td class='mono' data-speed='565de1548658'>—</td><td><button class='tiny' data-nid='565de1548658' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>wireguard</span></td><td>zhuhai.uk 🇺🇸美国 03</td><td class='mono'>188.114.97.168:1018</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='c79e777cc099'>—</td><td><button class='tiny' data-nid='c79e777cc099' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇷🇺俄罗斯 02</td><td class='mono'>178.248.236.229:443</td><td><span class='lat slow'>690 ms</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇧🇷巴西</td><td class='mono'>193.233.89.130:8443</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='2503b971b664'>—</td><td><button class='tiny' data-nid='2503b971b664' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇪🇸西班牙 01</td><td class='mono'>202.50.253.90:19999</td><td><span class='lat good'>160 ms</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>wireguard</span></td><td>zhuhai.uk 🇺🇸美国 02</td><td class='mono'>188.114.97.6:7281</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='602ad01751d5'>—</td><td><button class='tiny' data-nid='602ad01751d5' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇪🇸西班牙 09</td><td class='mono'>202.50.253.99:19999</td><td><span class='lat good'>160 ms</span></td><td class='mono' data-speed='22b28ed4162e'>—</td><td><button class='tiny' data-nid='22b28ed4162e' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇷🇺俄罗斯 05</td><td class='mono'>178.248.236.229:443</td><td><span class='lat slow'>690 ms</span></td><td class='mono' data-speed='a0282582fc7f'>—</td><td><button class='tiny' data-nid='a0282582fc7f' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇷🇺俄罗斯 04</td><td class='mono'>178.248.236.229:443</td><td><span class='lat slow'>690 ms</span></td><td class='mono' data-speed='f488bfb72f6f'>—</td><td><button class='tiny' data-nid='f488bfb72f6f' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇷🇺俄罗斯 03</td><td class='mono'>213.183.41.31:8459</td><td><span class='lat slow'>1154 ms</span></td><td class='mono' data-speed='f53528a75c33'>—</td><td><button class='tiny' data-nid='f53528a75c33' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇸🇬新加坡 04</td><td class='mono'>cfyes.7770008.xyz:443</td><td><span class='lat warn'>544 ms</span></td><td class='mono' data-speed='b35ca827a08e'>—</td><td><button class='tiny' data-nid='b35ca827a08e' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇪🇸西班牙 05</td><td class='mono'>202.50.253.45:19999</td><td><span class='lat good'>173 ms</span></td><td class='mono' data-speed='ba30d8028e83'>—</td><td><button class='tiny' data-nid='ba30d8028e83' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇨🇦加拿大 03</td><td class='mono'>www.visa.com.hk:443</td><td><span class='lat slow'>1504 ms</span></td><td class='mono' data-speed='94d068bbd1fc'>—</td><td><button class='tiny' data-nid='94d068bbd1fc' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇪🇸西班牙 03</td><td class='mono'>202.50.253.72:19999</td><td><span class='lat good'>198 ms</span></td><td class='mono' data-speed='60cc123dc307'>—</td><td><button class='tiny' data-nid='60cc123dc307' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇨🇦加拿大 04</td><td class='mono'>213.183.41.31:8463</td><td><span class='lat slow'>3638 ms</span></td><td class='mono' data-speed='990ea5a73df0'>—</td><td><button class='tiny' data-nid='990ea5a73df0' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇨🇦加拿大 01</td><td class='mono'>213.183.41.31:8463</td><td><span class='lat slow'>3638 ms</span></td><td class='mono' data-speed='3ed0e7c221be'>—</td><td><button class='tiny' data-nid='3ed0e7c221be' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇩🇪德国 05</td><td class='mono'>8a2e72t.nl20.h1clayd.shop:443</td><td><span class='lat slow'>2561 ms</span></td><td class='mono' data-speed='68325ed9c5db'>—</td><td><button class='tiny' data-nid='68325ed9c5db' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇷🇺俄罗斯 01</td><td class='mono'>136.148.83.71:443</td><td><span class='lat slow'>1947 ms</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇺🇸美国 11</td><td class='mono'>162.35.101.177:443</td><td><span class='lat slow'>1881 ms</span></td><td class='mono' data-speed='957808898ece'>—</td><td><button class='tiny' data-nid='957808898ece' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>zhuhai.uk 🇪🇸西班牙 02</td><td class='mono'>202.50.253.99:19999</td><td><span class='lat good'>160 ms</span></td><td class='mono' data-speed=''>—</td><td><button class='tiny' data-nid='' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇩🇪德国 01</td><td class='mono'>212.60.146.47:836</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='83f0039c48d3'>—</td><td><button class='tiny' data-nid='83f0039c48d3' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>socks</span></td><td>zhuhai.uk 🇸🇬新加坡 02</td><td class='mono'>66.80.2.252:62000</td><td><span class='lat good'>173 ms</span></td><td class='mono' data-speed='7255a5e1866e'>—</td><td><button class='tiny' data-nid='7255a5e1866e' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇺🇸美国 10</td><td class='mono'>139.180.221.53:443</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='0afcea811dfa'>—</td><td><button class='tiny' data-nid='0afcea811dfa' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇬🇧英国 07</td><td class='mono'>39.109.110.11:8443</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='2179568b8a2d'>—</td><td><button class='tiny' data-nid='2179568b8a2d' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇯🇵日本 06</td><td class='mono'>172.237.14.205:443</td><td><span class='lat slow'>869 ms</span></td><td class='mono' data-speed='8cb4ca3a89b4'>—</td><td><button class='tiny' data-nid='8cb4ca3a89b4' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vless</span></td><td>zhuhai.uk 🇨🇦加拿大 02</td><td class='mono'>freev2.cloudflare.182682.xyz:443</td><td><span class='lat slow'>2085 ms</span></td><td class='mono' data-speed='043b6ceb601c'>—</td><td><button class='tiny' data-nid='043b6ceb601c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>socks</span></td><td>zhuhai.uk 🇬🇧英国 09</td><td class='mono'>87.81.71.89:42000</td><td><span class='lat good'>189 ms</span></td><td class='mono' data-speed='bdad4ae93535'>—</td><td><button class='tiny' data-nid='bdad4ae93535' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇷🇺 俄罗斯 Global 02</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:40040</td><td><span class='lat slow'>1018 ms</span></td><td class='mono' data-speed='6460491589fc'>—</td><td><button class='tiny' data-nid='6460491589fc' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇨🇦 加拿大 Global 05</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:21195</td><td><span class='lat slow'>1211 ms</span></td><td class='mono' data-speed='0aa14135c968'>—</td><td><button class='tiny' data-nid='0aa14135c968' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇮🇩 印尼 ARDH 05</td><td class='mono'>sclass-01.catcat321.com:20173</td><td><span class='lat slow'>2600 ms</span></td><td class='mono' data-speed='e00b20b54c4c'>—</td><td><button class='tiny' data-nid='e00b20b54c4c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇮🇳 印度 Melbikomas 03</td><td class='mono'>sclass-c2.catcat321.com:20034</td><td><span class='lat slow'>6821 ms</span></td><td class='mono' data-speed='3858b456cd01'>—</td><td><button class='tiny' data-nid='3858b456cd01' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇹🇼 台湾 Radishcloud 01</td><td class='mono'>sclass-c2.catcat321.com:20200</td><td><span class='lat slow'>925 ms</span></td><td class='mono' data-speed='a07b57a917f8'>—</td><td><button class='tiny' data-nid='a07b57a917f8' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇳🇬 尼日利亚 Melbikomas 04</td><td class='mono'>sclass-01.catcat321.com:20103</td><td><span class='lat slow'>809 ms</span></td><td class='mono' data-speed='55d33e3c9ff4'>—</td><td><button class='tiny' data-nid='55d33e3c9ff4' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇳🇬 尼日利亚 Melbikomas 11</td><td class='mono'>sclass-c2.catcat321.com:20051</td><td><span class='lat slow'>1063 ms</span></td><td class='mono' data-speed='a07533960819'>—</td><td><button class='tiny' data-nid='a07533960819' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇩🇪 德国 Oracle 02</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:22084</td><td><span class='lat slow'>5074 ms</span></td><td class='mono' data-speed='48b4c9c1fa2c'>—</td><td><button class='tiny' data-nid='48b4c9c1fa2c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇮🇹 意大利 EUROPEAN-LEASE1 02</td><td class='mono'>202.50.253.27:19999</td><td><span class='lat good'>160 ms</span></td><td class='mono' data-speed='8845a83dc939'>—</td><td><button class='tiny' data-nid='8845a83dc939' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇸🇬 新加坡 Leaseweb 02</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:40022</td><td><span class='lat good'>164 ms</span></td><td class='mono' data-speed='0b7fb5255839'>—</td><td><button class='tiny' data-nid='0b7fb5255839' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本 Black 03</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:22044</td><td><span class='lat good'>168 ms</span></td><td class='mono' data-speed='fd3edc7e6190'>—</td><td><button class='tiny' data-nid='fd3edc7e6190' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本 Black 04</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:22069</td><td><span class='lat slow'>1094 ms</span></td><td class='mono' data-speed='5e6490c11554'>—</td><td><button class='tiny' data-nid='5e6490c11554' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇫🇷 法国 Oracle 02</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:21191</td><td><span class='lat good'>144 ms</span></td><td class='mono' data-speed='290ef6abc584'>—</td><td><button class='tiny' data-nid='290ef6abc584' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇫🇷 法国 HMS 01</td><td class='mono'>sclass-01.catcat321.com:20221</td><td><span class='lat slow'>1076 ms</span></td><td class='mono' data-speed='957e96bcfd9d'>—</td><td><button class='tiny' data-nid='957e96bcfd9d' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇵🇱 波兰 Global 01</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:35031</td><td><span class='lat warn'>217 ms</span></td><td class='mono' data-speed='a24559da986c'>—</td><td><button class='tiny' data-nid='a24559da986c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇮🇪 爱尔兰 Baxet 01</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:21196</td><td><span class='lat good'>40 ms</span></td><td class='mono' data-speed='f5a3bedfc6f5'>—</td><td><button class='tiny' data-nid='f5a3bedfc6f5' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇪🇪 爱沙尼亚 Brainoza 01</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:35194</td><td><span class='lat warn'>202 ms</span></td><td class='mono' data-speed='e1164b90fedb'>—</td><td><button class='tiny' data-nid='e1164b90fedb' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇷🇴 罗马尼亚 Lumadock 02</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:35038</td><td><span class='lat good'>22 ms</span></td><td class='mono' data-speed='c18cf2bad5b8'>—</td><td><button class='tiny' data-nid='c18cf2bad5b8' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇺🇸 美国 ReliableSite.Net 03</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:40032</td><td><span class='lat good'>77 ms</span></td><td class='mono' data-speed='7bd9370a37c5'>—</td><td><button class='tiny' data-nid='7bd9370a37c5' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇺🇸 美国 VMISS 01</td><td class='mono'>186.241.106.5:443</td><td><span class='lat slow'>626 ms</span></td><td class='mono' data-speed='ad725c7368c6'>—</td><td><button class='tiny' data-nid='ad725c7368c6' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇺🇸 美国 VMISS 02</td><td class='mono'>186.241.106.5:443</td><td><span class='lat slow'>626 ms</span></td><td class='mono' data-speed='9f4a09ff42f6'>—</td><td><button class='tiny' data-nid='9f4a09ff42f6' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇺🇸 美国 ReliableSite.Net 19</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:40030</td><td><span class='lat good'>25 ms</span></td><td class='mono' data-speed='ae2721724047'>—</td><td><button class='tiny' data-nid='ae2721724047' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇺🇸 美国 ReliableSite.Net 20</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:40031</td><td><span class='lat good'>26 ms</span></td><td class='mono' data-speed='7cb66258be5a'>—</td><td><button class='tiny' data-nid='7cb66258be5a' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇬🇧 英国 Oracle 05</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:21193</td><td><span class='lat good'>58 ms</span></td><td class='mono' data-speed='e1c4da264414'>—</td><td><button class='tiny' data-nid='e1c4da264414' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇦🇱 阿尔巴尼亚 Global 05</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:35190</td><td><span class='lat good'>122 ms</span></td><td class='mono' data-speed='40c5d18760f2'>—</td><td><button class='tiny' data-nid='40c5d18760f2' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇰🇷 韩国 LG</td><td class='mono'>211.233.33.228:8388</td><td><span class='lat good'>133 ms</span></td><td class='mono' data-speed='fea4e0434dc3'>—</td><td><button class='tiny' data-nid='fea4e0434dc3' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇰🇷 韩国 DACOM-PUBNETPLUS 02</td><td class='mono'>sclass-c2.catcat321.com:20205</td><td><span class='lat slow'>6251 ms</span></td><td class='mono' data-speed='b977d61fd8ac'>—</td><td><button class='tiny' data-nid='b977d61fd8ac' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇰🇷 韩国 DACOM-PUBNETPLUS 03</td><td class='mono'>sclass-c2.catcat321.com:20205</td><td><span class='lat slow'>6251 ms</span></td><td class='mono' data-speed='812c9bf197d9'>—</td><td><button class='tiny' data-nid='812c9bf197d9' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇰🇷 韩国 G-Core 07</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:40027</td><td><span class='lat good'>45 ms</span></td><td class='mono' data-speed='25f40c61449f'>—</td><td><button class='tiny' data-nid='25f40c61449f' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港 Hytron 05</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:40000</td><td><span class='lat good'>28 ms</span></td><td class='mono' data-speed='1747510238e1'>—</td><td><button class='tiny' data-nid='1747510238e1' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港 Hytron 06</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:22090</td><td><span class='lat good'>162 ms</span></td><td class='mono' data-speed='fe62f8cca0b6'>—</td><td><button class='tiny' data-nid='fe62f8cca0b6' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港 Hytron 07</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:22061</td><td><span class='lat good'>31 ms</span></td><td class='mono' data-speed='ca217bde3fa5'>—</td><td><button class='tiny' data-nid='ca217bde3fa5' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港 Hytron 43</td><td class='mono'>038b7750485a79a0.lebufflonfermegroup.us:40012</td><td><span class='lat good'>170 ms</span></td><td class='mono' data-speed='2101f9a3e867'>—</td><td><button class='tiny' data-nid='2101f9a3e867' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港 Eons</td><td class='mono'>waic.pro.main.sys-metric-report.com:28014</td><td><span class='lat warn'>269 ms</span></td><td class='mono' data-speed='f538187d3d0a'>—</td><td><button class='tiny' data-nid='f538187d3d0a' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇲🇾 马来西亚 GB 03</td><td class='mono'>sclass-01.catcat321.com:20047</td><td><span class='lat slow'>1130 ms</span></td><td class='mono' data-speed='4f9acfe5793e'>—</td><td><button class='tiny' data-nid='4f9acfe5793e' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇲🇾 马来西亚 GB 08</td><td class='mono'>sclass-01.catcat321.com:20047</td><td><span class='lat slow'>1130 ms</span></td><td class='mono' data-speed='5833d30b382a'>—</td><td><button class='tiny' data-nid='5833d30b382a' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇲🇾 马来西亚 GB 10</td><td class='mono'>sclass-01.catcat321.com:20047</td><td><span class='lat slow'>1130 ms</span></td><td class='mono' data-speed='c9b8787fe859'>—</td><td><button class='tiny' data-nid='c9b8787fe859' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>trojan</span></td><td>🇲🇾 马来西亚 GB 11</td><td class='mono'>sclass-01.catcat321.com:20047</td><td><span class='lat slow'>1130 ms</span></td><td class='mono' data-speed='7df38cef3610'>—</td><td><button class='tiny' data-nid='7df38cef3610' onclick='testSpeed(this)'>测速</button></td></tr>
+  </tbody>
+</table>
+<footer>延迟数据每 10 分钟自动刷新一次；本页的「测全部」只测这一个来源的节点。</footer>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+var SRC = "e061b714";
+function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');
+  clearTimeout(window._t);window._t=setTimeout(function(){t.classList.remove('on')},1600);}
+function probeAll(){
+  var b=document.getElementById('btn-probe');
+  b.disabled=true;b.textContent='测试中…';
+  document.getElementById('probe-note').textContent='正在逐个握手，节点多时要十几秒…';
+  fetch('/api/probe-source?src='+encodeURIComponent(SRC))
+    .then(function(r){return r.json()})
+    .then(function(d){
+      if(!d.ok){toast(d.error||'失败');return;}
+      document.getElementById('s-alive').textContent=d.alive;
+      document.getElementById('s-dead').textContent=d.total-d.alive;
+      document.getElementById('s-avg').textContent=d.avg_ms?d.avg_ms+' ms':'—';
+      location.reload();
+    })
+    .catch(function(){toast('请求失败')})
+    .finally(function(){b.disabled=false;b.textContent='测全部延迟';});
+}
+
+var BATCH = {job:null, timer:null};
+function setSpeedCell(nid, text){
+  var cell = document.querySelector("[data-speed='" + nid + "']");
+  if (cell) cell.textContent = text;
+}
+function batchAll(){
+  var b = document.getElementById('btn-batch');
+  b.disabled = true;
+  document.getElementById('batch-note').textContent = '提交任务…';
+  fetch('/api/batch-speed?src=' + encodeURIComponent(SRC))
+    .then(function(r){return r.json()})
+    .then(function(d){
+      if(!d.ok){throw new Error(d.error||'提交失败');}
+      BATCH.job = d.job;
+      document.getElementById('batch-note').textContent =
+        '开始测速：共 ' + d.total + ' 个节点，2 条并发，请稍候';
+      pollBatch();
+    })
+    .catch(function(e){
+      document.getElementById('batch-note').textContent = e.message;
+      b.disabled = false;
+    });
+}
+function pollBatch(){
+  if(!BATCH.job) return;
+  fetch('/api/batch-progress?job=' + BATCH.job)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      if(!d.ok) return;
+      var sm = d.summary;
+      var pct = sm.total ? Math.round(sm.done * 100 / sm.total) : 0;
+      var bar = document.getElementById('bar-fill');
+      if(bar) bar.style.width = pct + '%';
+      document.getElementById('batch-note').textContent =
+        '进度 ' + sm.done + '/' + sm.total + ' · 可用 ' + sm.ok +
+        ' · 最快 ' + (sm.fastest ? sm.fastest + ' Mbps' : '—') +
+        ' · 中位 ' + (sm.median ? sm.median + ' Mbps' : '—');
+      d.results.forEach(function(r){
+        if(r.mbps) setSpeedCell(r.nid, r.mbps + ' Mbps');
+        else if(r.error) setSpeedCell(r.nid, '失败');
+      });
+      if(d.status === 'done' || d.status === 'failed'){
+        document.getElementById('btn-batch').disabled = false;
+        if(d.status === 'failed'){
+          document.getElementById('batch-note').textContent = '任务失败：' + (d.error||'');
+        }
+        return;
+      }
+      BATCH.timer = setTimeout(pollBatch, 1500);
+    })
+    .catch(function(){ BATCH.timer = setTimeout(pollBatch, 3000); });
+}
+if (location.search.indexOf("auto=1") >= 0) { setTimeout(batchAll, 400); }
+function testSpeed(el){
+  var nid=el.getAttribute('data-nid');
+  el.disabled=true; el.textContent='测速中…';
+  fetch('/api/speed?id='+encodeURIComponent(nid))
+    .then(function(r){return r.json()})
+    .then(function(d){ el.textContent = d.ok ? (d.mbps+' Mbps') : (d.error||'失败'); el.title=d.ok?(d.bytes+' 字节 / '+d.seconds+'s'):''; })
+    .catch(function(){ el.textContent='失败'; })
+    .finally(function(){ setTimeout(function(){el.disabled=false;},300); });
+}
+</script>
+</body></html>

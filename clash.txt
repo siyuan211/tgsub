@@ -8487,7 +8487,7 @@ proxies:
       path: "/wes"
     tls: true
   - name: "🇯🇵 免费-日本4-Ver.8"
-    server: "l3qzgxt-g05.jp04-1d-vm0.entry.fr0528.art"
+    server: "93qfwxi-g05.jp04-1d-vm0.entry.fr0528.art"
     port: 448
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -8497,7 +8497,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本2-Ver.8"
-    server: "2igzw4i-g05.jp02-e3-vm0.entry.fr0528.art"
+    server: "232w7xz-g05.jp02-e3-vm0.entry.fr0528.art"
     port: 11777
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -8531,7 +8531,7 @@ proxies:
       headers:
         Host: "f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com"
   - name: "🇯🇵 免费-日本1-Ver.7"
-    server: "93qz749-g05.jp01-nn-vm0.entry.fr0528.art"
+    server: "lkqz7p9-g05.jp01-nn-vm0.entry.fr0528.art"
     port: 21585
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -8541,7 +8541,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本3-Ver.7"
-    server: "932zfpt-g05.jp03-j7-vm0.entry.fr0528.art"
+    server: "23gw7xt-g05.jp03-j7-vm0.entry.fr0528.art"
     port: 21585
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -8551,7 +8551,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本6-Ver.8"
-    server: "232wf4z-g05.jp06-jz-vm0.entry.fr0528.art"
+    server: "li2f749-g05.jp06-jz-vm0.entry.fr0528.art"
     port: 28787
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -8561,7 +8561,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本7-Ver.2"
-    server: "2i2f74z-g05.jp07-sh-vm0.entry.fr0528.art"
+    server: "2igf74z-g05.jp07-sh-vm0.entry.fr0528.art"
     port: 28787
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -8571,7 +8571,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本5-Ver.9"
-    server: "93qzwx9-g05.jp05-h6-vm0.entry.fr0528.art"
+    server: "9iqfwxt-g05.jp05-h6-vm0.entry.fr0528.art"
     port: 46486
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -8716,14 +8716,6 @@ proxies:
     cipher: "2022-blake3-aes-256-gcm"
     password: "OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg="
     udp: true
-  - name: "🇰🇷【亚洲】韩国家宽01三网优化 2x"
-    type: "trojan"
-    server: "211.173.70.65"
-    port: 443
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-    udp: true
-    sni: "m.sinsangmarket.kr"
-    skip-cert-verify: true
   - name: "🇰🇷 韩国 DACOM-PUBNETPLUS 02"
     type: "trojan"
     server: "sclass-c2.catcat321.com"

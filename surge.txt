@@ -544,15 +544,15 @@ zhuhai.uk 🇯🇵日本 02 = trojan, 84.247.157.78, 8443, password=bfc876fe-ecb
 zhuhai.uk 🇯🇵日本 01 = vmess, JP032004.ssgreen.org, 443, username=9485f579-e702-4e0c-aefe-ba0ee92942cb, ws=true, ws-path=/wes, tls=true
 zhuhai.uk 🇯🇵日本 01 = vmess, JP032004.ssgreen.org, 443, username=9485f579-e702-4e0c-aefe-ba0ee92942cb, ws=true, ws-path=/wes, tls=true
 zhuhai.uk 🇯🇵日本 02 = vmess, JP032011.ssgreen.org, 443, username=4b9dc0c5-388d-45c5-9ad3-a91db984784e, ws=true, ws-path=/wes, tls=true
-🇯🇵 免费-日本4-Ver.8 = vmess, l3qzgxt-g05.jp04-1d-vm0.entry.fr0528.art, 448, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
-🇯🇵 免费-日本2-Ver.8 = vmess, 2igzw4i-g05.jp02-e3-vm0.entry.fr0528.art, 11777, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
+🇯🇵 免费-日本4-Ver.8 = vmess, 93qfwxi-g05.jp04-1d-vm0.entry.fr0528.art, 448, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
+🇯🇵 免费-日本2-Ver.8 = vmess, 232w7xz-g05.jp02-e3-vm0.entry.fr0528.art, 11777, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
 🇯🇵一级日本节点59 = vmess, d1eyz.xiaoyan.io, 16617, username=904f0569-8695-466f-97cf-0de2face1b46, ws=true, ws-path=/, ws-headers=Host:f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
 🇯🇵一级日本节点60 = vmess, afzuv.xiaoyan.io, 16617, username=904f0569-8695-466f-97cf-0de2face1b46, ws=true, ws-path=/, ws-headers=Host:f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-🇯🇵 免费-日本1-Ver.7 = vmess, 93qz749-g05.jp01-nn-vm0.entry.fr0528.art, 21585, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
-🇯🇵 免费-日本3-Ver.7 = vmess, 932zfpt-g05.jp03-j7-vm0.entry.fr0528.art, 21585, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
-🇯🇵 免费-日本6-Ver.8 = vmess, 232wf4z-g05.jp06-jz-vm0.entry.fr0528.art, 28787, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
-🇯🇵 免费-日本7-Ver.2 = vmess, 2i2f74z-g05.jp07-sh-vm0.entry.fr0528.art, 28787, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
-🇯🇵 免费-日本5-Ver.9 = vmess, 93qzwx9-g05.jp05-h6-vm0.entry.fr0528.art, 46486, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
+🇯🇵 免费-日本1-Ver.7 = vmess, lkqz7p9-g05.jp01-nn-vm0.entry.fr0528.art, 21585, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
+🇯🇵 免费-日本3-Ver.7 = vmess, 23gw7xt-g05.jp03-j7-vm0.entry.fr0528.art, 21585, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
+🇯🇵 免费-日本6-Ver.8 = vmess, li2f749-g05.jp06-jz-vm0.entry.fr0528.art, 28787, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
+🇯🇵 免费-日本7-Ver.2 = vmess, 2igf74z-g05.jp07-sh-vm0.entry.fr0528.art, 28787, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
+🇯🇵 免费-日本5-Ver.9 = vmess, 9iqfwxt-g05.jp05-h6-vm0.entry.fr0528.art, 46486, username=8ba17b4b-600f-34d1-b082-548a7bc05d1e, tls=true
 zhuhai.uk 🇰🇭柬埔寨 = ss, ft-ss.ftnode369.com, 60019, encrypt-method=2022-blake3-aes-256-gcm, password=OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg=
 🇰🇷 韩国 | KOR = hysteria2, 3.38.117.53, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
 🇰🇷 韩国 | KOR #1 = hysteria2, 3.38.117.53, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
@@ -573,7 +573,6 @@ zhuhai.uk 🇰🇷韩国 03 = ss, ft-ss.ftnode369.com, 44592, encrypt-method=202
 zhuhai.uk 🇰🇷韩国 04 = ss, ft-ss.ftnode369.com, 44592, encrypt-method=2022-blake3-aes-256-gcm, password=OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg=
 zhuhai.uk 🇰🇷韩国 05 = ss, ft-ss.ftnode369.com, 44592, encrypt-method=2022-blake3-aes-256-gcm, password=OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg=
 zhuhai.uk 🇰🇷韩国 06 = ss, ft-ss.ftnode369.com, 60014, encrypt-method=2022-blake3-aes-256-gcm, password=OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg=
-🇰🇷【亚洲】韩国家宽01三网优化 2x = trojan, 211.173.70.65, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=m.sinsangmarket.kr, skip-cert-verify=true
 🇰🇷 韩国 DACOM-PUBNETPLUS 02 = trojan, sclass-c2.catcat321.com, 20205, password=82a1c880-a864-4966-9cdd-d606ef82a83b, sni=hk.catxstar.com
 🇰🇷 韩国 DACOM-PUBNETPLUS 03 = trojan, sclass-c2.catcat321.com, 20205, password=2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8, sni=hk.catxstar.com
 zhuhai.uk 🇰🇷韩国 = vmess, jp4.998998.best, 443, username=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, ws=true, ws-path=/vvvvvvvvv, ws-headers=Host:nat12.9966338.xyz, tls=true, sni=nat12.9966338.xyz

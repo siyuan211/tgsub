@@ -512,7 +512,6 @@ shadowsocks=ft-ss.ftnode369.com:39009, method=2022-blake3-aes-256-gcm, password=
 shadowsocks=ft-ss.ftnode369.com:39010, method=2022-blake3-aes-256-gcm, password=OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg=, tag=zhuhai.uk 🇯🇵日本 16
 trojan=jp3.998998.best:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 01
 trojan=jp3.998998.best:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 01
-trojan=54.250.157.212:443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本03丨测试
 trojan=84.247.157.78:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 02
 trojan=84.247.157.78:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 02
 trojan=pokemonv6-01.pikaholo.com:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本01丨V6【1x】
@@ -520,15 +519,15 @@ trojan=pokemonv6-02.pikaholo.com:54261,password=e45c8289-54d3-431f-9510-4bc14636
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
 vmess=JP032011.ssgreen.org:443,method=none,password=4b9dc0c5-388d-45c5-9ad3-a91db984784e,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 02
-vmess=li2fgp9-g05.jp04-1d-vm0.entry.fr0528.art:448,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本4-Ver.8
-vmess=l3qwfxi-g05.jp02-e3-vm0.entry.fr0528.art:11777,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本2-Ver.8
+vmess=l3qzgxt-g05.jp04-1d-vm0.entry.fr0528.art:448,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本4-Ver.8
+vmess=2igzw4i-g05.jp02-e3-vm0.entry.fr0528.art:11777,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本2-Ver.8
 vmess=d1eyz.xiaoyan.io:16617,method=none,password=904f0569-8695-466f-97cf-0de2face1b46,obfs=ws,obfs-uri=/,obfs-host=f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com,fast-open=false,udp-relay=false,tag=🇯🇵一级日本节点59
 vmess=afzuv.xiaoyan.io:16617,method=none,password=904f0569-8695-466f-97cf-0de2face1b46,obfs=ws,obfs-uri=/,obfs-host=f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com,fast-open=false,udp-relay=false,tag=🇯🇵一级日本节点60
-vmess=93gzfp9-g05.jp01-nn-vm0.entry.fr0528.art:21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本1-Ver.7
-vmess=9k2w74t-g05.jp03-j7-vm0.entry.fr0528.art:21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本3-Ver.7
-vmess=2kqw7pt-g05.jp06-jz-vm0.entry.fr0528.art:28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本6-Ver.8
-vmess=9kgf7x9-g05.jp07-sh-vm0.entry.fr0528.art:28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本7-Ver.2
-vmess=9i2wwx9-g05.jp05-h6-vm0.entry.fr0528.art:46486,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本5-Ver.9
+vmess=93qz749-g05.jp01-nn-vm0.entry.fr0528.art:21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本1-Ver.7
+vmess=932zfpt-g05.jp03-j7-vm0.entry.fr0528.art:21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本3-Ver.7
+vmess=232wf4z-g05.jp06-jz-vm0.entry.fr0528.art:28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本6-Ver.8
+vmess=2i2f74z-g05.jp07-sh-vm0.entry.fr0528.art:28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本7-Ver.2
+vmess=93qzwx9-g05.jp05-h6-vm0.entry.fr0528.art:46486,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本5-Ver.9
 shadowsocks=ft-ss.ftnode369.com:60019, method=2022-blake3-aes-256-gcm, password=OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg=, tag=zhuhai.uk 🇰🇭柬埔寨
 socks5=59.11.209.162:1080, , , tag=zhuhai.uk 🇰🇷韩国
 shadowsocks=119.28.150.131:4434, method=aes-256-gcm, password=dXP0rIi4TPrbqxR938oQDw==, tag=zhuhai.uk 🇰🇷韩国 06
@@ -885,7 +884,7 @@ shadowsocks=service.ouluyun9803.com:20005, method=chacha20-ietf-poly1305, passwo
 shadowsocks=service.ouluyun9803.com:26667, method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2, tag=github.com/freefq - 广东省江门市移动 11
 shadowsocks=143.20.71.68:28014, method=chacha20-ietf-poly1305, password=abc62f00-95a8-4c2e-a85d-36a2cdc977da, tag=🏳[www.v2nodes.com] ss- #6
 trojan=3x-sub.linzhonghong.com:443,password=c48qMRRfLJ3kwD4P_XpgfIq6,over-tls=true,skip-cert-verify=false,tag=vps-trojan-ws-cf
-trojan=57.181.38.31:443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=剩余流量：0
+trojan=54.250.157.212:443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=剩余流量：0
 trojan=193.108.119.78:443,password=0ab6c98dae3b48e8b9c4a776b6c9c19a,over-tls=true,skip-cert-verify=false,tag=🏳[www.v2nodes.com] trojan-
 trojan=193.108.119.78:443,password=0ab6c98dae3b48e8b9c4a776b6c9c19a,over-tls=true,skip-cert-verify=false,tag=🏳[www.v2nodes.com] trojan-
 trojan=66.163.118.203:443,password=0ab6c98dae3b48e8b9c4a776b6c9c19a,over-tls=true,skip-cert-verify=false,tag=🏳[www.v2nodes.com] trojan- #1

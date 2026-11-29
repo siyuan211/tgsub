@@ -8,7 +8,7 @@ ipv6: false
 proxies:
   - name: "剩余流量：0"
     type: "trojan"
-    server: "57.181.38.31"
+    server: "54.250.157.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -16,7 +16,7 @@ proxies:
     skip-cert-verify: true
   - name: "距离下次重置剩余：24 天"
     type: "trojan"
-    server: "57.181.38.31"
+    server: "54.250.157.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -24,7 +24,7 @@ proxies:
     skip-cert-verify: true
   - name: "套餐到期：2027-01-23"
     type: "trojan"
-    server: "57.181.38.31"
+    server: "54.250.157.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -32,7 +32,7 @@ proxies:
     skip-cert-verify: true
   - name: "建议：感到卡顿请切换到专线节点"
     type: "trojan"
-    server: "57.181.38.31"
+    server: "54.250.157.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -40,7 +40,7 @@ proxies:
     skip-cert-verify: true
   - name: "放丢失官网:https://love3.p6m6.com"
     type: "trojan"
-    server: "57.181.38.31"
+    server: "54.250.157.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -48,7 +48,7 @@ proxies:
     skip-cert-verify: true
   - name: "放丢失官网2:https://web4.52pokemon.cc"
     type: "trojan"
-    server: "57.181.38.31"
+    server: "54.250.157.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

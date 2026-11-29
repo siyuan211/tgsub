@@ -7,7 +7,7 @@ ipv6: false
 
 proxies:
   - name: "🇯🇵 免费-日本1-Ver.7"
-    server: "l3qzfpi-g05.jp01-nn-vm0.entry.fr0528.art"
+    server: "l3gwgxt-g05.jp01-nn-vm0.entry.fr0528.art"
     port: 21585
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -17,7 +17,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本2-Ver.8"
-    server: "ligw7pt-g05.jp02-e3-vm0.entry.fr0528.art"
+    server: "ligfwpi-g05.jp02-e3-vm0.entry.fr0528.art"
     port: 11777
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -27,7 +27,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本3-Ver.7"
-    server: "9i2wfxt-g05.jp03-j7-vm0.entry.fr0528.art"
+    server: "9kgfwx9-g05.jp03-j7-vm0.entry.fr0528.art"
     port: 21585
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -37,7 +37,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本4-Ver.8"
-    server: "2k2fg49-g05.jp04-1d-vm0.entry.fr0528.art"
+    server: "9igfgx9-g05.jp04-1d-vm0.entry.fr0528.art"
     port: 448
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -47,7 +47,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本5-Ver.9"
-    server: "2i2zw4z-g05.jp05-h6-vm0.entry.fr0528.art"
+    server: "232fwxt-g05.jp05-h6-vm0.entry.fr0528.art"
     port: 46486
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -57,7 +57,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本6-Ver.8"
-    server: "2kgw7x9-g05.jp06-jz-vm0.entry.fr0528.art"
+    server: "l3qwfx9-g05.jp06-jz-vm0.entry.fr0528.art"
     port: 28787
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -67,7 +67,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本7-Ver.2"
-    server: "9k2zf49-g05.jp07-sh-vm0.entry.fr0528.art"
+    server: "93gwwpi-g05.jp07-sh-vm0.entry.fr0528.art"
     port: 28787
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"

@@ -55,7 +55,7 @@ proxies:
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "🇭🇰【亚洲】香港01丨直连"
-    server: "112.120.119.146"
+    server: "209.9.201.152"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -63,7 +63,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港02丨直连"
-    server: "112.120.119.146"
+    server: "209.9.201.152"
     port: 20000
     udp: true
     skip-cert-verify: true

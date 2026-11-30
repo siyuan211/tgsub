@@ -5663,7 +5663,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港01丨直连"
-    server: "112.120.119.146"
+    server: "209.9.201.152"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -8968,26 +8968,6 @@ proxies:
     ws-opts:
       path: "/wes"
     tls: true
-  - name: "🇯🇵 免费-日本4-Ver.8"
-    server: "9iqfwpi-g05.jp04-1d-vm0.entry.fr0528.art"
-    port: 448
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本2-Ver.8"
-    server: "lk2fwxz-g05.jp02-e3-vm0.entry.fr0528.art"
-    port: 11777
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: false
-    skip-cert-verify: false
-    udp: true
   - name: "🇯🇵一级日本节点59"
     type: "vmess"
     server: "d1eyz.xiaoyan.io"
@@ -9012,56 +8992,6 @@ proxies:
       path: "/"
       headers:
         Host: "f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com"
-  - name: "🇯🇵 免费-日本1-Ver.7"
-    server: "9i2w7xi-g05.jp01-nn-vm0.entry.fr0528.art"
-    port: 21585
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本3-Ver.7"
-    server: "lkqzg4i-g05.jp03-j7-vm0.entry.fr0528.art"
-    port: 21585
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本6-Ver.8"
-    server: "932f74i-g05.jp06-jz-vm0.entry.fr0528.art"
-    port: 28787
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本7-Ver.2"
-    server: "lkqz7x9-g05.jp07-sh-vm0.entry.fr0528.art"
-    port: 28787
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本5-Ver.9"
-    server: "9k2z74i-g05.jp05-h6-vm0.entry.fr0528.art"
-    port: 46486
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: false
-    skip-cert-verify: false
-    udp: true
   - name: "zhuhai.uk 🇰🇭柬埔寨"
     type: "ss"
     server: "ft-ss.ftnode369.com"

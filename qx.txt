@@ -564,15 +564,15 @@ trojan=pokemonv6-02.pikaholo.com:54261,password=e45c8289-54d3-431f-9510-4bc14636
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
 vmess=JP032011.ssgreen.org:443,method=none,password=4b9dc0c5-388d-45c5-9ad3-a91db984784e,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 02
-vmess=lkqwgxi-g05.jp04-1d-vm0.entry.fr0528.art:448,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本4-Ver.8
-vmess=23qfwpz-g05.jp02-e3-vm0.entry.fr0528.art:11777,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本2-Ver.8
+vmess=2kqff49-g05.jp04-1d-vm0.entry.fr0528.art:448,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本4-Ver.8
+vmess=lkqfw49-g05.jp02-e3-vm0.entry.fr0528.art:11777,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本2-Ver.8
 vmess=d1eyz.xiaoyan.io:16617,method=none,password=904f0569-8695-466f-97cf-0de2face1b46,obfs=ws,obfs-uri=/,obfs-host=f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com,fast-open=false,udp-relay=false,tag=🇯🇵一级日本节点59
 vmess=afzuv.xiaoyan.io:16617,method=none,password=904f0569-8695-466f-97cf-0de2face1b46,obfs=ws,obfs-uri=/,obfs-host=f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com,fast-open=false,udp-relay=false,tag=🇯🇵一级日本节点60
-vmess=lkqfg4i-g05.jp01-nn-vm0.entry.fr0528.art:21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本1-Ver.7
-vmess=23qfw4t-g05.jp03-j7-vm0.entry.fr0528.art:21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本3-Ver.7
-vmess=93gwwxt-g05.jp06-jz-vm0.entry.fr0528.art:28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本6-Ver.8
-vmess=9i2fwpi-g05.jp07-sh-vm0.entry.fr0528.art:28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本7-Ver.2
-vmess=lk2fwpi-g05.jp05-h6-vm0.entry.fr0528.art:46486,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本5-Ver.9
+vmess=232zfxt-g05.jp01-nn-vm0.entry.fr0528.art:21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本1-Ver.7
+vmess=2i2f7pz-g05.jp03-j7-vm0.entry.fr0528.art:21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本3-Ver.7
+vmess=9iqwwxt-g05.jp06-jz-vm0.entry.fr0528.art:28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本6-Ver.8
+vmess=2kgz7pz-g05.jp07-sh-vm0.entry.fr0528.art:28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本7-Ver.2
+vmess=9kqfgpt-g05.jp05-h6-vm0.entry.fr0528.art:46486,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本5-Ver.9
 shadowsocks=ft-ss.ftnode369.com:60019, method=2022-blake3-aes-256-gcm, password=OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg=, tag=zhuhai.uk 🇰🇭柬埔寨
 socks5=59.11.209.162:1080, , , tag=zhuhai.uk 🇰🇷韩国
 socks5=218.52.200.62:1080, , , tag=zhuhai.uk 🇰🇷韩国 01

@@ -8719,7 +8719,7 @@ proxies:
         Host: "jp3.yohototo.top"
   - name: "🇯🇵【亚洲】日本01丨Vless"
     type: "vless"
-    server: "43.207.146.240"
+    server: "52.195.191.16"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -8969,7 +8969,7 @@ proxies:
       path: "/wes"
     tls: true
   - name: "🇯🇵 免费-日本4-Ver.8"
-    server: "liqffxt-g05.jp04-1d-vm0.entry.fr0528.art"
+    server: "93qfw49-g05.jp04-1d-vm0.entry.fr0528.art"
     port: 448
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -8979,7 +8979,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本2-Ver.8"
-    server: "l32fg4t-g05.jp02-e3-vm0.entry.fr0528.art"
+    server: "l3gwwxt-g05.jp02-e3-vm0.entry.fr0528.art"
     port: 11777
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -9013,7 +9013,7 @@ proxies:
       headers:
         Host: "f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com"
   - name: "🇯🇵 免费-日本1-Ver.7"
-    server: "lkqw74i-g05.jp01-nn-vm0.entry.fr0528.art"
+    server: "9k2zf4i-g05.jp01-nn-vm0.entry.fr0528.art"
     port: 21585
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -9023,7 +9023,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本3-Ver.7"
-    server: "932zfx9-g05.jp03-j7-vm0.entry.fr0528.art"
+    server: "9i2ff49-g05.jp03-j7-vm0.entry.fr0528.art"
     port: 21585
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -9033,7 +9033,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本6-Ver.8"
-    server: "9k2wg4i-g05.jp06-jz-vm0.entry.fr0528.art"
+    server: "93qw7p9-g05.jp06-jz-vm0.entry.fr0528.art"
     port: 28787
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -9043,7 +9043,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本7-Ver.2"
-    server: "2igw7p9-g05.jp07-sh-vm0.entry.fr0528.art"
+    server: "93gfgpi-g05.jp07-sh-vm0.entry.fr0528.art"
     port: 28787
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
@@ -9053,7 +9053,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本5-Ver.9"
-    server: "l3qffxz-g05.jp05-h6-vm0.entry.fr0528.art"
+    server: "2i2z74i-g05.jp05-h6-vm0.entry.fr0528.art"
     port: 46486
     type: "vmess"
     uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"

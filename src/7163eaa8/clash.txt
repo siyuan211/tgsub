@@ -142,7 +142,7 @@ proxies:
     servername: "www.shopify.com"
   - name: "🇯🇵【亚洲】日本01丨Vless"
     type: "vless"
-    server: "43.207.146.240"
+    server: "52.195.191.16"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -153,7 +153,7 @@ proxies:
     servername: "www.bing.com"
   - name: "🇯🇵【亚洲】日本02丨Vless"
     type: "vless"
-    server: "43.207.146.240"
+    server: "52.195.191.16"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

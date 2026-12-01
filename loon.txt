@@ -595,15 +595,15 @@ zhuhai.uk 🇯🇵日本 04,trojan,sclass-01.catcat321.com,20058,password=b179b8
 zhuhai.uk 🇯🇵日本 01,vmess,JP032004.ssgreen.org,443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,transport=ws,path=/wes,over-tls=true
 zhuhai.uk 🇯🇵日本 01,vmess,JP032004.ssgreen.org,443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,transport=ws,path=/wes,over-tls=true
 zhuhai.uk 🇯🇵日本 02,vmess,JP032011.ssgreen.org,443,method=none,password=4b9dc0c5-388d-45c5-9ad3-a91db984784e,transport=ws,path=/wes,over-tls=true
-🇯🇵 免费-日本4-Ver.8,vmess,232f749-g05.jp04-1d-vm0.entry.fr0528.art,448,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
-🇯🇵 免费-日本2-Ver.8,vmess,lkgwwx9-g05.jp02-e3-vm0.entry.fr0528.art,11777,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
+🇯🇵 免费-日本4-Ver.8,vmess,932zgxt-g05.jp04-1d-vm0.entry.fr0528.art,448,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
+🇯🇵 免费-日本2-Ver.8,vmess,2kgfg4z-g05.jp02-e3-vm0.entry.fr0528.art,11777,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
 🇯🇵一级日本节点59,vmess,d1eyz.xiaoyan.io,16617,method=none,password=904f0569-8695-466f-97cf-0de2face1b46,transport=ws,path=/,host=f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
 🇯🇵一级日本节点60,vmess,afzuv.xiaoyan.io,16617,method=none,password=904f0569-8695-466f-97cf-0de2face1b46,transport=ws,path=/,host=f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-🇯🇵 免费-日本1-Ver.7,vmess,liqwf49-g05.jp01-nn-vm0.entry.fr0528.art,21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
-🇯🇵 免费-日本3-Ver.7,vmess,932fwpz-g05.jp03-j7-vm0.entry.fr0528.art,21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
-🇯🇵 免费-日本6-Ver.8,vmess,2igzfxz-g05.jp06-jz-vm0.entry.fr0528.art,28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
-🇯🇵 免费-日本7-Ver.2,vmess,93qw7pt-g05.jp07-sh-vm0.entry.fr0528.art,28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
-🇯🇵 免费-日本5-Ver.9,vmess,93qfg49-g05.jp05-h6-vm0.entry.fr0528.art,46486,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
+🇯🇵 免费-日本1-Ver.7,vmess,2k2wfpi-g05.jp01-nn-vm0.entry.fr0528.art,21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
+🇯🇵 免费-日本3-Ver.7,vmess,9iqzgxz-g05.jp03-j7-vm0.entry.fr0528.art,21585,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
+🇯🇵 免费-日本6-Ver.8,vmess,liqff4z-g05.jp06-jz-vm0.entry.fr0528.art,28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
+🇯🇵 免费-日本7-Ver.2,vmess,li2ffxi-g05.jp07-sh-vm0.entry.fr0528.art,28787,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
+🇯🇵 免费-日本5-Ver.9,vmess,lkqw7xt-g05.jp05-h6-vm0.entry.fr0528.art,46486,method=none,password=8ba17b4b-600f-34d1-b082-548a7bc05d1e,over-tls=true
 zhuhai.uk 🇰🇭柬埔寨,shadowsocks,ft-ss.ftnode369.com,60019,2022-blake3-aes-256-gcm,OGMxN2IwNzVkMTA0OWU4ZDU4YWE2YmRmNjkzYjMwM2I=:ODM5MzM0MjMtMzQxNS00YzRmLWEwNDgtZTAwNDc4Yjg=
 🇰🇷KR-🚀@VPNine1,hysteria2,3.35.19.113,443,password=7e68e32f-8015-4f37-9082-70e8b0b58043,tls-name=www.bing.com
 zhuhai.uk 🇰🇷韩国,socks5,59.11.209.162,1080,,

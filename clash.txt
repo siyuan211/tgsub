@@ -9454,26 +9454,6 @@ proxies:
     ws-opts:
       path: "/wes"
     tls: true
-  - name: "🇯🇵 免费-日本4-Ver.8"
-    server: "l3gw7pt-g05.jp04-1d-vm0.entry.fr0528.art"
-    port: 448
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本2-Ver.8"
-    server: "23gfw4i-g05.jp02-e3-vm0.entry.fr0528.art"
-    port: 11777
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: false
-    skip-cert-verify: false
-    udp: true
   - name: "🇯🇵一级日本节点59"
     type: "vmess"
     server: "d1eyz.xiaoyan.io"
@@ -9498,56 +9478,6 @@ proxies:
       path: "/"
       headers:
         Host: "f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com"
-  - name: "🇯🇵 免费-日本1-Ver.7"
-    server: "liqfg4t-g05.jp01-nn-vm0.entry.fr0528.art"
-    port: 21585
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本3-Ver.7"
-    server: "23qffxt-g05.jp03-j7-vm0.entry.fr0528.art"
-    port: 21585
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本6-Ver.8"
-    server: "l3qz7pi-g05.jp06-jz-vm0.entry.fr0528.art"
-    port: 28787
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: true
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本7-Ver.2"
-    server: "932zw4t-g05.jp07-sh-vm0.entry.fr0528.art"
-    port: 28787
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: false
-    skip-cert-verify: false
-    udp: true
-  - name: "🇯🇵 免费-日本5-Ver.9"
-    server: "l3gfwxi-g05.jp05-h6-vm0.entry.fr0528.art"
-    port: 46486
-    type: "vmess"
-    uuid: "8ba17b4b-600f-34d1-b082-548a7bc05d1e"
-    alterId: 1
-    cipher: "auto"
-    tls: false
-    skip-cert-verify: false
-    udp: true
   - name: "zhuhai.uk 🇰🇭柬埔寨"
     type: "ss"
     server: "ft-ss.ftnode369.com"

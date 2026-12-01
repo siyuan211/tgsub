@@ -3450,7 +3450,7 @@ proxies:
     sni: "hk.catxstar.com"
   - name: "🇭🇰【亚洲】香港01丨V6【1x】"
     type: "trojan"
-    server: "2406:da14:1615:b00:6763:870c:54da:6cb6"
+    server: "ptxl01-v6.52pokemon66.cc"
     port: 54357
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

@@ -243,7 +243,7 @@ zhuhai.uk 🇭🇰香港 01,trojan,sclass-01.catcat321.com,20101,password=82a1c8
 zhuhai.uk 🇭🇰香港 03,trojan,sclass-01.catcat321.com,20101,password=2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8,tls-name=hk.catxstar.com
 zhuhai.uk 🇭🇰香港 07,trojan,sclass-01.catcat321.com,20101,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,tls-name=hk.catxstar.com
 zhuhai.uk 🇭🇰香港 05,trojan,sclass-01.catcat321.com,20134,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,tls-name=hk.catxstar.com
-🇭🇰【亚洲】香港01丨V6【1x】,trojan,2406:da14:1615:b00:6763:870c:54da:6cb6,54357,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.lamer.com.hk,skip-cert-verify=true
+🇭🇰【亚洲】香港01丨V6【1x】,trojan,ptxl01-v6.52pokemon66.cc,54357,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.lamer.com.hk,skip-cert-verify=true
 🇭🇰【亚洲】香港02丨V6【1x】,trojan,ptxl02-v6.52pokemon66.cc,54357,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.lamer.com.hk,skip-cert-verify=true
 zhuhai.uk 🇭🇰香港 01,vmess,hk2.998998.best,443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,transport=ws,path=/asivewritten,host=server15.9966338.xyz,over-tls=true,tls-name=server15.9966338.xyz
 zhuhai.uk 🇭🇰香港 01,vmess,hk2.998998.best,443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,transport=ws,path=/,over-tls=true,tls-name=server15.9966338.xyz

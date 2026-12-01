@@ -6252,7 +6252,7 @@ proxies:
     sni: "hk.catxstar.com"
   - name: "🇭🇰【亚洲】香港01丨V6【1x】"
     type: "trojan"
-    server: "pokemonv6-01.pikaholo.com"
+    server: "pokemonv6-01.521pokemon.com"
     port: 54357
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -8631,7 +8631,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇯🇵【亚洲】日本01丨V6【1x】"
     type: "trojan"
-    server: "pokemonv6-01.pikaholo.com"
+    server: "pokemonv6-01.521pokemon.com"
     port: 54261
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -13061,7 +13061,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇸🇬【亚洲】新加坡07丨V6【1x】"
     type: "trojan"
-    server: "pokemonv6-01.pikaholo.com"
+    server: "pokemonv6-01.521pokemon.com"
     port: 54258
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -15957,7 +15957,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇺🇸【北美洲】美国01丨V6【1x】"
     type: "trojan"
-    server: "pokemonv6-01.pikaholo.com"
+    server: "pokemonv6-01.521pokemon.com"
     port: 54273
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

@@ -120,7 +120,7 @@ proxies:
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
-    server: "47.129.52.19"
+    server: "52.221.192.245"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

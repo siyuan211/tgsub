@@ -2751,15 +2751,7 @@ proxies:
     sni: "docs.microsoft.com"
     skip-cert-verify: true
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "209.9.200.205"
-    port: 443
-    udp: true
-    skip-cert-verify: true
-    sni: "www.bing.com"
-    type: "hysteria2"
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-  - name: "🇭🇰【亚洲】香港04丨直连"
-    server: "209.9.200.168"
+    server: "209.9.202.254"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -9782,7 +9774,6 @@ proxy-groups:
       - "🇭🇰_HK_香港_IPV4"
       - "🇭🇰_HK_香港_IPV4 (2)"
       - "🇭🇰【亚洲】香港03丨直连"
-      - "🇭🇰【亚洲】香港04丨直连"
       - "🇭🇰【亚洲】香港01丨直连"
       - "zhuhai.uk 🇭🇰香港 04"
       - "zhuhai.uk 🇭🇰香港 09"
@@ -10077,6 +10068,7 @@ proxy-groups:
       - "zhuhai.uk 🇳🇱荷兰 04 #3"
       - "zhuhai.uk 🇳🇱荷兰 05 #2"
       - "🇳🇱 荷兰 | NLD #2"
+      - "🇳🇱 荷兰 | NLD #3"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

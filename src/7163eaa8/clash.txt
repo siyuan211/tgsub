@@ -71,7 +71,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "209.9.200.205"
+    server: "209.9.202.254"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -79,7 +79,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港04丨直连"
-    server: "209.9.200.168"
+    server: "209.9.202.254"
     port: 443
     udp: true
     skip-cert-verify: true

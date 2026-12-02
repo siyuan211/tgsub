@@ -194,8 +194,7 @@ zhuhai.uk 🇬🇧英国 01 = vmess, eu2.998998.best, 443, username=bfc876fe-ecb
 zhuhai.uk 🇬🇧英国 04 = vmess, yg2.needss.top, 12007, username=82fe4bde-7d9c-4106-8398-078697582192, ws=true, ws-path=/
 zhuhai.uk 🇬🇧英国 10 = vmess, yg2.needss.top, 12007, username=82fe4bde-7d9c-4106-8398-078697582192, ws=true, ws-path=/
 zhuhai.uk 🇬🇷希腊 01 = hysteria2, 128.254.186.190, 13337, password=900c8c92-1979-4c7c-8f2f-63e87d53d8fe, sni=mother-earth.fyi, skip-cert-verify=true
-🇭🇰【亚洲】香港03丨直连 = hysteria2, 209.9.200.205, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
-🇭🇰【亚洲】香港04丨直连 = hysteria2, 209.9.200.168, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇭🇰【亚洲】香港03丨直连 = hysteria2, 209.9.202.254, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 🇭🇰【亚洲】香港01丨直连 = hysteria2, 209.9.201.152, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.shopify.com, skip-cert-verify=true
 zhuhai.uk 🇭🇰香港 04 = socks5, 61.142.113.42, 6666
 zhuhai.uk 🇭🇰香港 09 = socks5, 109.66.136.35, 62000, r3ZzP8WW, zdnivBaI

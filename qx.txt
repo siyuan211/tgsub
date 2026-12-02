@@ -1,3 +1,5 @@
+socks5=crisp.bringyour.com:7129, 06H2R4NJRP1G3POTDT1JQP2LJ4G3TUGKF771AR8RB3R9AKP8RCU2T9FPSO, x, tag=zhuhai.uk 🇦🇪阿联酋 02
+socks5=crisp.bringyour.com:7129, 06H2R4NJRP1G3POTDT1JQP2LJ4G3TUGKF771AR8RB3R9AKP8RCU2T9FPSO, x, tag=zhuhai.uk 🇦🇪阿联酋 03
 trojan=156.154.245.83:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇦🇪阿联酋 01
 trojan=156.154.245.83:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇦🇪阿联酋 01
 trojan=146.70.37.253:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server41.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇦🇪阿联酋 02
@@ -15,11 +17,18 @@ shadowsocks=82.110.60.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZ
 shadowsocks=82.110.60.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇦🇹[www.v2nodes.com] ss-AT-1595...
 trojan=92.112.48.149:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server41.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇦🇹奥地利
 trojan=92.112.48.149:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server41.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇦🇹奥地利
+socks5=crisp.bringyour.com:7165, 06H2R7PP0LAH4IUSK5F09PS1MLM5ER1POIV5V444P4UH55IO8MFABQV3TO, x, tag=zhuhai.uk 🇦🇺澳大利亚 01
+socks5=crisp.bringyour.com:7165, 06H2R7PP0LAH4IUSK5F09PS1MLM5ER1POIV5V444P4UH55IO8MFABQV3TO, x, tag=zhuhai.uk 🇦🇺澳大利亚 02
 trojan=sclass-01.catcat321.com:20127,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇦🇺澳大利亚
 trojan=eu1.998998.best:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇧🇬保加利亚
 trojan=eu1.998998.best:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇧🇬保加利亚
+socks5=186.233.6.210:44000, u5b8terq, vvz1ivmx, tag=zhuhai.uk 🇧🇷巴西 03
+socks5=191.7.129.186:62000, uf3on6k8, anlxq4mb, tag=zhuhai.uk 🇧🇷巴西 01
+socks5=191.7.129.133:62000, uwrgfkwg, 0mvrt5jb, tag=zhuhai.uk 🇧🇷巴西 02
 trojan=sclass-01.catcat321.com:20114,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇧🇷巴西 02
 trojan=sclass-01.catcat321.com:20114,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇧🇷巴西 03
+socks5=crisp.bringyour.com:7141, 06H2QQTQN27K426SV4VERV02KR4L6NA798CP8PB9NKJK45CQCP8D3EQT6S, x, tag=zhuhai.uk 🇨🇦加拿大 02
+socks5=crisp.bringyour.com:7141, 06H2QQTQN27K426SV4VERV02KR4L6NA798CP8PB9NKJK45CQCP8D3EQT6S, x, tag=zhuhai.uk 🇨🇦加拿大 09
 shadowsocks=51.222.12.127:445, method=aes-256-gcm, password=zDNVedRFPQexG9v, tag=🇨🇦[www.v2nodes.com] ss-CA-1538...
 shadowsocks=51.222.141.125:445, method=aes-256-gcm, password=zDNVedRFPQexG9v, tag=🇨🇦[www.v2nodes.com] ss-CA-1559...
 shadowsocks=51.222.141.125:445, method=aes-256-gcm, password=zDNVedRFPQexG9v, tag=🇨🇦[www.v2nodes.com] ss-CA-1559...
@@ -61,10 +70,17 @@ shadowsocks=186.190.215.251:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgv
 shadowsocks=186.190.215.251:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1615...
 shadowsocks=79.127.184.104:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1615... #1
 shadowsocks=79.127.184.104:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1615... #1
+socks5=61.142.113.42:6666, , , tag=zhuhai.uk 🇨🇳中国
+shadowsocks=dlc.deltapc.digital:12947, method=xchacha20-ietf-poly1305, password=npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=, tag=zhuhai.uk 🇨🇿捷克
 socks5=157.90.113.23:9052, , , tag=zhuhai.uk 🇩🇪德国 03
 socks5=157.90.113.23:9052, , , tag=zhuhai.uk 🇩🇪德国 13
 shadowsocks=47.254.128.109:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 02
 shadowsocks=47.254.170.95:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 06
+shadowsocks=47.254.171.1:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 07
+shadowsocks=47.254.143.169:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 09
+shadowsocks=47.254.149.88:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 21
+shadowsocks=47.254.149.216:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 23
+shadowsocks=47.254.143.169:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 24
 shadowsocks=47.254.171.1:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪 德国 | DEU #5
 shadowsocks=47.254.143.169:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪DE_1|1.8MB/s
 shadowsocks=47.254.171.1:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪DE_5|2.1MB/s
@@ -106,6 +122,9 @@ trojan=5.249.255.116:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=
 trojan=5.249.255.116:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇩🇰丹麦
 trojan=181.36.229.212:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat3.xxai.dpdns.org,skip-cert-verify=false,tag=zhuhai.uk 🇩🇴多米尼加
 trojan=181.36.229.212:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat3.xxai.dpdns.org,skip-cert-verify=false,tag=zhuhai.uk 🇩🇴多米尼加
+socks5=crisp.bringyour.com:7129, 06H2QQGFAH4LPUVMOUD2RPVH419MPB7C6IB3GB7PIVJB8ACR71SCCE22RG, x, tag=zhuhai.uk 🇩🇿阿尔及利亚
+socks5=crisp.bringyour.com:7159, 06H2R91ECTTMI47J3HI5CILM2U7SJD08S54I6RL46NQ4MMIO8MFEJORHP8, x, tag=zhuhai.uk 🇪🇪爱沙尼亚 01
+socks5=crisp.bringyour.com:7159, 06H2MA7MSEJF15OH2NS0S9OJCFD29EOUGCP0IG1E5FNIHFRLIE3OM04O9S, x, tag=zhuhai.uk 🇪🇪爱沙尼亚 02
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:35194, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇪🇪 爱沙尼亚 Brainoza 01
 trojan=5.45.115.238:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇪🇪爱沙尼亚 02
 trojan=5.45.115.238:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇪🇪爱沙尼亚 02
@@ -132,12 +151,15 @@ shadowsocks=202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhp
 shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇪🇸西班牙 13
 trojan=185.114.72.31:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇪🇸西班牙 10
 trojan=185.114.72.31:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇪🇸西班牙 10
+socks5=crisp.bringyour.com:7123, 06H2R8P2J9DQCVRI0I56BCN5FOGD4Q7IEE0460G872U4C8PTQGMAL6P5EC, x, tag=zhuhai.uk 🇫🇮芬兰 02
+socks5=by-us-fmt-5-edge-1.bringyour.com:7165, 06H2RLHCPLUC32ACPAULF0ELL48MPSJ0QMRRD6LGAVH252AHDUS5RLTM4S, x, tag=zhuhai.uk 🇫🇮芬兰 01
 shadowsocks=213.176.92.148:40647, method=aes-256-gcm, password=DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=, tag=🇫🇮[www.v2nodes.com] ss-FI-1621...
 shadowsocks=213.176.92.148:40647, method=aes-256-gcm, password=DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=, tag=🇫🇮[www.v2nodes.com] ss-FI-1621...
 trojan=2.27.51.233:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇫🇮芬兰
 trojan=2.27.51.233:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇫🇮芬兰
 trojan=msl-fl-100.marshonet.store:8228,password=gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB,over-tls=true,tls-host=msl-fl-100.marshonet.store,skip-cert-verify=true,tag=🇫🇮[www.v2nodes.com] trojan-FI-...
 trojan=msl-fl-100.marshonet.store:8228,password=gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB,over-tls=true,tls-host=msl-fl-100.marshonet.store,skip-cert-verify=true,tag=🇫🇮[www.v2nodes.com] trojan-FI-...
+socks5=144.56.22.78:42000, L8wP3kQx, Zn5mR7vA, tag=zhuhai.uk 🇫🇷法国 01
 shadowsocks=38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615...
 shadowsocks=38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615...
 shadowsocks=167.17.64.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #1
@@ -157,14 +179,20 @@ trojan=153.56.171.97:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls
 trojan=sclass-01.catcat321.com:20221,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇫🇷法国 02
 trojan=sclass-01.catcat321.com:20221,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇫🇷法国 03
 trojan=sclass-01.catcat321.com:20221,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=🇫🇷 法国 HMS 01
+socks5=by-us-fmt-5-edge-1.bringyour.com:7129, 06H2VJS9C6TDK1TUI80BJU9F6BOQ08IMEULIEN8BSTNOD50HMBMJO9ULTO, x, tag=zhuhai.uk 🇬🇧英国 07
 socks5=82.47.152.174:42000, userLjVB, Ks4Iab43, tag=zhuhai.uk 🇬🇧英国 01
 socks5=82.47.154.48:42000, userMGEj, KsySvCAP, tag=zhuhai.uk 🇬🇧英国 01
+socks5=87.81.70.239:42000, user2523, Ksnervw2, tag=zhuhai.uk 🇬🇧英国 01
 socks5=82.47.152.174:42000, userLjVB, Ks4Iab43, tag=zhuhai.uk 🇬🇧英国 02
+socks5=82.47.154.22:42000, userMGEj, KsySvCAP, tag=zhuhai.uk 🇬🇧英国 02
 socks5=82.47.152.174:42000, userLjVB, Ks4Iab43, tag=zhuhai.uk 🇬🇧英国 03
+socks5=82.47.152.113:42000, userLjVB, Ks4Iab43, tag=zhuhai.uk 🇬🇧英国 03
 socks5=87.81.70.239:42000, user2523, Ksnervw2, tag=zhuhai.uk 🇬🇧英国 04
 socks5=87.81.71.89:42000, user9353, KsIJdV2U, tag=zhuhai.uk 🇬🇧英国 04
+socks5=94.194.166.52:42000, userLRgK, KsPAxZGn, tag=zhuhai.uk 🇬🇧英国 04
 socks5=82.47.154.48:42000, userMGEj, KsySvCAP, tag=zhuhai.uk 🇬🇧英国 05
 socks5=87.81.70.254:42000, user2523, Ksnervw2, tag=zhuhai.uk 🇬🇧英国 06
+socks5=87.81.71.89:42000, user9353, KsIJdV2U, tag=zhuhai.uk 🇬🇧英国 06
 socks5=87.81.71.89:42000, user9353, KsIJdV2U, tag=zhuhai.uk 🇬🇧英国 09
 socks5=82.47.152.174:42000, userLjVB, Ks4Iab43, tag=zhuhai.uk 🇬🇧英国 13
 socks5=94.194.165.32:62000, QyVdo5ks, lcFa8dTH, tag=zhuhai.uk 🇬🇧英国 06
@@ -193,6 +221,8 @@ vmess=eu2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e7
 vmess=yg2.needss.top:12007,method=none,password=82fe4bde-7d9c-4106-8398-078697582192,obfs=ws,obfs-uri=/,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇬🇧英国 04
 vmess=yg2.needss.top:12007,method=none,password=82fe4bde-7d9c-4106-8398-078697582192,obfs=ws,obfs-uri=/,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇬🇧英国 10
 socks5=61.142.113.42:6666, , , tag=zhuhai.uk 🇭🇰香港 04
+socks5=by-us-fmt-5-edge-1.bringyour.com:7141, 06H2RK9LSBV6PMHB1L9KDKE4EDU770FTR63V50NR9J1J9AF9TN17NHCP24, x, tag=zhuhai.uk 🇭🇰香港 13
+socks5=183.60.148.6:20000, , , tag=zhuhai.uk 🇭🇰香港 01
 socks5=109.66.136.35:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇭🇰香港 09
 shadowsocks=c.6.x.4.1.o.a.d.1.hk03-ae5.entry.v51124-6.qpon:764, method=aes-256-gcm, password=7c197754-399d-3233-b0ad-7a2c96bb9d4e, tag=zhuhai.uk 🇭🇰香港 03
 shadowsocks=c.6.x.4.1.o.a.d.1.hk03-ae5.entry.v51124-6.qpon:764, method=aes-256-gcm, password=7c197754-399d-3233-b0ad-7a2c96bb9d4e, tag=zhuhai.uk 🇭🇰香港 03
@@ -211,6 +241,7 @@ shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:22090, method=aes-256-gcm, p
 shadowsocks=waic.pro.main.sys-metric-report.com:28014, method=chacha20-ietf-poly1305, password=abc62f00-95a8-4c2e-a85d-36a2cdc977da, tag=🇭🇰 香港 Eons
 shadowsocks=waic.pro.main.sys-metric-report.com:28014, method=chacha20-ietf-poly1305, password=abc62f00-95a8-4c2e-a85d-36a2cdc977da, tag=🇭🇰[www.v2nodes.com] ss-HK-1624...
 shadowsocks=waic.pro.main.sys-metric-report.com:28014, method=chacha20-ietf-poly1305, password=abc62f00-95a8-4c2e-a85d-36a2cdc977da, tag=🇭🇰[www.v2nodes.com] ss-HK-1624...
+shadowsocks=187.54.52.254:30115, method=2022-blake3-aes-256-gcm, password=bm0OMtdY8v/SOYzAqxukrpdVELY5HyuGwyw5kc4MsDI=, tag=zhuhai.uk 🇭🇰香港 07
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40000, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇭🇰 香港 Hytron 05
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40012, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇭🇰 香港 Hytron 43
 trojan=82.27.116.181:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇭🇰香港 09
@@ -220,15 +251,22 @@ trojan=sclass-01.catcat321.com:20101,password=82a1c880-a864-4966-9cdd-d606ef82a8
 trojan=sclass-01.catcat321.com:20101,password=2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇭🇰香港 03
 trojan=sclass-01.catcat321.com:20101,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇭🇰香港 07
 trojan=sclass-01.catcat321.com:20134,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇭🇰香港 05
+trojan=187.54.52.254:39069,password=601cb3b6-a056-40cb-a8fe-90832111fca2,over-tls=true,tls-host=www.lovelive-anime.jp,skip-cert-verify=false,tag=zhuhai.uk 🇭🇰香港 04
 trojan=ptxl01-v6.52pokemon66.cc:54357,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.lamer.com.hk,skip-cert-verify=true,tag=🇭🇰【亚洲】香港01丨V6【1x】
 trojan=ptxl02-v6.52pokemon66.cc:54357,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.lamer.com.hk,skip-cert-verify=true,tag=🇭🇰【亚洲】香港02丨V6【1x】
 vmess=hk2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/asivewritten,obfs-host=server15.9966338.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 01
 vmess=hk2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 01
 vmess=38.55.96.246:2082,method=none,password=e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8,obfs=ws,obfs-uri=/vmess,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 02
+vmess=187.54.52.254:14455,method=none,password=601cb3b6-a056-40cb-a8fe-90832111fca2,obfs=ws,obfs-uri=/vm,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 03
 vmess=m.cnmjin.net:16622,method=none,password=b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4,obfs=ws,obfs-uri=/,obfs-host=3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com,fast-open=false,udp-relay=false,tag=🇭🇰HK_2|4.4MB/s
 vmess=47.244.120.197:44867,method=none,password=845e6b08-2919-4290-ade0-5dc7dcea59ca,obfs=ws,obfs-uri=/arki,obfs-host=47.244.120.197,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #1
+socks5=crisp.bringyour.com:7117, 06H2QQ8E836VG9DGVOPB6F22JA4SCGTJK7VT18IJ3H7LHDQB7PCQN0ER4O, x, tag=zhuhai.uk 🇭🇺匈牙利 02
+socks5=crisp.bringyour.com:7117, 06H2QQ8E836VG9DGVOPB6F22JA4SCGTJK7VT18IJ3H7LHDQB7PCQN0ER4O, x, tag=zhuhai.uk 🇭🇺匈牙利 03
+socks5=by-us-fmt-5-edge-0.bringyour.com:7171, 06H2RVP2I38GGT4444SIORJQQ9719N2IMDPK5MC1LK1L83DBCTKD5JFP5O, x, tag=zhuhai.uk 🇭🇺匈牙利 01
 socks5=202.155.99.212:62000, gebHTLF6, APJ7RmY9, tag=zhuhai.uk 🇮🇩印度尼西亚 01
+socks5=202.155.99.222:62000, gebHTLF6, APJ7RmY9, tag=zhuhai.uk 🇮🇩印度尼西亚 01
 socks5=202.155.99.222:62000, gebHTLF6, APJ7RmY9, tag=zhuhai.uk 🇮🇩印度尼西亚 02
+socks5=203.84.138.59:62000, 9tcjLp2W, RRWtX6XP, tag=zhuhai.uk 🇮🇩印度尼西亚 02
 socks5=202.155.99.32:62000, gebHTLF6, APJ7RmY9, tag=zhuhai.uk 🇮🇩印度尼西亚 03
 socks5=198.87.102.86:62000, Q7rN4d2S, KzL82W3E, tag=zhuhai.uk 🇮🇩印度尼西亚 03
 socks5=202.155.99.222:62000, gebHTLF6, APJ7RmY9, tag=zhuhai.uk 🇮🇩印度尼西亚 04
@@ -237,34 +275,50 @@ trojan=sclass-01.catcat321.com:20172,password=7ad79fc1-d708-45cb-8bfc-a3cbe14009
 trojan=sclass-01.catcat321.com:20172,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇮🇩印度尼西亚 02
 trojan=sclass-01.catcat321.com:20173,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇮🇩印度尼西亚 06
 trojan=sclass-01.catcat321.com:20173,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=🇮🇩 印尼 ARDH 05
+socks5=109.66.136.234:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇮🇪爱尔兰 02
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:21196, method=aes-256-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇮🇪 爱尔兰 Baxet 01
 socks5=109.66.136.242:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇮🇱以色列
 socks5=109.66.136.35:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇮🇱以色列 01
 socks5=109.66.136.194:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇮🇱以色列 02
 socks5=109.66.135.179:62000, BKE6uict, iPCfwOuw, tag=zhuhai.uk 🇮🇱以色列 03
+socks5=crisp.bringyour.com:7123, 06H2R6L3V3R5JRBKQSVO78BGDJ17C4FKLUM0S0EBSF2MQICAQOS79QVI9O, x, tag=zhuhai.uk 🇮🇳印度 01
+socks5=by-us-fmt-5-edge-4.bringyour.com:7153, 06H2RAI5U7IVRRQ8L64KHOPLSL8M2JJJHDILM5L1D42FV1CC0N18S9ROO0, x, tag=zhuhai.uk 🇮🇳印度 02
 socks5=104.234.70.121:42000, rnt2L4XO, KT5hiU8o, tag=zhuhai.uk 🇮🇳印度
 trojan=sclass-c2.catcat321.com:20034,password=40a8a71b-91d3-4b63-9907-5e12ad2259c1,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=🇮🇳 印度 Melbikomas 03
 trojan=sclass-01.catcat321.com:20171,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇮🇳印度 02
 vmess=202.78.162.5:443,method=none,password=716eded6-2201-4dbd-9d63-1638c9e8e677,obfs=ws,obfs-uri=/@forwardv2ray,obfs-host=pendar.onthewifi.com,tls-verification=true,fast-open=false,udp-relay=false,tag=github.com/freefq - 印度  10
 vmess=202.78.162.5:443,method=none,password=2ff97c6d-8557-42a4-b43f-19c77c5959ea,obfs=ws,obfs-uri=/@forwardv2ray,obfs-host=irsoft.sytes.net,tls-verification=true,fast-open=false,udp-relay=false,tag=github.com/freefq - 印度  2
 vmess=202.78.162.5:443,method=none,password=118287d2-e968-42e1-80d0-12fa2f5d38d6,obfs=ws,obfs-uri=/@forwardv2ray,obfs-host=sahand.serveminecraft.net,tls-verification=true,fast-open=false,udp-relay=false,tag=github.com/freefq - 印度  3
+shadowsocks=dlc.deltapc.digital:12947, method=xchacha20-ietf-poly1305, password=npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=, tag=zhuhai.uk 🇮🇷伊朗
 shadowsocks=57.131.27.21:8388, method=aes-256-gcm, password=itzvpn@321, tag=🇮🇹[www.v2nodes.com] ss-IT-1623...
 shadowsocks=57.131.27.21:8388, method=aes-256-gcm, password=itzvpn@321, tag=🇮🇹[www.v2nodes.com] ss-IT-1623...
 shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 01
+shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 01
 shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 02
+shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 02
 shadowsocks=202.50.253.45:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 03
 shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 03
+shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 03
 shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 04
 shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 04
 shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 05
+shadowsocks=202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 05
 shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 06
 shadowsocks=202.50.253.45:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 06
+shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 06
 shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 07
 shadowsocks=202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 07
+shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 07
 shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 08
 shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 08
 shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 09
+shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 09
 shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 10
+shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 10
+shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 11
+shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 13
+shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 14
+shadowsocks=202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 15
 shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利2|@ripaojiedian
 shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利2|@ripaojiedian
 shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利2|@ripaojiedian
@@ -310,8 +364,11 @@ shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhp
 trojan=sclass-01.catcat321.com:20117,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇮🇹意大利 05
 trojan=sclass-01.catcat321.com:20217,password=2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇮🇹意大利 01
 trojan=sclass-01.catcat321.com:20217,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇮🇹意大利 02
+socks5=101.36.104.46:10808, , , tag=zhuhai.uk 🇯🇵日本 03
 socks5=101.36.104.46:10808, , , tag=zhuhai.uk 🇯🇵日本 05
 socks5=103.248.150.238:42000, tB4vN7qP, J5rM2xL9, tag=zhuhai.uk 🇯🇵日本 05
+socks5=103.248.150.50:42000, paZFN3JA, EGJDy5Kg, tag=zhuhai.uk 🇯🇵日本 07
+socks5=103.248.150.166:42000, x0dM1dTw, ZWCdC3C1, tag=zhuhai.uk 🇯🇵日本 08
 socks5=103.248.150.66:42000, paZFN3JA, EGJDy5Kg, tag=zhuhai.uk 🇯🇵日本 09
 shadowsocks=149.22.87.240:443, method=aes-128-gcm, password=shadowsocks, tag=🇯🇵[www.v2nodes.com] ss-JP-1291...
 shadowsocks=149.22.87.240:443, method=aes-128-gcm, password=shadowsocks, tag=🇯🇵[www.v2nodes.com] ss-JP-1291...
@@ -333,8 +390,11 @@ trojan=sclass-01.catcat321.com:20004,password=7ad79fc1-d708-45cb-8bfc-a3cbe14009
 trojan=sclass-01.catcat321.com:20058,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 04
 trojan=ptxl01-v6.52pokemon66.cc:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本01丨V6【1x】
 trojan=ptxl02-v6.52pokemon66.cc:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本02丨V6【1x】
+trojan=54.250.157.212:55443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本03丨测试
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
 socks5=218.52.200.62:1080, , , tag=zhuhai.uk 🇰🇷韩国 01
+socks5=by-us-fmt-5-edge-3.bringyour.com:7141, 06H2VK0RNMI6OMLHEL3QMBE1I4GNE9EGS4PAM2FK4SVVOLDHT29F1O3A48, x, tag=zhuhai.uk 🇰🇷韩国 04
+socks5=by-us-fmt-5-edge-1.bringyour.com:7165, 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO, x, tag=zhuhai.uk 🇰🇷韩国 05
 shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷 韩国 LG
 shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷[www.v2nodes.com] ss-KR-1624...
 shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷[www.v2nodes.com] ss-KR-1624...
@@ -349,8 +409,15 @@ vmess=jp4.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e7
 shadowsocks=109.248.148.141:11471, method=aes-128-gcm, password=EE2VWeKohIwTx6HGOo1X2p1jjNAUfRWS, tag=🇱🇻[www.v2nodes.com] ss-LV-1582...
 trojan=193.36.38.135:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇲🇩摩尔多瓦
 trojan=193.36.38.135:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇲🇩摩尔多瓦
+socks5=fireside.bringyour.com:7135, 06H2QR6L6SH50GR2V6IDIPP1L61LNEO1RO0BLR16UDJV3AUVO37F70I5V0, x, tag=zhuhai.uk 🇲🇰北马其顿 01
+socks5=by-us-fmt-5-edge-4.bringyour.com:7135, 06H2ROQH0M9UNRQAFKVUU3J0KN8O5TJPGKIGQMSPA8ALQVC6ARG49PHUAS, x, tag=zhuhai.uk 🇲🇰北马其顿 02
+socks5=crisp.bringyour.com:7135, 06H2MA6LMK08ETQ0FVB340URO0NJKANKKDIC816ORI820M12JPUG33GUUG, x, tag=zhuhai.uk 🇲🇽墨西哥 03
+socks5=crisp.bringyour.com:7135, 06H2MA6LMK08ETQ0FVB340URO0NJKANKKDIC816ORI820M12JPUG33GUUG, x, tag=zhuhai.uk 🇲🇽墨西哥 05
+socks5=144.225.47.82:42000, Tek2x6av, DJy1T0dt, tag=zhuhai.uk 🇲🇽墨西哥 01
 socks5=144.225.47.82:42000, Tek2x6av, DJy1T0dt, tag=zhuhai.uk 🇲🇽墨西哥 02
 socks5=144.225.47.106:42000, DJy1T0dt, sZnD8GTz, tag=zhuhai.uk 🇲🇽墨西哥 02
+socks5=144.225.47.158:42000, DJy1T0dt, sZnD8GTz, tag=zhuhai.uk 🇲🇽墨西哥 02
+socks5=144.225.47.161:42000, Tek2x6av, DJy1T0dt, tag=zhuhai.uk 🇲🇽墨西哥 04
 socks5=94.194.165.32:62000, QyVdo5ks, lcFa8dTH, tag=zhuhai.uk 🇲🇽墨西哥 03
 socks5=94.194.165.96:62000, QyVdo5ks, lcFa8dTH, tag=zhuhai.uk 🇲🇽墨西哥 06
 trojan=38.213.228.91:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇲🇽墨西哥 01
@@ -369,7 +436,9 @@ trojan=sclass-c2.catcat321.com:20051,password=40a8a71b-91d3-4b63-9907-5e12ad2259
 trojan=sclass-01.catcat321.com:20103,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇳🇬尼日利亚 01
 trojan=sclass-01.catcat321.com:20103,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=🇳🇬 尼日利亚 Melbikomas 04
 socks5=82.47.152.44:42000, userLjVB, Ks4Iab43, tag=zhuhai.uk 🇳🇱荷兰 05
+socks5=103.18.230.166:42000, um3v8zkl, jpmqsctc, tag=zhuhai.uk 🇳🇱荷兰 05
 socks5=109.66.136.35:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇳🇱荷兰 04
+socks5=87.83.236.228:62000, ks8783236c597, -D3s0GRfhYcd9Z4vaBy04ina, tag=zhuhai.uk 🇳🇱荷兰 11
 shadowsocks=82.38.31.162:443, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱[www.v2nodes.com] ss-NL-1510...
 shadowsocks=82.38.31.162:443, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱[www.v2nodes.com] ss-NL-1510...
 shadowsocks=82.38.31.201:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1394...
@@ -408,30 +477,43 @@ vmess=uk3-2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9
 shadowsocks=185.213.23.63:990, method=chacha20-ietf-poly1305, password=ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=, tag=🇳🇴[www.v2nodes.com] ss-NO-1220...
 trojan=sclass-c2.catcat321.com:20184,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇳🇴挪威 03
 trojan=sclass-c2.catcat321.com:20184,password=40a8a71b-91d3-4b63-9907-5e12ad2259c1,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇳🇴挪威 04
+socks5=crisp.bringyour.com:7129, 06H2R9BB47JSI5VAFVHJVIE6MFJKJ3RC6RDLDQJFJ76AL678B7FS68GH7O, x, tag=zhuhai.uk 🇳🇿新西兰
 socks5=103.18.230.167:42000, upnti4lz, 1ivrel5u, tag=zhuhai.uk 🇵🇭菲律宾
 socks5=103.18.230.167:42000, upnti4lz, 1ivrel5u, tag=zhuhai.uk 🇵🇭菲律宾 01
 socks5=103.18.230.167:42000, upnti4lz, 1ivrel5u, tag=zhuhai.uk 🇵🇭菲律宾 02
+socks5=103.18.230.166:42000, um3v8zkl, jpmqsctc, tag=zhuhai.uk 🇵🇭菲律宾 03
+socks5=103.184.113.236:62000, qT46DZLv, jHsK2gqs, tag=zhuhai.uk 🇵🇭菲律宾 02
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:35031, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇵🇱 波兰 Global 01
 shadowsocks=193.243.147.128:40368, method=aes-256-gcm, password=7BcLdsO1WweoGD0X, tag=github.com/freefq - 波兰  5
 trojan=94.103.0.67:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat3.xxai.dpdns.org,skip-cert-verify=false,tag=zhuhai.uk 🇵🇱波兰 01
 trojan=94.103.0.67:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat3.xxai.dpdns.org,skip-cert-verify=false,tag=zhuhai.uk 🇵🇱波兰 01
 trojan=81.27.103.181:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇵🇱波兰 02
 trojan=81.27.103.181:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇵🇱波兰 02
+socks5=fireside.bringyour.com:7141, 06H2QQ8AT4U8D6T507PH8BF4QENIFQ669IMTCGOV7P1TFFJEMP3G08O75O, x, tag=zhuhai.uk 🇷🇴罗马尼亚 02
+socks5=by-us-fmt-5-edge-1.bringyour.com:7171, 06H2RMLC4DUUR2L3PC21USHLI5E8UNNDIQ11Q7JBA6J9LL4IOO82ERRIT4, x, tag=zhuhai.uk 🇷🇴罗马尼亚 03
 shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇷🇴罗马尼亚 02
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:35038, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇷🇴 罗马尼亚 Lumadock 02
+socks5=crisp.bringyour.com:7147, 06H2R6JE2PNOT7T9JKU3T3SK1648ORQ79BR9JOCLN5PML3AA39KR7QG70C, x, tag=zhuhai.uk 🇷🇸塞尔维亚
 socks5=95.64.184.238:1080, , , tag=zhuhai.uk 🇷🇺俄罗斯
+socks5=95.83.152.62:1080, , , tag=zhuhai.uk 🇷🇺俄罗斯 05
 shadowsocks=90.156.203.62:5112, method=chacha20-ietf-poly1305, password=VVlAff77CnAU43Aoc5j15Y, tag=🇷🇺[www.v2nodes.com] ss-RU-1163...
 shadowsocks=90.156.203.62:5112, method=chacha20-ietf-poly1305, password=VVlAff77CnAU43Aoc5j15Y, tag=🇷🇺[www.v2nodes.com] ss-RU-1163...
 shadowsocks=194.87.69.12:18443, method=aes-256-gcm, password=5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe, tag=🇷🇺[www.v2nodes.com] ss-RU-1624...
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40040, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇷🇺 俄罗斯 Global 02
 shadowsocks=185.242.86.156:54170, method=chacha20-ietf-poly1305, password=36ZCHeabUSfKjfQEvJ4HDV, tag=github.com/freefq - 俄罗斯  1
+socks5=by-us-fmt-5-edge-0.bringyour.com:7141, 06H2RB361MDB89SO0SDHJKN08TV2FVNND3A001C70B5BULFLGF3VRO1G78, x, tag=zhuhai.uk 🇸🇦沙特阿拉伯
+socks5=fireside.bringyour.com:7165, 06H2R4OOLSHOVDSV8Q3LSCK4JBG6IKB7P6220JTVLMP9N7JQ4JHIBORMCG, x, tag=zhuhai.uk 🇸🇪瑞典
 shadowsocks=138.199.55.243:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇪[www.v2nodes.com] ss-SE-1615...
 shadowsocks=138.199.55.243:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇸🇪[www.v2nodes.com] ss-SE-1615...
+socks5=by-us-fmt-5-edge-1.bringyour.com:7159, 06H2R9MRGQ4RC77VISOQTKNB5DTAFL8QMDKJI85A20HJ2VU0IOR3AVN2VS, x, tag=zhuhai.uk 🇸🇬新加坡 11
+socks5=by-us-fmt-5-edge-3.bringyour.com:7171, 06H2RU8QG748KQ89923HMCQJQ2DJVVLBA6DR58F7U84NGHAMAC5SBPONM8, x, tag=zhuhai.uk 🇸🇬新加坡 13
+socks5=144.225.47.25:42000, DJy1T0dt, sZnD8GTz, tag=zhuhai.uk 🇸🇬新加坡 10
 socks5=66.80.2.252:62000, usereb7d, c0a34a, tag=zhuhai.uk 🇸🇬新加坡 02
 socks5=66.80.2.252:62000, usereb7d, c0a34a, tag=zhuhai.uk 🇸🇬新加坡 03
 socks5=66.80.2.252:62000, usereb7d, c0a34a, tag=zhuhai.uk 🇸🇬新加坡 06
 socks5=109.66.136.194:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇸🇬新加坡 08
 socks5=66.80.2.252:62000, usereb7d, c0a34a, tag=zhuhai.uk 🇸🇬新加坡 09
+socks5=66.80.2.252:62000, usereb7d, c0a34a, tag=zhuhai.uk 🇸🇬新加坡 14
 shadowsocks=89.125.70.116:8388, method=aes-256-gcm, password=rpSIZJOtJgx0qEQa, tag=🇸🇬 新加坡 | SGP #5
 shadowsocks=89.125.70.116:8388, method=aes-256-gcm, password=rpSIZJOtJgx0qEQa, tag=🇸🇬[www.v2nodes.com] ss-SG-1624...
 shadowsocks=89.125.70.116:8388, method=aes-256-gcm, password=rpSIZJOtJgx0qEQa, tag=🇸🇬[www.v2nodes.com] ss-SG-1624...
@@ -477,7 +559,10 @@ socks5=82.47.152.151:42000, userLjVB, Ks4Iab43, tag=zhuhai.uk 🇹🇭泰国 06
 socks5=87.81.70.159:42000, user2523, Ksnervw2, tag=zhuhai.uk 🇹🇭泰国 06
 socks5=151.246.90.253:42000, q0LB0jjF, zku3Z7LD, tag=zhuhai.uk 🇹🇭泰国 10
 socks5=103.14.164.126:42000, route164JIa2CBPxfy, VAwyJQX0iKMJiyCw5UVK9wGH, tag=zhuhai.uk 🇹🇭泰国 12
+socks5=87.83.236.160:62000, ks8783236c597, -D3s0GRfhYcd9Z4vaBy04ina, tag=zhuhai.uk 🇹🇭泰国 01
+socks5=87.84.49.245:62000, ks878449260d, YlRoWvE0dL_cUqS94wPeKnA4, tag=zhuhai.uk 🇹🇭泰国 02
 socks5=109.66.136.194:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇹🇭泰国 03
+socks5=87.84.49.206:62000, ks878449260d, YlRoWvE0dL_cUqS94wPeKnA4, tag=zhuhai.uk 🇹🇭泰国 03
 socks5=87.83.236.160:62000, ks8783236c597, -D3s0GRfhYcd9Z4vaBy04ina, tag=zhuhai.uk 🇹🇭泰国 07
 socks5=87.84.49.245:62000, ks878449260d, YlRoWvE0dL_cUqS94wPeKnA4, tag=zhuhai.uk 🇹🇭泰国 07
 socks5=109.66.136.42:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇹🇭泰国 08
@@ -486,6 +571,7 @@ socks5=109.66.135.179:62000, BKE6uict, iPCfwOuw, tag=zhuhai.uk 🇹🇭泰国 11
 trojan=sclass-01.catcat321.com:20006,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇹🇭泰国 01
 trojan=sclass-01.catcat321.com:20006,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇹🇭泰国 02
 trojan=sclass-01.catcat321.com:20006,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇹🇭泰国 09
+socks5=crisp.bringyour.com:7165, 06H2R4H0E27C74P65INLDA2U7EUA656Q3E92426DBIP5OAP0JCP6RDN6HC, x, tag=zhuhai.uk 🇹🇷土耳其
 trojan=sclass-01.catcat321.com:20018,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇹🇷土耳其 01
 trojan=sclass-01.catcat321.com:20018,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇹🇷土耳其 04
 trojan=sclass-01.catcat321.com:20044,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇹🇼台湾 02
@@ -498,7 +584,18 @@ trojan=sclass-c2.catcat321.com:20200,password=7ad79fc1-d708-45cb-8bfc-a3cbe14009
 trojan=sclass-c2.catcat321.com:20200,password=2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇹🇼台湾 04
 trojan=sclass-c2.catcat321.com:20200,password=40a8a71b-91d3-4b63-9907-5e12ad2259c1,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=🇹🇼 台湾 Radishcloud 01
 trojan=sclass-c2.catcat321.com:20201,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇹🇼台湾 05
+socks5=fireside.bringyour.com:7147, 06H2QQ8VSR2QSO1SU0MIUM3QBC5BJEG9DS7CI7TFBUUD08T1I7F4BHJ7AO, x, tag=zhuhai.uk 🇺🇦乌克兰 02
+socks5=by-us-fmt-5-edge-3.bringyour.com:7165, 06H2R9MIKK04CV6NLGQ77LD4O2GBC0IT7T1OT1CAV0UULFLEUUAAN6FQUO, x, tag=zhuhai.uk 🇺🇦乌克兰 01
+socks5=fireside.bringyour.com:7171, 06H2R5E5Q07K3S5C560GG75M51VE17ASR9NGQDVUSD4R8JJDM7063I7JQK, x, tag=zhuhai.uk 🇺🇦乌克兰 03
 trojan=sclass-01.catcat321.com:20165,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇺🇦乌克兰
+socks5=crisp.bringyour.com:7147, 06H2QRONEF91V1UE7B162JINOBRGO6LH65Q227CNMIQMGBB5J0G6PSC5SO, x, tag=zhuhai.uk 🇺🇸美国 09
+socks5=by-us-fmt-5-edge-4.bringyour.com:7147, 06H2RB3ADU2P2G59H2LRSNEIAQV22FCQLR41JSI9CJ5TM4KFA54S85PDQ8, x, tag=zhuhai.uk 🇺🇸美国 11
+socks5=crisp.bringyour.com:7147, 06H2R6USU5EVLBD3CMH2RBJMJT96AQII1I1F3OHIP1NCT4PF03KEGM480S, x, tag=zhuhai.uk 🇺🇸美国 20
+socks5=crisp.bringyour.com:7153, 06H2R5RJ972H2CE2HLK9GUF546M9OAJ1ILE3MDQVGOGSG6UEMO3TEUORRG, x, tag=zhuhai.uk 🇺🇸美国 26
+socks5=crisp.bringyour.com:7171, 06H2QQG07CUP6JMMPUH6RODF24VOQ2Q8P6I4KV1GRAK6UTQI26RF22M4FS, x, tag=zhuhai.uk 🇺🇸美国 17
+socks5=crisp.bringyour.com:7171, 06H2QQG07CUP6JMMPUH6RODF24VOQ2Q8P6I4KV1GRAK6UTQI26RF22M4FS, x, tag=zhuhai.uk 🇺🇸美国 19
+socks5=disp.oxylabs.io:8001, user-disp_7bfce1e5, Elysia20009=, tag=zhuhai.uk 🇺🇸美国 07
+socks5=47.243.225.10:8888, 123, 123, tag=zhuhai.uk 🇺🇸美国 01
 socks5=69.55.49.177:38182, , , tag=zhuhai.uk 🇺🇸美国 09
 socks5=82.47.154.22:42000, userMGEj, KsySvCAP, tag=zhuhai.uk 🇺🇸美国 14
 socks5=45.61.188.134:44499, , , tag=zhuhai.uk 🇺🇸美国 28
@@ -514,11 +611,14 @@ shadowsocks=38.128.66.32:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpk
 shadowsocks=38.128.66.32:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1615... #1
 shadowsocks=23.150.152.38:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1616...
 shadowsocks=23.150.152.38:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1616...
+shadowsocks=dlc.deltapc.digital:37501, method=xchacha20-ietf-poly1305, password=YOaeB/KcPmyCCBCDKP0cJl4D0HOVOzjGgl+eFsLr9wM=, tag=zhuhai.uk 🇺🇸美国 16
+shadowsocks=dlc.deltapc.digital:37501, method=xchacha20-ietf-poly1305, password=YOaeB/KcPmyCCBCDKP0cJl4D0HOVOzjGgl+eFsLr9wM=, tag=zhuhai.uk 🇺🇸美国 21
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40030, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇺🇸 美国 ReliableSite.Net 19
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40031, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇺🇸 美国 ReliableSite.Net 20
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40032, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇺🇸 美国 ReliableSite.Net 03
 shadowsocks=23.230.52.119:42878, method=chacha20-ietf-poly1305, password=ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu, tag=🇺🇸[www.v2nodes.com] ss-US-1620...
 shadowsocks=23.230.52.119:42878, method=chacha20-ietf-poly1305, password=ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu, tag=🇺🇸[www.v2nodes.com] ss-US-1620...
+shadowsocks=68.164.50.198:44326, method=2022-blake3-aes-128-gcm, password=1/XJ4FuKp5cmPrP+LDvGUQ==:eTX0Gm4urgfkyrATLduUHg==, tag=zhuhai.uk 🇺🇸美国 02
 shadowsocks=129.146.200.42:50356, method=2022-blake3-chacha20-poly1305, password=1KRWYoNOBU1OXV+dLChiRageSP9uIRY2wsJPieRC7kY=, tag=zhuhai.uk 🇺🇸美国 08
 shadowsocks=129.146.200.42:50356, method=2022-blake3-chacha20-poly1305, password=1KRWYoNOBU1OXV+dLChiRageSP9uIRY2wsJPieRC7kY=, tag=zhuhai.uk 🇺🇸美国 08
 trojan=us3-2.998998.best:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat3.xxai.dpdns.org,skip-cert-verify=false,tag=zhuhai.uk 🇺🇸美国 01
@@ -555,12 +655,15 @@ trojan=ptxl02-v6.52pokemon66.cc:54273,password=e45c8289-54d3-431f-9510-4bc146368
 vmess=gov.uk:443,method=none,password=77848824-93b7-4b89-ffd0-e91afff406ce,obfs=ws,obfs-uri=/77848824,obfs-host=zheshiscp.com,tls-verification=true,fast-open=false,udp-relay=false,tag=github.com/freefq - 美国Fastly全球Anycast节点 
 vmess=us5-1.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/androirfdsreoightrjh,obfs-host=server4.9966338.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 02
 vmess=us5-1.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 02
+vmess=US032010.westmgreen.com:443,method=none,password=e5139e51-58cf-4711-9569-06409a4871f6,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 03
 vmess=US032023.ssgreen.org:443,method=none,password=b7b40f6a-c795-48fc-bafe-b632f6ce5888,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 04
 vmess=us16-4.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/efrsdioy98wert,obfs-host=server1.9966338.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 05
 vmess=us16-4.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 05
 vmess=US032012.westmgreen.com:443,method=none,password=f378a25e-9d84-4c61-ab9d-dc40e5bca6a2,obfs=ws,obfs-uri=/wes,obfs-host=US032012.westmgreen.com,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 07
 vmess=US032012.westmgreen.com:443,method=none,password=f378a25e-9d84-4c61-ab9d-dc40e5bca6a2,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 07
 vmess=US032020.ssgreen.org:443,method=none,password=25e53ac3-1737-48c0-b92c-10d012af52f5,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 15
+vmess=US032012.westmgreen.com:443,method=none,password=1f371cc0-5ff1-484b-a79b-aa76feb7de77,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 23
+vmess=US032010.westmgreen.com:443,method=none,password=dba512f8-6c3e-4d42-92ce-507f896f0a46,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 25
 vmess=172.67.190.164:443,method=none,password=6a89a215-22bf-4bd7-9642-b95b2e09583a,obfs=ws,obfs-uri=/hls/cctv5phd.m3u8,obfs-host=guanwang.awsno.com,tls-verification=true,fast-open=false,udp-relay=false,tag=🇺🇸 机场推荐:dafei.de 美国 15_IPV4
 vmess=188.114.99.137:443,method=none,password=6a89a215-22bf-4bd7-9642-b95b2e09583a,obfs=ws,obfs-uri=/hls/cctv5phd.m3u8,obfs-host=guanwang.awsno.com,tls-verification=true,fast-open=false,udp-relay=false,tag=🇺🇸 机场推荐:dafei.de 美国 89_IPV4
 vmess=104.18.42.163:443,method=none,password=6a89a215-22bf-4bd7-9642-b95b2e09583a,obfs=ws,obfs-uri=/hls/cctv5phd.m3u8,obfs-host=guanwang.awsno.com,tls-verification=true,fast-open=false,udp-relay=false,tag=🇺🇸_US_美国_IPV4 (9)
@@ -575,6 +678,7 @@ vmess=107.172.18.132:52080,method=none,password=2ceddc69-0f1a-44b2-b7b3-fd6674c3
 vmess=23.94.83.37:52080,method=none,password=355c1760-9bde-4b77-916b-5191e7f704a3,fast-open=false,udp-relay=false,tag=🇺🇸 美国 | USA #4
 vmess=23.94.83.37:52080,method=none,password=355c1760-9bde-4b77-916b-5191e7f704a3,tls-verification=false,fast-open=false,udp-relay=false,tag=🇺🇸 美国 | USA #4
 vmess=172.245.106.236:52080,method=none,password=069b590d-895b-4707-bf71-7c204c3f6e77,fast-open=false,udp-relay=false,tag=🇺🇸 美国 | USA #9
+socks5=fireside.bringyour.com:7123, 06H2MO9IJJK0IHC7URPOGMS0LRRO0DCEH8QC4JUSQD9CO4O7SG5GGA9FRG, x, tag=zhuhai.uk 🇻🇳越南
 socks5=103.184.113.190:62000, qT46DZLv, jHsK2gqs, tag=zhuhai.uk 🇻🇳越南
 socks5=103.184.113.84:62000, qT46DZLv, jHsK2gqs, tag=zhuhai.uk 🇻🇳越南 02
 trojan=sclass-01.catcat321.com:20081,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇻🇳越南 01

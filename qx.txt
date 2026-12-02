@@ -390,7 +390,6 @@ trojan=sclass-01.catcat321.com:20004,password=7ad79fc1-d708-45cb-8bfc-a3cbe14009
 trojan=sclass-01.catcat321.com:20058,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 04
 trojan=ptxl01-v6.52pokemon66.cc:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本01丨V6【1x】
 trojan=ptxl02-v6.52pokemon66.cc:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本02丨V6【1x】
-trojan=54.250.157.212:55443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本03丨测试
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
 socks5=218.52.200.62:1080, , , tag=zhuhai.uk 🇰🇷韩国 01
 socks5=by-us-fmt-5-edge-3.bringyour.com:7141, 06H2VK0RNMI6OMLHEL3QMBE1I4GNE9EGS4PAM2FK4SVVOLDHT29F1O3A48, x, tag=zhuhai.uk 🇰🇷韩国 04
@@ -722,9 +721,9 @@ shadowsocks=service.ouluyun9803.com:20003, method=chacha20-ietf-poly1305, passwo
 shadowsocks=service.ouluyun9803.com:20005, method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2, tag=github.com/freefq - 广东省江门市移动 12
 shadowsocks=service.ouluyun9803.com:26667, method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2, tag=github.com/freefq - 广东省江门市移动 11
 trojan=3x-sub.linzhonghong.com:443,password=c48qMRRfLJ3kwD4P_XpgfIq6,over-tls=true,skip-cert-verify=false,tag=vps-trojan-ws-cf
-trojan=54.250.157.212:443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=剩余流量：0
 trojan=104.18.35.86:2096,password=123456,over-tls=true,tls-host=321dfbc6.uir-9i6.pages.dev,skip-cert-verify=true,tag=🏳[www.v2nodes.com] trojan-
 trojan=104.18.35.86:2096,password=123456,over-tls=true,tls-host=321dfbc6.uir-9i6.pages.dev,skip-cert-verify=true,tag=🏳[www.v2nodes.com] trojan-
+trojan=3.112.7.91:55443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=剩余流量：0
 vmess=使用前记得更新订阅:0,method=none,password=6a3bcc08-9c77-4c02-844b-4a694c4f2fea,fast-open=false,udp-relay=false,tag=更新于:02-07 04:00 -by BuLink.xyz- 以下节点不计流量
 vmess=127.0.0.53:80,method=none,password=88888888-8888-8888-8888-888888888888,fast-open=false,udp-relay=false,tag=防范境外势力渗透
 vmess=127.0.0.53:80,method=none,password=88888888-8888-8888-8888-888888888888,tls-verification=true,fast-open=false,udp-relay=false,tag=防范境外势力渗透

@@ -8,54 +8,54 @@ ipv6: false
 proxies:
   - name: "剩余流量：0"
     type: "trojan"
-    server: "54.250.157.212"
-    port: 443
+    server: "3.112.7.91"
+    port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "距离下次重置剩余：21 天"
     type: "trojan"
-    server: "54.250.157.212"
-    port: 443
+    server: "3.112.7.91"
+    port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "套餐到期：2027-01-23"
     type: "trojan"
-    server: "54.250.157.212"
-    port: 443
+    server: "3.112.7.91"
+    port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "建议：感到卡顿请切换到专线节点"
     type: "trojan"
-    server: "54.250.157.212"
-    port: 443
+    server: "3.112.7.91"
+    port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "放丢失官网:https://love3.p6m6.com"
     type: "trojan"
-    server: "54.250.157.212"
-    port: 443
+    server: "3.112.7.91"
+    port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "放丢失官网2:https://web4.52pokemon.cc"
     type: "trojan"
-    server: "54.250.157.212"
-    port: 443
+    server: "3.112.7.91"
+    port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "🇭🇰【亚洲】香港01丨直连"
-    server: "209.9.201.152"
+    server: "209.9.201.246"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -63,7 +63,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港02丨直连"
-    server: "209.9.201.152"
+    server: "209.9.201.246"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -71,7 +71,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "209.9.202.254"
+    server: "42.200.173.166"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -79,7 +79,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港04丨直连"
-    server: "209.9.202.254"
+    server: "42.200.231.136"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -87,7 +87,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡01丨直连"
-    server: "192.46.224.164"
+    server: "139.144.127.23"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -95,7 +95,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡02丨直连"
-    server: "192.46.224.164"
+    server: "139.144.127.23"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -103,7 +103,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡03丨直连"
-    server: "192.46.224.218"
+    server: "103.3.63.146"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -111,7 +111,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡04丨直连"
-    server: "192.46.224.218"
+    server: "103.3.63.146"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -164,7 +164,7 @@ proxies:
     servername: "www.bing.com"
   - name: "🇯🇵【亚洲】日本03丨测试"
     type: "trojan"
-    server: "54.250.157.212"
+    server: "3.112.7.91"
     port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -172,7 +172,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇯🇵【亚洲】日本04丨测试"
     type: "trojan"
-    server: "54.250.157.212"
+    server: "3.112.7.91"
     port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -203,7 +203,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇺🇸【北美洲】美国02原生丨直连【2x】"
-    server: "172.236.227.112"
+    server: "172.233.135.218"
     port: 20000
     udp: true
     skip-cert-verify: true

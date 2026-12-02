@@ -407,6 +407,7 @@
         "🇭🇰_HK_香港_IPV4 (2)",
         "zhuhai.uk 🇭🇰香港 06",
         "🇭🇰【亚洲】香港03丨直连",
+        "🇭🇰【亚洲】香港04丨直连",
         "🇭🇰【亚洲】香港01丨直连",
         "🇭🇰234893 | ⚡️Telegram = t.me/S...",
         "🇭🇰234951 | ⚡️Telegram = t.me/S...",
@@ -624,7 +625,6 @@
         "zhuhai.uk 🇯🇵日本 04 #4",
         "🇯🇵【亚洲】日本01丨V6【1x】",
         "🇯🇵【亚洲】日本02丨V6【1x】",
-        "🇯🇵【亚洲】日本03丨测试",
         "zhuhai.uk 🇯🇵日本 01 #3",
         "zhuhai.uk 🇯🇵日本 01 #4",
         "zhuhai.uk 🇯🇵日本 02 #3",
@@ -1472,9 +1472,9 @@
         "github.com/freefq - 广东省江门市移动 12",
         "github.com/freefq - 广东省江门市移动 11",
         "vps-trojan-ws-cf",
-        "剩余流量：0",
         "🏳[www.v2nodes.com] trojan-",
         "🏳[www.v2nodes.com] trojan- #2",
+        "剩余流量：0",
         "TG|@ripaojiedian #1",
         "vps-vless-ws-cf",
         "🏳[www.v2nodes.com] vless- #4",
@@ -6609,7 +6609,19 @@
     {
       "tag": "🇭🇰【亚洲】香港03丨直连",
       "type": "hysteria2",
-      "server": "209.9.202.254",
+      "server": "42.200.173.166",
+      "server_port": 443,
+      "password": "e45c8289-54d3-431f-9510-4bc14636862e",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true
+      }
+    },
+    {
+      "tag": "🇭🇰【亚洲】香港04丨直连",
+      "type": "hysteria2",
+      "server": "42.200.231.136",
       "server_port": 443,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -6621,7 +6633,7 @@
     {
       "tag": "🇭🇰【亚洲】香港01丨直连",
       "type": "hysteria2",
-      "server": "209.9.201.152",
+      "server": "209.9.201.246",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -8892,18 +8904,6 @@
       "type": "trojan",
       "server": "ptxl02-v6.52pokemon66.cc",
       "server_port": 54261,
-      "password": "e45c8289-54d3-431f-9510-4bc14636862e",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "www.bing.com"
-      }
-    },
-    {
-      "tag": "🇯🇵【亚洲】日本03丨测试",
-      "type": "trojan",
-      "server": "54.250.157.212",
-      "server_port": 55443,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
         "enabled": true,
@@ -12930,7 +12930,7 @@
     {
       "tag": "🇸🇬【亚洲】新加坡01丨直连",
       "type": "hysteria2",
-      "server": "192.46.224.164",
+      "server": "139.144.127.23",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -12942,7 +12942,7 @@
     {
       "tag": "🇸🇬【亚洲】新加坡03丨直连",
       "type": "hysteria2",
-      "server": "192.46.224.218",
+      "server": "103.3.63.146",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -15242,7 +15242,7 @@
     {
       "tag": "🇺🇸【北美洲】美国02原生丨直连【2x】",
       "type": "hysteria2",
-      "server": "172.236.227.112",
+      "server": "172.233.135.218",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -19910,18 +19910,6 @@
       }
     },
     {
-      "tag": "剩余流量：0",
-      "type": "trojan",
-      "server": "54.250.157.212",
-      "server_port": 443,
-      "password": "e45c8289-54d3-431f-9510-4bc14636862e",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "www.bing.com"
-      }
-    },
-    {
       "tag": "🏳[www.v2nodes.com] trojan-",
       "type": "trojan",
       "server": "104.18.35.86",
@@ -19954,6 +19942,18 @@
       "transport": {
         "type": "ws",
         "path": "/"
+      }
+    },
+    {
+      "tag": "剩余流量：0",
+      "type": "trojan",
+      "server": "3.112.7.91",
+      "server_port": 55443,
+      "password": "e45c8289-54d3-431f-9510-4bc14636862e",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "www.bing.com"
       }
     },
     {

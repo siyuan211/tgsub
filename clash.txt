@@ -3658,7 +3658,15 @@ proxies:
     sni: "www.lovelive-anime.jp"
     skip-cert-verify: true
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "209.9.202.254"
+    server: "42.200.173.166"
+    port: 443
+    udp: true
+    skip-cert-verify: true
+    sni: "www.bing.com"
+    type: "hysteria2"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+  - name: "🇭🇰【亚洲】香港04丨直连"
+    server: "42.200.231.136"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -3666,7 +3674,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港01丨直连"
-    server: "209.9.201.152"
+    server: "209.9.201.246"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -5348,14 +5356,6 @@ proxies:
     type: "trojan"
     server: "ptxl02-v6.52pokemon66.cc"
     port: 54261
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-    udp: true
-    sni: "www.bing.com"
-    skip-cert-verify: true
-  - name: "🇯🇵【亚洲】日本03丨测试"
-    type: "trojan"
-    server: "54.250.157.212"
-    port: 55443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "www.bing.com"
@@ -8223,7 +8223,7 @@ proxies:
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "🇸🇬【亚洲】新加坡01丨直连"
-    server: "192.46.224.164"
+    server: "139.144.127.23"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -8231,7 +8231,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡03丨直连"
-    server: "192.46.224.218"
+    server: "103.3.63.146"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -9747,7 +9747,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇺🇸【北美洲】美国02原生丨直连【2x】"
-    server: "172.236.227.112"
+    server: "172.233.135.218"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -12962,14 +12962,6 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/tjbbb7eab89c9a"
-  - name: "剩余流量：0"
-    type: "trojan"
-    server: "54.250.157.212"
-    port: 443
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-    udp: true
-    sni: "www.bing.com"
-    skip-cert-verify: true
   - name: "🏳[www.v2nodes.com] trojan-"
     type: "trojan"
     server: "104.18.35.86"
@@ -12993,6 +12985,14 @@ proxies:
     type: "trojan"
     ws-opts:
       path: "/"
+  - name: "剩余流量：0"
+    type: "trojan"
+    server: "3.112.7.91"
+    port: 55443
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
+    udp: true
+    sni: "www.bing.com"
+    skip-cert-verify: true
   - name: "TG|@ripaojiedian #1"
     type: "vless"
     server: "39.109.56.83"
@@ -13711,6 +13711,7 @@ proxy-groups:
       - "🇭🇰_HK_香港_IPV4 (2)"
       - "zhuhai.uk 🇭🇰香港 06"
       - "🇭🇰【亚洲】香港03丨直连"
+      - "🇭🇰【亚洲】香港04丨直连"
       - "🇭🇰【亚洲】香港01丨直连"
       - "🇭🇰234893 | ⚡️Telegram = t.me/S..."
       - "🇭🇰234951 | ⚡️Telegram = t.me/S..."
@@ -13913,7 +13914,6 @@ proxy-groups:
       - "🇯🇵[www.v2nodes.com] ss-JP-9223..."
       - "🇯🇵[www.v2nodes.com] ss-JP-9223... #2"
       - "zhuhai.uk 🇯🇵日本 03 #2"
-      - "zhuhai.uk 🇯🇵日本 04 #3"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

@@ -225,8 +225,9 @@ zhuhai.uk 🇬🇧英国 01 = vmess, eu2.998998.best, 443, username=bfc876fe-ecb
 zhuhai.uk 🇬🇧英国 04 = vmess, yg2.needss.top, 12007, username=82fe4bde-7d9c-4106-8398-078697582192, ws=true, ws-path=/
 zhuhai.uk 🇬🇧英国 10 = vmess, yg2.needss.top, 12007, username=82fe4bde-7d9c-4106-8398-078697582192, ws=true, ws-path=/
 zhuhai.uk 🇬🇷希腊 01 = hysteria2, 128.254.186.190, 13337, password=900c8c92-1979-4c7c-8f2f-63e87d53d8fe, sni=mother-earth.fyi, skip-cert-verify=true
-🇭🇰【亚洲】香港03丨直连 = hysteria2, 209.9.202.254, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
-🇭🇰【亚洲】香港01丨直连 = hysteria2, 209.9.201.152, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.shopify.com, skip-cert-verify=true
+🇭🇰【亚洲】香港03丨直连 = hysteria2, 42.200.173.166, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇭🇰【亚洲】香港04丨直连 = hysteria2, 42.200.231.136, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇭🇰【亚洲】香港01丨直连 = hysteria2, 209.9.201.246, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.shopify.com, skip-cert-verify=true
 🇭🇰234893 | ⚡️Telegram = t.me/S... = hysteria2, 42.200.231.107, 34567, password=alvin9999.com, sni=quick.634570.xyz
 🇭🇰234951 | ⚡️Telegram = t.me/S... = hysteria2, quick.634570.xyz, 34567, password=alvin9999.com, sni=quick.634570.xyz
 zhuhai.uk 🇭🇰香港 04 = socks5, 61.142.113.42, 6666
@@ -402,7 +403,6 @@ zhuhai.uk 🇯🇵日本 08 = trojan, sclass-01.catcat321.com, 20004, password=7
 zhuhai.uk 🇯🇵日本 04 = trojan, sclass-01.catcat321.com, 20058, password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9, sni=hk.catxstar.com, skip-cert-verify=true
 🇯🇵【亚洲】日本01丨V6【1x】 = trojan, ptxl01-v6.52pokemon66.cc, 54261, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 🇯🇵【亚洲】日本02丨V6【1x】 = trojan, ptxl02-v6.52pokemon66.cc, 54261, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
-🇯🇵【亚洲】日本03丨测试 = trojan, 54.250.157.212, 55443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇯🇵日本 01 = vmess, JP032004.ssgreen.org, 443, username=9485f579-e702-4e0c-aefe-ba0ee92942cb, ws=true, ws-path=/wes, tls=true
 🇰🇷 韩国 | KOR = hysteria2, 13.124.103.200, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
 🇰🇷 韩国 | KOR #1 = hysteria2, 13.124.103.200, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
@@ -535,8 +535,8 @@ zhuhai.uk 🇸🇪瑞典 = socks5, fireside.bringyour.com, 7165, 06H2R4OOLSHOVDS
 🇸🇪[www.v2nodes.com] ss-SE-1615... = ss, 138.199.55.243, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇸🇪[www.v2nodes.com] ss-SE-1615... = ss, 138.199.55.243, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇸🇬214601 | ⚡️Telegram = t.me/v... = hysteria2, 18.143.176.12, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
-🇸🇬【亚洲】新加坡01丨直连 = hysteria2, 192.46.224.164, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
-🇸🇬【亚洲】新加坡03丨直连 = hysteria2, 192.46.224.218, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇸🇬【亚洲】新加坡01丨直连 = hysteria2, 139.144.127.23, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇸🇬【亚洲】新加坡03丨直连 = hysteria2, 103.3.63.146, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇸🇬新加坡 11 = socks5, by-us-fmt-5-edge-1.bringyour.com, 7159, 06H2R9MRGQ4RC77VISOQTKNB5DTAFL8QMDKJI85A20HJ2VU0IOR3AVN2VS, x
 zhuhai.uk 🇸🇬新加坡 13 = socks5, by-us-fmt-5-edge-3.bringyour.com, 7171, 06H2RU8QG748KQ89923HMCQJQ2DJVVLBA6DR58F7U84NGHAMAC5SBPONM8, x
 zhuhai.uk 🇸🇬新加坡 10 = socks5, 144.225.47.25, 42000, DJy1T0dt, sZnD8GTz
@@ -627,7 +627,7 @@ zhuhai.uk 🇺🇸美国 04 = hysteria2, 176.122.147.114, 443, password=bwh-hy2-
 🇺🇸 美国 | USA #4 = hysteria2, 44.225.71.88, 1005, password=9I2zEi-45LKqtAQs1_rE32hBbGLgHisu3Go-1Cskdy4, sni=api-aws.travelingtheworldusing.cc.cd, skip-cert-verify=true
 🇺🇸 美国 | USA 4 = hysteria2, 44.225.71.88, 1005, password=9I2zEi-45LKqtAQs1_rE32hBbGLgHisu3Go-1Cskdy4, sni=api-aws.travelingtheworldusing.cc.cd, skip-cert-verify=true
 🇺🇸【北美洲】美国01原生丨直连【2x】 = hysteria2, 172.236.227.137, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=bing.com, skip-cert-verify=true
-🇺🇸【北美洲】美国02原生丨直连【2x】 = hysteria2, 172.236.227.112, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇺🇸【北美洲】美国02原生丨直连【2x】 = hysteria2, 172.233.135.218, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇺🇸美国 10 = hysteria2, asb.arlozhang.qzz.io, 34473, password=d088405a-7e24-48c7-851d-5a4b48aa9e2e, sni=asb.arlozhang.qzz.io
 zhuhai.uk 🇺🇸美国 09 = socks5, crisp.bringyour.com, 7147, 06H2QRONEF91V1UE7B162JINOBRGO6LH65Q227CNMIQMGBB5J0G6PSC5SO, x
 zhuhai.uk 🇺🇸美国 11 = socks5, by-us-fmt-5-edge-4.bringyour.com, 7147, 06H2RB3ADU2P2G59H2LRSNEIAQV22FCQLR41JSI9CJ5TM4KFA54S85PDQ8, x
@@ -831,9 +831,9 @@ github.com/freefq - 广东省江门市移动 8 = ss, service.ouluyun9803.com, 20
 github.com/freefq - 广东省江门市移动 12 = ss, service.ouluyun9803.com, 20005, encrypt-method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2
 github.com/freefq - 广东省江门市移动 11 = ss, service.ouluyun9803.com, 26667, encrypt-method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2
 vps-trojan-ws-cf = trojan, 3x-sub.linzhonghong.com, 443, password=c48qMRRfLJ3kwD4P_XpgfIq6
-剩余流量：0 = trojan, 54.250.157.212, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 🏳[www.v2nodes.com] trojan- = trojan, 104.18.35.86, 2096, password=123456, sni=321dfbc6.uir-9i6.pages.dev, skip-cert-verify=true
 🏳[www.v2nodes.com] trojan- = trojan, 104.18.35.86, 2096, password=123456, sni=321dfbc6.uir-9i6.pages.dev, skip-cert-verify=true
+剩余流量：0 = trojan, 3.112.7.91, 55443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 更新于:02-07 04:00 -by BuLink.xyz- 以下节点不计流量 = vmess, 使用前记得更新订阅, 0, username=6a3bcc08-9c77-4c02-844b-4a694c4f2fea
 防范境外势力渗透 = vmess, 127.0.0.53, 80, username=88888888-8888-8888-8888-888888888888
 防范境外势力渗透 = vmess, 127.0.0.53, 80, username=88888888-8888-8888-8888-888888888888, tls=true

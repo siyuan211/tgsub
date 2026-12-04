@@ -64,18 +64,6 @@ proxies:
     udp: true
     sni: "hk.catxstar.com"
     skip-cert-verify: true
-  - name: "zhuhai.uk 🇦🇪阿联酋"
-    type: "vless"
-    server: "196.196.148.247"
-    port: 443
-    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
-    udp: true
-    tls: true
-    servername: "6bab49t.pl4.h1clayd.click"
-    reality-opts:
-      public-key: "pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8"
-      short-id: "3fa7061ba75a8305"
-    client-fingerprint: "firefox"
   - name: "🇦🇪[www.v2nodes.com] vless-AE-1..."
     type: "vless"
     server: "95.174.68.188"
@@ -269,6 +257,19 @@ proxies:
     udp: true
     tls: true
     servername: "rusamicro67.richhoodfoc.com"
+  - name: "zhuhai.uk 🇧🇷巴西 02 #2"
+    type: "vless"
+    server: "144.34.171.49"
+    port: 443
+    uuid: "9e8ad642-c786-489a-b9b1-22379821fce8"
+    udp: true
+    tls: true
+    servername: "vpn.pokertool.site"
+    network: "ws"
+    ws-opts:
+      path: "/ws-70a22f9c78d4cfa9"
+      headers:
+        Host: "vpn.pokertool.site"
   - name: "zhuhai.uk 🇧🇷巴西"
     type: "vless"
     server: "193.233.89.130"
@@ -668,18 +669,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
-  - name: "zhuhai.uk 🇨🇦加拿大 02 #3"
-    type: "vless"
-    server: "196.196.148.227"
-    port: 443
-    uuid: "89424034-d8de-4173-98b6-ef0a85b8c98f"
-    udp: true
-    tls: true
-    servername: "f3bca5t.se5.h1clayd.shop"
-    reality-opts:
-      public-key: "-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo"
-      short-id: "7a1d77c38b46e553"
-    client-fingerprint: "firefox"
   - name: "zhuhai.uk 🇨🇦加拿大 03 #3"
     type: "vless"
     server: "www.visa.com.hk"
@@ -704,14 +693,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
-  - name: "zhuhai.uk 🇨🇦加拿大 03 #5"
-    type: "vless"
-    server: "ooo.000-3.kdns.fr"
-    port: 443
-    uuid: "33275620-4a54-4c21-b7e2-4297f07ee92d"
-    udp: true
-    tls: true
-    servername: "ooo.000-3.kdns.fr"
   - name: "zhuhai.uk 🇨🇦加拿大 01 #2"
     type: "vless"
     server: "www.shopify.com"
@@ -759,19 +740,6 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/ws"
-  - name: "zhuhai.uk 🇨🇦加拿大 01 #5"
-    type: "vless"
-    server: "free.fugui.lol"
-    port: 51283
-    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
-    udp: true
-    tls: true
-    servername: "swdist.apple.com"
-    reality-opts:
-      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
-      short-id: "fa514b83"
-    client-fingerprint: "edge"
-    flow: "xtls-rprx-vision"
   - name: "🇨🇭[www.v2nodes.com] ss-CH-1615..."
     type: "ss"
     server: "186.190.215.251"
@@ -822,39 +790,6 @@ proxies:
     reality-opts:
       public-key: "PmoNrv5LLpq-_paCNpZi7SzpebOHfCo0eKhGryi-hyw"
       short-id: "ad689b917ae65620"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇨🇳中国"
-    type: "vless"
-    server: "barbered-mattocks.video-streams.org"
-    port: 443
-    uuid: "1f74df28-f4c8-44ad-8a14-f10d003a05cc"
-    udp: true
-    tls: true
-    servername: "barbered-mattocks.video-streams.org"
-    network: "ws"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "barbered-mattocks.video-streams.org"
-  - name: "zhuhai.uk 🇨🇾塞浦路斯 02"
-    type: "ss"
-    server: "202.50.253.18"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "zhuhai.uk 🇨🇾塞浦路斯 01"
-    type: "vless"
-    server: "45.92.143.2"
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    udp: true
-    tls: true
-    servername: "f309e0t.fi24.h1clayd.shop"
-    reality-opts:
-      public-key: "tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU"
-      short-id: "6fddab1e1e358290"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
   - name: "🇨🇾[www.v2nodes.com] vless-CY-1..."
@@ -948,9 +883,9 @@ proxies:
     type: "socks5"
     server: "157.90.113.23"
     port: 9052
-  - name: "zhuhai.uk 🇩🇪德国 01"
+  - name: "zhuhai.uk 🇩🇪德国"
     type: "ss"
-    server: "47.254.149.88"
+    server: "47.254.171.1"
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
@@ -958,13 +893,6 @@ proxies:
   - name: "zhuhai.uk 🇩🇪德国 02"
     type: "ss"
     server: "47.254.128.109"
-    port: 443
-    cipher: "2022-blake3-chacha20-poly1305"
-    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    udp: true
-  - name: "zhuhai.uk 🇩🇪德国 03 #2"
-    type: "ss"
-    server: "47.254.171.1"
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
@@ -1052,13 +980,6 @@ proxies:
     cipher: "2022-blake3-aes-256-gcm"
     password: "9k/CB5Sgifu50/Z7forXaQo64M+oeaXMvFZk/bGYZiM=:a6AQVWjCCztlTHDHYaxlvdF+83KRbmEcdlB9hhKfnXs="
     udp: true
-  - name: "zhuhai.uk 🇩🇪德国 04"
-    type: "ss"
-    server: "202.50.253.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "🇩🇪 德国 Oracle 02"
     type: "ss"
     server: "038b7750485a79a0.lebufflonfermegroup.us"
@@ -1066,7 +987,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5"
     udp: true
-  - name: "zhuhai.uk 🇩🇪德国 03 #3"
+  - name: "zhuhai.uk 🇩🇪德国 03 #2"
     type: "trojan"
     server: "95.81.72.7"
     port: 443
@@ -1079,7 +1000,7 @@ proxies:
       path: "/angles"
       headers:
         Host: "server41.9966338.xyz"
-  - name: "zhuhai.uk 🇩🇪德国 03 #4"
+  - name: "zhuhai.uk 🇩🇪德国 03 #3"
     type: "trojan"
     server: "95.81.72.7"
     port: 443
@@ -1190,7 +1111,7 @@ proxies:
     password: "bfc876fe-ecbc-4c13-a969-4b757e9e76fb"
     udp: true
     sni: "nat3.xxai.dpdns.org"
-  - name: "zhuhai.uk 🇩🇪德国 04 #2"
+  - name: "zhuhai.uk 🇩🇪德国 04"
     type: "trojan"
     server: "217.60.240.190"
     port: 8443
@@ -1203,7 +1124,7 @@ proxies:
       path: "/w4e5yh0p945y3"
       headers:
         Host: "nat11.9966338.xyz"
-  - name: "zhuhai.uk 🇩🇪德国 04 #3"
+  - name: "zhuhai.uk 🇩🇪德国 04 #2"
     type: "trojan"
     server: "217.60.240.190"
     port: 8443
@@ -1280,7 +1201,7 @@ proxies:
     udp: true
     sni: "hk.catxstar.com"
     skip-cert-verify: true
-  - name: "zhuhai.uk 🇩🇪德国 04 #4"
+  - name: "zhuhai.uk 🇩🇪德国 04 #3"
     type: "trojan"
     server: "sclass-01.catcat321.com"
     port: 20041
@@ -1296,19 +1217,7 @@ proxies:
     udp: true
     sni: "hk.catxstar.com"
     skip-cert-verify: true
-  - name: "zhuhai.uk 🇩🇪德国 02 #2"
-    type: "vless"
-    server: "153.56.231.182"
-    port: 443
-    uuid: "c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f"
-    udp: true
-    tls: true
-    servername: "21fe89t.de35.h1clayd.shop"
-    reality-opts:
-      public-key: "h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do"
-      short-id: "e8ad90b7cad2ed75"
-    client-fingerprint: "firefox"
-  - name: "zhuhai.uk 🇩🇪德国 04 #5"
+  - name: "zhuhai.uk 🇩🇪德国 04 #4"
     type: "vless"
     server: "5.83.142.50"
     port: 443
@@ -1627,13 +1536,13 @@ proxies:
       path: "/api/de2/streamfp=firefox"
       headers:
         Host: "foliose.merlano.monster"
-  - name: "zhuhai.uk 🇩🇪德国 01 #2"
+  - name: "zhuhai.uk 🇩🇪德国 01"
     type: "vless"
     server: "212.60.146.47"
     port: 836
     uuid: "d8b42cd5-b149-4356-9e61-444444444444"
     udp: true
-  - name: "zhuhai.uk 🇩🇪德国 03 #5"
+  - name: "zhuhai.uk 🇩🇪德国 03 #4"
     type: "vless"
     server: "78.159.240.62"
     port: 2053
@@ -1675,7 +1584,7 @@ proxies:
     tls: true
     servername: "185.125.50.21"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇩🇪德国 01 #3"
+  - name: "zhuhai.uk 🇩🇪德国 01 #2"
     type: "vless"
     server: "151.241.128.146"
     port: 4430
@@ -1706,7 +1615,7 @@ proxies:
     tls: true
     servername: "usr-6b09ce88-api-v3.alcors.net"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇩🇪德国 02 #3"
+  - name: "zhuhai.uk 🇩🇪德国 02 #2"
     type: "vless"
     server: "free.fugui.lol"
     port: 19482
@@ -1733,7 +1642,7 @@ proxies:
     udp: true
     tls: true
     servername: "www.cloudflare.com"
-  - name: "zhuhai.uk 🇩🇪德国 01 #4"
+  - name: "zhuhai.uk 🇩🇪德国 01 #3"
     type: "vmess"
     server: "mix2.998998.best"
     port: 443
@@ -1747,7 +1656,7 @@ proxies:
         Host: "server10.9966338.xyz"
     tls: true
     servername: "server10.9966338.xyz"
-  - name: "zhuhai.uk 🇩🇪德国 01 #5"
+  - name: "zhuhai.uk 🇩🇪德国 01 #4"
     type: "vmess"
     server: "mix2.998998.best"
     port: 443
@@ -1760,7 +1669,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
-  - name: "zhuhai.uk 🇩🇪德国 02 #4"
+  - name: "zhuhai.uk 🇩🇪德国 02 #3"
     type: "vmess"
     server: "uk2-2.998998.best"
     port: 443
@@ -1774,7 +1683,7 @@ proxies:
         Host: "server3.9966338.xyz"
     tls: true
     servername: "server3.9966338.xyz"
-  - name: "zhuhai.uk 🇩🇪德国 02 #5"
+  - name: "zhuhai.uk 🇩🇪德国 02 #4"
     type: "vmess"
     server: "uk2-2.998998.best"
     port: 443
@@ -2029,7 +1938,7 @@ proxies:
     udp: true
   - name: "zhuhai.uk 🇪🇸西班牙 01 #2"
     type: "ss"
-    server: "202.50.253.63"
+    server: "202.50.253.36"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -2043,7 +1952,7 @@ proxies:
     udp: true
   - name: "zhuhai.uk 🇪🇸西班牙 02 #2"
     type: "ss"
-    server: "202.50.253.54"
+    server: "202.50.253.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -2076,13 +1985,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "zhuhai.uk 🇪🇸西班牙 04 #3"
-    type: "ss"
-    server: "202.50.253.99"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "zhuhai.uk 🇪🇸西班牙 05"
     type: "ss"
     server: "202.50.253.27"
@@ -2097,9 +1999,23 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 05 #3"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "zhuhai.uk 🇪🇸西班牙 06"
     type: "ss"
     server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 06 #2"
+    type: "ss"
+    server: "202.50.253.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -2120,7 +2036,7 @@ proxies:
     udp: true
   - name: "zhuhai.uk 🇪🇸西班牙 07 #3"
     type: "ss"
-    server: "202.50.253.27"
+    server: "202.50.253.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -2139,6 +2055,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 08 #3"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "zhuhai.uk 🇪🇸西班牙 09"
     type: "ss"
     server: "202.50.253.90"
@@ -2153,9 +2076,23 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 10"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "zhuhai.uk 🇪🇸西班牙 11"
     type: "ss"
     server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 11 #2"
+    type: "ss"
+    server: "202.50.253.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -2167,6 +2104,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 12 #2"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "zhuhai.uk 🇪🇸西班牙 13"
     type: "ss"
     server: "202.50.253.72"
@@ -2174,7 +2118,49 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "zhuhai.uk 🇪🇸西班牙 10"
+  - name: "zhuhai.uk 🇪🇸西班牙 13 #2"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 14"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 15"
+    type: "ss"
+    server: "202.50.253.99"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 16"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 17"
+    type: "ss"
+    server: "202.50.253.36"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 18"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇪🇸西班牙 10 #2"
     type: "trojan"
     server: "185.114.72.31"
     port: 8443
@@ -2187,7 +2173,7 @@ proxies:
       path: "/dashinterior"
       headers:
         Host: "server39.9966338.xyz"
-  - name: "zhuhai.uk 🇪🇸西班牙 10 #2"
+  - name: "zhuhai.uk 🇪🇸西班牙 10 #3"
     type: "trojan"
     server: "185.114.72.31"
     port: 8443
@@ -2228,18 +2214,6 @@ proxies:
     tls: true
     servername: "spb2.b2ai.top"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇪🇸西班牙 06 #2"
-    type: "vless"
-    server: "196.196.149.34"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    udp: true
-    tls: true
-    servername: "35295cx.us8.h1clayd.click"
-    reality-opts:
-      public-key: "LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI"
-      short-id: "9acff4d98e2fbcc6"
-    client-fingerprint: "qq"
   - name: "zhuhai.uk 🇪🇸西班牙 132"
     type: "vless"
     server: "196.240.6.115"
@@ -2308,6 +2282,14 @@ proxies:
     skip-cert-verify: true
     sni: "msl-fl-100.marshonet.store"
     type: "trojan"
+  - name: "zhuhai.uk 🇫🇮芬兰 #3"
+    type: "vless"
+    server: "107.150.93.52"
+    port: 443
+    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
+    udp: true
+    tls: true
+    servername: "30b206c7.ferrin.uk"
   - name: "zhuhai.uk 🇫🇮芬兰 01"
     type: "vless"
     server: "static.craveo.buzz"
@@ -2421,7 +2403,7 @@ proxies:
       path: "/vless"
       headers:
         Host: "45.144.234.157"
-  - name: "zhuhai.uk 🇫🇷法国"
+  - name: "zhuhai.uk 🇫🇷法国 03"
     type: "socks5"
     server: "144.56.22.78"
     port: 42000
@@ -2554,7 +2536,7 @@ proxies:
     password: "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9"
     udp: true
     sni: "hk.catxstar.com"
-  - name: "zhuhai.uk 🇫🇷法国 03"
+  - name: "zhuhai.uk 🇫🇷法国 03 #2"
     type: "trojan"
     server: "sclass-01.catcat321.com"
     port: 20221
@@ -2590,6 +2572,14 @@ proxies:
       path: "/vless/"
       headers:
         Host: "ov-france1.09vpn.com"
+  - name: "zhuhai.uk 🇫🇷法国 02 #4"
+    type: "vless"
+    server: "45.67.215.59"
+    port: 443
+    uuid: "c00e621e-4292-4800-a9e4-a0e6c3e32534"
+    udp: true
+    tls: true
+    servername: "mama147.baklajann.ru"
   - name: "zhuhai.uk 🇫🇷法国 04"
     type: "vless"
     server: "188.225.77.71"
@@ -2768,12 +2758,6 @@ proxies:
     port: 42000
     username: "userLjVB"
     password: "Ks4Iab43"
-  - name: "zhuhai.uk 🇬🇧英国 01 #3"
-    type: "socks5"
-    server: "94.194.164.203"
-    port: 62000
-    username: "rVkkraqT"
-    password: "2j7CCZQb"
   - name: "zhuhai.uk 🇬🇧英国 06 #2"
     type: "socks5"
     server: "94.194.165.32"
@@ -2919,6 +2903,19 @@ proxies:
     udp: true
     sni: "server41.9966338.xyz"
     skip-cert-verify: true
+  - name: "zhuhai.uk 🇬🇧英国 01 #3"
+    type: "vless"
+    server: "195.72.166.251"
+    port: 443
+    uuid: "64c05afc-ce81-4ba0-b697-afa04da1427e"
+    udp: true
+    tls: true
+    servername: "www.lloydsbankinggroup.com"
+    reality-opts:
+      public-key: "RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk"
+      short-id: "25349b36802f"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇬🇧英国 03 #2"
     type: "vless"
     server: "5.182.226.124"
@@ -2936,31 +2933,18 @@ proxies:
     udp: true
     tls: true
     servername: "aszbk-ru-78dc.my-fade.cloud"
-  - name: "zhuhai.uk 🇬🇧英国 02 #4"
+  - name: "zhuhai.uk 🇬🇧英国 06 #3"
     type: "vless"
-    server: "87.58.203.19"
-    port: 8443
-    uuid: "3dd66821-7091-49b5-96c1-32e97f9a8951"
+    server: "195.72.166.251"
+    port: 443
+    uuid: "64c05afc-ce81-4ba0-b697-afa04da1427e"
     udp: true
     tls: true
-    servername: "nl8.zelviroi.org"
+    servername: "www.lloydsbankinggroup.com"
     reality-opts:
-      public-key: "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8"
-      short-id: "7da3ba09a037e956"
+      public-key: "RKDT6fVgcZS8Qfzhv5rbeHRIflA3UTKD_HNLJyOoUwk"
+      short-id: "25349b36802f"
     client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇬🇧英国 03 #3"
-    type: "vless"
-    server: "87.58.203.18"
-    port: 8443
-    uuid: "0f60907a-df25-494c-acc1-9adf15abeb3c"
-    udp: true
-    tls: true
-    servername: "nl8.zelviroi.org"
-    reality-opts:
-      public-key: "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8"
-      short-id: "7da3ba09a037e956"
-    client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇬🇧英国 07"
     type: "vless"
@@ -3030,12 +3014,44 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
+  - name: "zhuhai.uk 🇬🇧英国 04 #4"
+    type: "vmess"
+    server: "r5g9m.xiaoyan.io"
+    port: 16645
+    uuid: "40c97604-fae8-42cb-9c65-032432047f87"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
+  - name: "zhuhai.uk 🇬🇧英国 05 #3"
+    type: "vmess"
+    server: "b3z1a.xiaoyan.io"
+    port: 16645
+    uuid: "40c97604-fae8-42cb-9c65-032432047f87"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
   - name: "zhuhai.uk 🇬🇷希腊 01"
     type: "hysteria2"
     server: "128.254.186.190"
     port: 13337
     password: "900c8c92-1979-4c7c-8f2f-63e87d53d8fe"
     sni: "mother-earth.fyi"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇭🇰香港 01"
+    type: "anytls"
+    server: "5641sdds.df6h451rh.xin"
+    port: 443
+    password: "0324fbc29561"
+    udp: true
+    sni: "images.ctfassets.net"
     skip-cert-verify: true
   - name: "zhuhai.uk 🇭🇰香港 08"
     type: "anytls"
@@ -3510,10 +3526,6 @@ proxies:
     type: "socks5"
     server: "61.142.113.42"
     port: 6666
-  - name: "zhuhai.uk 🇭🇰香港"
-    type: "socks5"
-    server: "183.60.148.6"
-    port: 20000
   - name: "zhuhai.uk 🇭🇰香港 09"
     type: "socks5"
     server: "109.66.136.35"
@@ -3667,7 +3679,7 @@ proxies:
     password: "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9"
     udp: true
     sni: "hk.catxstar.com"
-  - name: "zhuhai.uk 🇭🇰香港 01"
+  - name: "zhuhai.uk 🇭🇰香港 01 #2"
     type: "trojan"
     server: "sclass-01.catcat321.com"
     port: 20101
@@ -3711,7 +3723,7 @@ proxies:
     udp: true
     sni: "www.lamer.com.hk"
     skip-cert-verify: true
-  - name: "zhuhai.uk 🇭🇰香港 01 #2"
+  - name: "zhuhai.uk 🇭🇰香港 01 #3"
     type: "vless"
     server: "aws-link1.lxyun.xyz"
     port: 443
@@ -3815,7 +3827,7 @@ proxies:
     tls: true
     servername: "swdist.apple.com"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇭🇰香港 01 #3"
+  - name: "zhuhai.uk 🇭🇰香港 01 #4"
     type: "vmess"
     server: "hk2.998998.best"
     port: 443
@@ -3829,7 +3841,7 @@ proxies:
         Host: "server15.9966338.xyz"
     tls: true
     servername: "server15.9966338.xyz"
-  - name: "zhuhai.uk 🇭🇰香港 01 #4"
+  - name: "zhuhai.uk 🇭🇰香港 01 #5"
     type: "vmess"
     server: "hk2.998998.best"
     port: 443
@@ -3907,6 +3919,42 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/vmess"
+  - name: "zhuhai.uk 🇭🇰香港 05 #4"
+    type: "vmess"
+    server: "r5g9m.xiaoyan.io"
+    port: 16622
+    uuid: "40c97604-fae8-42cb-9c65-032432047f87"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
+  - name: "zhuhai.uk 🇭🇰香港 06 #4"
+    type: "vmess"
+    server: "b3z1a.xiaoyan.io"
+    port: 16622
+    uuid: "40c97604-fae8-42cb-9c65-032432047f87"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
+  - name: "zhuhai.uk 🇭🇰香港 03 #4"
+    type: "vmess"
+    server: "b3z1a.xiaoyan.io"
+    port: 16632
+    uuid: "40c97604-fae8-42cb-9c65-032432047f87"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
   - name: "🇭🇰 香港 | HKG #40"
     type: "vmess"
     server: "47.244.120.197"
@@ -4023,6 +4071,12 @@ proxies:
       short-id: "7a7d19880a9ee786"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇮🇩印度尼西亚"
+    type: "socks5"
+    server: "203.84.138.59"
+    port: 62000
+    username: "9tcjLp2W"
+    password: "RRWtX6XP"
   - name: "zhuhai.uk 🇮🇩印度尼西亚 01"
     type: "socks5"
     server: "202.155.99.212"
@@ -4131,18 +4185,6 @@ proxies:
     port: 62000
     username: "BKE6uict"
     password: "iPCfwOuw"
-  - name: "zhuhai.uk 🇮🇱以色列 #2"
-    type: "vless"
-    server: "21fe89t.de35.h1clayd.shop"
-    port: 443
-    uuid: "c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f"
-    udp: true
-    tls: true
-    servername: "21fe89t.de35.h1clayd.shop"
-    reality-opts:
-      public-key: "h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do"
-      short-id: "e8ad90b7cad2ed75"
-    client-fingerprint: "firefox"
   - name: "🇮🇱 以色列 | ISR"
     type: "vless"
     server: "00a70eg.il1.h1clayd.click"
@@ -4278,18 +4320,6 @@ proxies:
       headers:
         Host: "sahand.serveminecraft.net"
     tls: true
-  - name: "zhuhai.uk 🇮🇳印度 #2"
-    type: "vmess"
-    server: "rpn83.linuxlh.xin"
-    port: 16626
-    uuid: "ee7c184a-8064-41dd-af7a-858486fab5f4"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "c1682350af636007589540de36b65402.mobgslb.tbcache.com"
   - name: "🇮🇷 伊朗 | IRN #1"
     type: "vless"
     server: "kir2kos.captain-na.com"
@@ -4303,6 +4333,18 @@ proxies:
     server: "104.105.78.199"
     port: 31443
     password: "7259cc2ebd655fcbe31fad663c4837359d509c6c21c5b58f37a7738239e3bae3"
+  - name: "zhuhai.uk 🇮🇹意大利 02"
+    type: "hysteria2"
+    server: "genshin-v4-italy.damaoooo.com"
+    port: 40000
+    password: "2408982813-20251210%3Abc473a68-a21a-407b-a0d3-35bb204bf26a"
+    sni: "genshin-v4-italy.damaoooo.com"
+  - name: "zhuhai.uk 🇮🇹意大利 06"
+    type: "hysteria2"
+    server: "genshin-v4-italy.damaoooo.com"
+    port: 40000
+    password: "2408982813-20251210%3Abc473a68-a21a-407b-a0d3-35bb204bf26a"
+    sni: "genshin-v4-italy.damaoooo.com"
   - name: "🇮🇹[www.v2nodes.com] ss-IT-1623..."
     type: "ss"
     server: "57.131.27.21"
@@ -4323,7 +4365,7 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "zhuhai.uk 🇮🇹意大利 02"
+  - name: "zhuhai.uk 🇮🇹意大利 02 #2"
     type: "ss"
     server: "202.50.253.99"
     port: 19999
@@ -4365,14 +4407,14 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "zhuhai.uk 🇮🇹意大利 06"
+  - name: "zhuhai.uk 🇮🇹意大利 06 #2"
     type: "ss"
     server: "202.50.253.27"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "zhuhai.uk 🇮🇹意大利 06 #2"
+  - name: "zhuhai.uk 🇮🇹意大利 06 #3"
     type: "ss"
     server: "202.50.253.45"
     port: 19999
@@ -4393,6 +4435,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 07 #3"
+    type: "ss"
+    server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "zhuhai.uk 🇮🇹意大利 08"
     type: "ss"
     server: "202.50.253.90"
@@ -4407,6 +4456,13 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 08 #3"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "zhuhai.uk 🇮🇹意大利 09"
     type: "ss"
     server: "202.50.253.72"
@@ -4414,9 +4470,37 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 09 #2"
+    type: "ss"
+    server: "202.50.253.90"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "zhuhai.uk 🇮🇹意大利 10"
     type: "ss"
     server: "202.50.253.27"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 10 #2"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 11"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "zhuhai.uk 🇮🇹意大利 12"
+    type: "ss"
+    server: "202.50.253.18"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -4701,7 +4785,7 @@ proxies:
     password: "2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8"
     udp: true
     sni: "hk.catxstar.com"
-  - name: "zhuhai.uk 🇮🇹意大利 02 #2"
+  - name: "zhuhai.uk 🇮🇹意大利 02 #3"
     type: "trojan"
     server: "sclass-01.catcat321.com"
     port: 20217
@@ -4739,7 +4823,7 @@ proxies:
       short-id: "c41e35299956dfb4"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇮🇹意大利 02 #3"
+  - name: "zhuhai.uk 🇮🇹意大利 03 #3"
     type: "vless"
     server: "217.60.57.76"
     port: 8443
@@ -4751,6 +4835,19 @@ proxies:
       public-key: "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM"
       short-id: "c41e35299956dfb4"
     client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇮🇹意大利 05 #3"
+    type: "vless"
+    server: "217.60.57.76"
+    port: 8443
+    uuid: "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    udp: true
+    tls: true
+    servername: "glyphs.larchstatic.com"
+    reality-opts:
+      public-key: "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM"
+      short-id: "c41e35299956dfb4"
+    client-fingerprint: "edge"
     flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇮🇹意大利 159"
     type: "vless"
@@ -4831,13 +4928,6 @@ proxies:
     port: 80
     server: "84.247.155.196"
     type: "ss"
-  - name: "zhuhai.uk 🇯🇵日本 02"
-    type: "ss"
-    server: "a.xstupid.com"
-    port: 443
-    cipher: "aes-128-gcm"
-    password: "nz5ZH0UdJ3ETvoF48hSwtxbp"
-    udp: true
   - name: "🇯🇵[www.v2nodes.com] ss-JP-1291..."
     type: "ss"
     server: "149.22.87.240"
@@ -4939,7 +5029,7 @@ proxies:
     udp: true
     sni: "nat11.9966338.xyz"
     skip-cert-verify: true
-  - name: "zhuhai.uk 🇯🇵日本 02 #2"
+  - name: "zhuhai.uk 🇯🇵日本 02"
     type: "trojan"
     server: "84.247.157.78"
     port: 8443
@@ -4952,7 +5042,7 @@ proxies:
       path: "/w4e5yh0p945y3"
       headers:
         Host: "nat11.9966338.xyz"
-  - name: "zhuhai.uk 🇯🇵日本 02 #3"
+  - name: "zhuhai.uk 🇯🇵日本 02 #2"
     type: "trojan"
     server: "84.247.157.78"
     port: 8443
@@ -5005,7 +5095,20 @@ proxies:
       short-id: "3a9f1c7e"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇯🇵日本 02 #4"
+  - name: "zhuhai.uk 🇯🇵日本 01 #4"
+    type: "vless"
+    server: "www.visa.com.hk"
+    port: 443
+    uuid: "fbef0181-7398-41da-9862-98344df04ad4"
+    udp: true
+    tls: true
+    servername: "jp-osa.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "jp-osa.862400.xyz"
+  - name: "zhuhai.uk 🇯🇵日本 02 #3"
     type: "vless"
     server: "aws-link23.lxyun.xyz"
     port: 443
@@ -5018,7 +5121,7 @@ proxies:
       short-id: "ba826a54"
     client-fingerprint: "safari"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇯🇵日本 02 #5"
+  - name: "zhuhai.uk 🇯🇵日本 02 #4"
     type: "vless"
     server: "18.177.160.140"
     port: 443
@@ -5031,6 +5134,19 @@ proxies:
       short-id: "622ac3612ebdda1d"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇯🇵日本 02 #5"
+    type: "vless"
+    server: "www.visa.com.hk"
+    port: 443
+    uuid: "fbef0181-7398-41da-9862-98344df04ad4"
+    udp: true
+    tls: true
+    servername: "jp-osa.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "jp-osa.862400.xyz"
   - name: "zhuhai.uk 🇯🇵日本 03 #2"
     type: "vless"
     server: "64.204.49.143"
@@ -5316,7 +5432,7 @@ proxies:
       short-id: "ae8011590fe847fa"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇯🇵日本 01 #4"
+  - name: "zhuhai.uk 🇯🇵日本 01 #5"
     type: "vmess"
     server: "JP032004.ssgreen.org"
     port: 443
@@ -5327,22 +5443,6 @@ proxies:
     ws-opts:
       path: "/wes"
     tls: true
-  - name: "zhuhai.uk 🇯🇵日本 01 #5"
-    type: "vmess"
-    server: "rpn83.linuxlh.xin"
-    port: 16617
-    uuid: "ee7c184a-8064-41dd-af7a-858486fab5f4"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "c1682350af636007589540de36b65402.mobgslb.tbcache.com"
-  - name: "zhuhai.uk 🇰🇷韩国"
-    type: "socks5"
-    server: "59.11.209.162"
-    port: 1080
   - name: "zhuhai.uk 🇰🇷韩国 01"
     type: "socks5"
     server: "218.52.200.62"
@@ -5449,7 +5549,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
-  - name: "zhuhai.uk 🇰🇷韩国 #2"
+  - name: "zhuhai.uk 🇰🇷韩国"
     type: "vmess"
     server: "jp4.998998.best"
     port: 443
@@ -5463,7 +5563,7 @@ proxies:
         Host: "nat12.9966338.xyz"
     tls: true
     servername: "nat12.9966338.xyz"
-  - name: "zhuhai.uk 🇰🇷韩国 #3"
+  - name: "zhuhai.uk 🇰🇷韩国 #2"
     type: "vmess"
     server: "jp4.998998.best"
     port: 443
@@ -5562,6 +5662,12 @@ proxies:
     port: 42000
     username: "DJy1T0dt"
     password: "sZnD8GTz"
+  - name: "zhuhai.uk 🇲🇽墨西哥 02 #3"
+    type: "socks5"
+    server: "94.194.165.32"
+    port: 62000
+    username: "QyVdo5ks"
+    password: "lcFa8dTH"
   - name: "zhuhai.uk 🇲🇽墨西哥 03"
     type: "socks5"
     server: "94.194.165.32"
@@ -5627,13 +5733,20 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
+  - name: "zhuhai.uk 🇲🇾马来西亚"
+    type: "ss"
+    server: "47.254.200.156"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
   - name: "🇲🇾[www.v2nodes.com] trojan-MY-..."
     type: "trojan"
     server: "47.250.84.25"
     port: 443
     password: "5931134d1cde66bf83a54acdfebe7ab2"
     udp: true
-  - name: "zhuhai.uk 🇲🇾马来西亚"
+  - name: "zhuhai.uk 🇲🇾马来西亚 #2"
     type: "trojan"
     server: "sclass-01.catcat321.com"
     port: 20047
@@ -5829,21 +5942,7 @@ proxies:
     port: 8080
     server: "82.38.31.46"
     type: "ss"
-  - name: "zhuhai.uk 🇳🇱荷兰 02"
-    type: "ss"
-    server: "202.50.253.36"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "zhuhai.uk 🇳🇱荷兰 03"
-    type: "ss"
-    server: "202.50.253.27"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
-  - name: "zhuhai.uk 🇳🇱荷兰 06"
     type: "ss"
     server: "202.50.253.27"
     port: 19999
@@ -5884,7 +5983,7 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
     udp: true
-  - name: "zhuhai.uk 🇳🇱荷兰 02 #2"
+  - name: "zhuhai.uk 🇳🇱荷兰 02"
     type: "trojan"
     server: "uk8.998998.best"
     port: 443
@@ -5897,7 +5996,7 @@ proxies:
       path: "/angles"
       headers:
         Host: "server41.9966338.xyz"
-  - name: "zhuhai.uk 🇳🇱荷兰 02 #3"
+  - name: "zhuhai.uk 🇳🇱荷兰 02 #2"
     type: "trojan"
     server: "uk8.998998.best"
     port: 443
@@ -5918,18 +6017,7 @@ proxies:
       short-id: "6836094a085ede98"
     client-fingerprint: "edge"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇳🇱荷兰 01 #2"
-    type: "vless"
-    server: "assets.mediahubcorp.uk"
-    port: 443
-    uuid: "7a23916f-217d-4121-af44-b6f0f9ee31a6"
-    udp: true
-    tls: true
-    servername: "assets.mediahubcorp.uk"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "media.v2.ObjectService"
-  - name: "zhuhai.uk 🇳🇱荷兰 02 #4"
+  - name: "zhuhai.uk 🇳🇱荷兰 02 #3"
     type: "vless"
     server: "leviko-ru0640.shopingggg.ir"
     port: 443
@@ -5940,6 +6028,19 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
+  - name: "zhuhai.uk 🇳🇱荷兰 02 #4"
+    type: "vless"
+    server: "185.134.203.106"
+    port: 443
+    uuid: "3af3f8f0-569f-4dd3-be99-2ef4bfe7867c"
+    udp: true
+    tls: true
+    servername: "api.vk.me"
+    reality-opts:
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇳🇱荷兰 03 #2"
     type: "vless"
     server: "uk1-2.998998.best"
@@ -5964,6 +6065,19 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
+  - name: "zhuhai.uk 🇳🇱荷兰 03 #4"
+    type: "vless"
+    server: "www.visa.com.hk"
+    port: 443
+    uuid: "fbef0181-7398-41da-9862-98344df04ad4"
+    udp: true
+    tls: true
+    servername: "nl-ams.862400.xyz"
+    network: "ws"
+    ws-opts:
+      path: "/announcement"
+      headers:
+        Host: "nl-ams.862400.xyz"
   - name: "zhuhai.uk 🇳🇱荷兰 04 #2"
     type: "vless"
     server: "51.194.118.38"
@@ -5993,18 +6107,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
-  - name: "zhuhai.uk 🇳🇱荷兰 05 #3"
-    type: "vless"
-    server: "45.82.56.179"
-    port: 443
-    uuid: "6ac6d17d-040c-4fab-940e-8f5d72c3fed6"
-    udp: true
-    tls: true
-    servername: "www.samsung.com"
-    reality-opts:
-      public-key: "3cOcypCAxeuHDIZW6e55zqdjWoJ4H0FH7T77ipFzTDg"
-      short-id: "7295f4a3"
-    client-fingerprint: "chrome"
   - name: "🇳🇱 荷兰 | NLD"
     type: "vless"
     server: "201.34.142.108"
@@ -6484,15 +6586,6 @@ proxies:
       path: "/?ed=2052"
       headers:
         Host: "cd90.u8o.lol"
-  - name: "zhuhai.uk 🇳🇱荷兰 03 #4"
-    type: "vless"
-    server: "panel-kh.dayzgame.xyz"
-    port: 2087
-    uuid: "f4706d95-5274-4150-9bf0-e8c4749feb9c"
-    udp: true
-    tls: true
-    servername: "panel-kh.dayzgame.xyz"
-    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇳🇱荷兰 02 #5"
     type: "vless"
     server: "140.235.99.129"
@@ -6506,7 +6599,7 @@ proxies:
       path: "/492fbb0e1ab5996d"
       headers:
         Host: "us1.1am.cc.cd"
-  - name: "zhuhai.uk 🇳🇱荷兰 06 #2"
+  - name: "zhuhai.uk 🇳🇱荷兰 06"
     type: "vless"
     server: "196.240.125.12"
     port: 8443
@@ -6562,7 +6655,7 @@ proxies:
     tls: true
     servername: "api-v1-6b09ce88.vmagnum.win"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇳🇱荷兰 01 #3"
+  - name: "zhuhai.uk 🇳🇱荷兰 01 #2"
     type: "vmess"
     server: "uk3-2.998998.best"
     port: 443
@@ -6576,7 +6669,7 @@ proxies:
         Host: "server22.9966338.xyz"
     tls: true
     servername: "server22.9966338.xyz"
-  - name: "zhuhai.uk 🇳🇱荷兰 01 #4"
+  - name: "zhuhai.uk 🇳🇱荷兰 01 #3"
     type: "vmess"
     server: "uk3-2.998998.best"
     port: 443
@@ -6655,12 +6748,6 @@ proxies:
     port: 42000
     username: "upnti4lz"
     password: "1ivrel5u"
-  - name: "zhuhai.uk 🇵🇭菲律宾 #2"
-    type: "socks5"
-    server: "103.18.230.166"
-    port: 42000
-    username: "um3v8zkl"
-    password: "jpmqsctc"
   - name: "zhuhai.uk 🇵🇭菲律宾 01"
     type: "socks5"
     server: "103.18.230.167"
@@ -6772,12 +6859,6 @@ proxies:
     udp: true
     tls: true
     servername: "171-22-138-6.sslip.io"
-  - name: "zhuhai.uk 🇷🇴罗马尼亚"
-    type: "socks5"
-    server: "by-us-fmt-5-edge-1.bringyour.com"
-    port: 7171
-    username: "06H2RMLC4DUUR2L3PC21USHLI5E8UNNDIQ11Q7JBA6J9LL4IOO82ERRIT4"
-    password: "x"
   - name: "zhuhai.uk 🇷🇴罗马尼亚 02"
     type: "ss"
     server: "202.50.253.54"
@@ -6844,6 +6925,14 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "36ZCHeabUSfKjfQEvJ4HDV"
     udp: true
+  - name: "zhuhai.uk 🇷🇺俄罗斯 #2"
+    type: "vless"
+    server: "176.114.83.136"
+    port: 443
+    uuid: "00000000-0000-0001-0000-000000000000"
+    udp: true
+    tls: true
+    servername: "qmhqtjkrnwqriwdqek.fcloudservices.site"
   - name: "zhuhai.uk 🇷🇺俄罗斯 01"
     type: "vless"
     server: "136.148.83.71"
@@ -6863,19 +6952,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
-  - name: "zhuhai.uk 🇷🇺俄罗斯 01 #3"
-    type: "vless"
-    server: "7b1906t.nl17.h1clayd.lol"
-    port: 443
-    uuid: "7789434d-eaf7-46f6-9105-0875980204b6"
-    udp: true
-    tls: true
-    servername: "7b1906t.nl17.h1clayd.lol"
-    reality-opts:
-      public-key: "8xkPH9-vnwBNjx8J1zduWlwSqvcG1JL1BI_3ZPhdMyA"
-      short-id: "de2f871437616035"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇷🇺俄罗斯 02"
     type: "vless"
     server: "178.248.236.229"
@@ -6901,19 +6977,6 @@ proxies:
       public-key: "dVUZKjDwnF7ubnhOxbEVcKxwczLZt7dl_TH-_RGKpiI"
       short-id: "0c7d54bc"
     client-fingerprint: "chrome"
-  - name: "zhuhai.uk 🇷🇺俄罗斯 02 #3"
-    type: "vless"
-    server: "a58n97qm.newdomain.pro"
-    port: 443
-    uuid: "b432a23a-acff-425c-bf69-70480cd6ed09"
-    udp: true
-    tls: true
-    servername: "noda2.worldfly.io"
-    reality-opts:
-      public-key: "EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8"
-      short-id: "24bdc58c105351b9"
-    client-fingerprint: "chrome"
-    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇷🇺俄罗斯 03"
     type: "vless"
     server: "136.148.83.70"
@@ -6922,19 +6985,6 @@ proxies:
     udp: true
     tls: true
     servername: "aszbk-ru-78dc.my-fade.cloud"
-  - name: "zhuhai.uk 🇷🇺俄罗斯 03 #2"
-    type: "vless"
-    server: "45.92.143.2"
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    udp: true
-    tls: true
-    servername: "f309e0t.fi24.h1clayd.shop"
-    reality-opts:
-      public-key: "tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU"
-      short-id: "6fddab1e1e358290"
-    client-fingerprint: "safari"
-    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇷🇺俄罗斯 04"
     type: "vless"
     server: "178.248.236.229"
@@ -6959,14 +7009,6 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
-  - name: "zhuhai.uk 🇷🇺俄罗斯 04 #3"
-    type: "vless"
-    server: "107.150.93.52"
-    port: 443
-    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
-    udp: true
-    tls: true
-    servername: "30b206c7.ferrin.uk"
   - name: "zhuhai.uk 🇷🇺俄罗斯 05"
     type: "vless"
     server: "178.248.236.229"
@@ -6999,13 +7041,6 @@ proxies:
     udp: true
     tls: true
     servername: "wccfu-ru-79dc.my-fade.cloud"
-  - name: "zhuhai.uk 🇷🇺俄罗斯 06 #2"
-    type: "vless"
-    server: "201.34.142.108"
-    port: 443
-    uuid: "4777d90d-265b-4927-a0d1-63f36ed1421c"
-    udp: true
-    tls: true
   - name: "zhuhai.uk 🇷🇺俄罗斯 07"
     type: "vless"
     server: "176.114.95.249"
@@ -7146,7 +7181,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/ws"
-  - name: "zhuhai.uk 🇷🇺俄罗斯 03 #3"
+  - name: "zhuhai.uk 🇷🇺俄罗斯 03 #2"
     type: "vless"
     server: "213.183.41.31"
     port: 8459
@@ -7157,19 +7192,6 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/ws"
-  - name: "zhuhai.uk 🇷🇺俄罗斯 05 #3"
-    type: "vless"
-    server: "45.15.186.177"
-    port: 23545
-    uuid: "254c0d38-c3b3-46cc-879b-b16191c1a7fb"
-    udp: true
-    tls: true
-    servername: "fi-1.udpstream.shop"
-    reality-opts:
-      public-key: "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0"
-      short-id: "4c9499e6fc251e0c"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
   - name: "🇷🇺 俄罗斯 | RUS #1 #2"
     type: "vless"
     server: "45.141.76.216"
@@ -7961,18 +7983,6 @@ proxies:
         Host: "sg-vm.5577472.xyz"
     tls: true
     servername: "sg-vm.5577472.xyz"
-  - name: "zhuhai.uk 🇸🇬新加坡"
-    type: "vmess"
-    server: "rpn83.linuxlh.xin"
-    port: 16618
-    uuid: "ee7c184a-8064-41dd-af7a-858486fab5f4"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "c1682350af636007589540de36b65402.mobgslb.tbcache.com"
   - name: "zhuhai.uk 🇸🇬新加坡 01 #4"
     type: "vmess"
     server: "8.222.172.146"
@@ -7983,12 +7993,6 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/pages"
-  - name: "zhuhai.uk 🇹🇭泰国"
-    type: "socks5"
-    server: "103.14.164.202"
-    port: 42000
-    username: "route164JIa2CBPxfy"
-    password: "VAwyJQX0iKMJiyCw5UVK9wGH"
   - name: "zhuhai.uk 🇹🇭泰国 01"
     type: "socks5"
     server: "192.204.14.58"
@@ -8001,12 +8005,24 @@ proxies:
     port: 42000
     username: "X3s3JteD"
     password: "mpbK00Pl"
+  - name: "zhuhai.uk 🇹🇭泰国 02 #2"
+    type: "socks5"
+    server: "103.14.164.30"
+    port: 42000
+    username: "route164JIa2CBPxfy"
+    password: "VAwyJQX0iKMJiyCw5UVK9wGH"
   - name: "zhuhai.uk 🇹🇭泰国 03"
     type: "socks5"
     server: "103.14.164.30"
     port: 42000
     username: "route164JIa2CBPxfy"
     password: "VAwyJQX0iKMJiyCw5UVK9wGH"
+  - name: "zhuhai.uk 🇹🇭泰国 03 #2"
+    type: "socks5"
+    server: "104.234.70.82"
+    port: 42000
+    username: "rnt2L4XO"
+    password: "KT5hiU8o"
   - name: "zhuhai.uk 🇹🇭泰国 04"
     type: "socks5"
     server: "103.14.164.202"
@@ -8055,7 +8071,7 @@ proxies:
     port: 42000
     username: "route164JIa2CBPxfy"
     password: "VAwyJQX0iKMJiyCw5UVK9wGH"
-  - name: "zhuhai.uk 🇹🇭泰国 03 #2"
+  - name: "zhuhai.uk 🇹🇭泰国 03 #3"
     type: "socks5"
     server: "109.66.136.194"
     port: 62000
@@ -8098,7 +8114,7 @@ proxies:
     password: "82a1c880-a864-4966-9cdd-d606ef82a83b"
     udp: true
     sni: "hk.catxstar.com"
-  - name: "zhuhai.uk 🇹🇭泰国 02 #2"
+  - name: "zhuhai.uk 🇹🇭泰国 02 #3"
     type: "trojan"
     server: "sclass-01.catcat321.com"
     port: 20006
@@ -8154,6 +8170,14 @@ proxies:
       short-id: "7da3ba09a037e956"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 01"
+    type: "anytls"
+    server: "a54ge.df6h451rh.xin"
+    port: 443
+    password: "0324fbc29561"
+    udp: true
+    sni: "docs.microsoft.com"
+    skip-cert-verify: true
   - name: "🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4"
     type: "anytls"
     server: "sdf65h46wr.df6h451rh.xin"
@@ -8276,6 +8300,19 @@ proxies:
     servername: "www.17173.com"
     flow: "xtls-rprx-vision"
     skip-cert-verify: true
+  - name: "zhuhai.uk 🇹🇼台湾 06 #2"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 19482
+    uuid: "36edddde-95f7-4f30-966e-6c19c737ef55"
+    udp: true
+    tls: true
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+    client-fingerprint: "ios"
+    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇹🇼台湾 11"
     type: "vless"
     server: "free.fugui.lol"
@@ -8289,7 +8326,7 @@ proxies:
       short-id: "fa514b83"
     client-fingerprint: "ios"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇹🇼台湾 01"
+  - name: "zhuhai.uk 🇹🇼台湾 01 #2"
     type: "vless"
     server: "free.fugui.lol"
     port: 47396
@@ -8302,6 +8339,44 @@ proxies:
       short-id: "fa514b83"
     client-fingerprint: "ios"
     flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 04 #2"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 47396
+    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
+    udp: true
+    tls: true
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 05 #2"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 51283
+    uuid: "ead3595f-4020-4e76-a3ec-c248e1a2f2f7"
+    udp: true
+    tls: true
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+    client-fingerprint: "chrome"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇹🇼台湾 03 #2"
+    type: "vmess"
+    server: "r5g9m.xiaoyan.io"
+    port: 16616
+    uuid: "40c97604-fae8-42cb-9c65-032432047f87"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
   - name: "zhuhai.uk 🇺🇦乌克兰"
     type: "trojan"
     server: "sclass-01.catcat321.com"
@@ -8316,6 +8391,14 @@ proxies:
     password: "2902c46c8493"
     udp: true
     sni: "rtifgjdr.df6h451rh.xin"
+    skip-cert-verify: true
+  - name: "zhuhai.uk 🇺🇸美国 06"
+    type: "anytls"
+    server: "ibsdsf.df6h451rh.xin"
+    port: 443
+    password: "2902c46c8493"
+    udp: true
+    sni: "docs.microsoft.com"
     skip-cert-verify: true
   - name: "zhuhai.uk 🇺🇸美国 10"
     type: "anytls"
@@ -8407,13 +8490,17 @@ proxies:
     port: 34473
     password: "d088405a-7e24-48c7-851d-5a4b48aa9e2e"
     sni: "asb.arlozhang.qzz.io"
-  - name: "zhuhai.uk 🇺🇸美国 07"
-    type: "socks5"
-    server: "by-us-fmt-5-edge-3.bringyour.com"
-    port: 7147
-    username: "06H2VKML2KPC2B9GQEGFJRQSMRKIMD8SL0I26NHFOLFM14JL899V5EHEN4"
-    password: "x"
   - name: "zhuhai.uk 🇺🇸美国 09"
+    type: "socks5"
+    server: "disp.oxylabs.io"
+    port: 8001
+    username: "user-disp_7bfce1e5"
+    password: "Elysia20009="
+  - name: "zhuhai.uk 🇺🇸美国 08 #2"
+    type: "socks5"
+    server: "183.60.148.6"
+    port: 20000
+  - name: "zhuhai.uk 🇺🇸美国 09 #2"
     type: "socks5"
     server: "69.55.49.177"
     port: 38182
@@ -8433,7 +8520,7 @@ proxies:
     port: 62000
     username: "u1f0cijj"
     password: "ppyefe3k"
-  - name: "zhuhai.uk 🇺🇸美国 07 #2"
+  - name: "zhuhai.uk 🇺🇸美国 07"
     type: "socks5"
     server: "216.132.114.27"
     port: 62000
@@ -8476,13 +8563,6 @@ proxies:
     port: 2375
     server: "15.204.247.124"
     type: "ss"
-  - name: "zhuhai.uk 🇺🇸美国 05 #2"
-    type: "ss"
-    server: "202.50.253.90"
-    port: 19999
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    udp: true
   - name: "🇺🇸[www.v2nodes.com] ss-US-1615..."
     type: "ss"
     server: "38.128.66.32"
@@ -8544,14 +8624,14 @@ proxies:
     port: 42878
     server: "23.230.52.119"
     type: "ss"
-  - name: "zhuhai.uk 🇺🇸美国 08 #2"
+  - name: "zhuhai.uk 🇺🇸美国 08 #3"
     type: "ss"
     server: "129.146.200.42"
     port: 50356
     cipher: "2022-blake3-chacha20-poly1305"
     password: "1KRWYoNOBU1OXV+dLChiRageSP9uIRY2wsJPieRC7kY="
     udp: true
-  - name: "zhuhai.uk 🇺🇸美国 08 #3"
+  - name: "zhuhai.uk 🇺🇸美国 08 #4"
     type: "ss"
     server: "129.146.200.42"
     port: 50356
@@ -8818,7 +8898,7 @@ proxies:
     udp: true
     sni: "server41.9966338.xyz"
     skip-cert-verify: true
-  - name: "zhuhai.uk 🇺🇸美国 06"
+  - name: "zhuhai.uk 🇺🇸美国 06 #2"
     type: "trojan"
     server: "qlql-a.catcat321.com"
     port: 20094
@@ -8858,32 +8938,19 @@ proxies:
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
-  - name: "zhuhai.uk 🇺🇸美国 01 #4"
-    type: "vless"
-    server: "api.videobereg.cc"
-    port: 443
-    uuid: "fac56a32-99c9-4a99-b617-2226513bc733"
-    udp: true
-    tls: true
-    servername: "api.videobereg.cc"
-    reality-opts:
-      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
-      short-id: "a8"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇺🇸美国 02 #2"
     type: "vless"
-    server: "185.134.203.106"
+    server: "guessable-turnpikes.cdn-content.com"
     port: 443
-    uuid: "3af3f8f0-569f-4dd3-be99-2ef4bfe7867c"
+    uuid: "2a436524-4dd2-49bc-a5f4-3a22d313c6e8"
     udp: true
     tls: true
-    servername: "api.vk.me"
-    reality-opts:
-      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
-      short-id: "db04ce8bdb8900f1"
-    client-fingerprint: "firefox"
-    flow: "xtls-rprx-vision"
+    servername: "guessable-turnpikes.cdn-content.com"
+    network: "ws"
+    ws-opts:
+      path: "/ws"
+      headers:
+        Host: "guessable-turnpikes.cdn-content.com"
   - name: "zhuhai.uk 🇺🇸美国 03"
     type: "vless"
     server: "us1-1.998998.best"
@@ -8921,19 +8988,6 @@ proxies:
       short-id: "d981ca1f40d41290"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇺🇸美国 03 #4"
-    type: "vless"
-    server: "ghosts-spasm.quick-cdn.net"
-    port: 443
-    uuid: "e97724c5-af7a-422f-af7c-713c4d5e6979"
-    udp: true
-    tls: true
-    servername: "ghosts-spasm.quick-cdn.net"
-    network: "ws"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "ghosts-spasm.quick-cdn.net"
   - name: "zhuhai.uk 🇺🇸美国 04 #2"
     type: "vless"
     server: "us2-2.998998.best"
@@ -8958,7 +9012,20 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
-  - name: "zhuhai.uk 🇺🇸美国 06 #2"
+  - name: "zhuhai.uk 🇺🇸美国 05 #2"
+    type: "vless"
+    server: "185.134.203.106"
+    port: 443
+    uuid: "3af3f8f0-569f-4dd3-be99-2ef4bfe7867c"
+    udp: true
+    tls: true
+    servername: "api.vk.me"
+    reality-opts:
+      public-key: "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI"
+      short-id: "db04ce8bdb8900f1"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "zhuhai.uk 🇺🇸美国 06 #3"
     type: "vless"
     server: "www.visa.com.hk"
     port: 443
@@ -8971,7 +9038,7 @@ proxies:
       path: "/announcement"
       headers:
         Host: "us-lax.862400.xyz"
-  - name: "zhuhai.uk 🇺🇸美国 06 #3"
+  - name: "zhuhai.uk 🇺🇸美国 06 #4"
     type: "vless"
     server: "www.visa.com.hk"
     port: 443
@@ -8983,47 +9050,14 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/"
-  - name: "zhuhai.uk 🇺🇸美国 06 #4"
+  - name: "zhuhai.uk 🇺🇸美国 07 #2"
     type: "vless"
-    server: "guessable-turnpikes.cdn-content.com"
+    server: "107.150.93.52"
     port: 443
-    uuid: "ba194666-1efe-4cbb-ac8f-b5dc37d95bcb"
+    uuid: "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
     udp: true
     tls: true
-    servername: "guessable-turnpikes.cdn-content.com"
-    network: "ws"
-    ws-opts:
-      path: "/ws"
-      headers:
-        Host: "guessable-turnpikes.cdn-content.com"
-  - name: "zhuhai.uk 🇺🇸美国 08 #4"
-    type: "vless"
-    server: "45.92.143.2"
-    port: 443
-    uuid: "e894c08a-fecc-46f5-bf03-c95d0274c79d"
-    udp: true
-    tls: true
-    servername: "f309e0t.fi24.h1clayd.shop"
-    reality-opts:
-      public-key: "tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU"
-      short-id: "6fddab1e1e358290"
-    client-fingerprint: "ios"
-    flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇺🇸美国 09 #2"
-    type: "vless"
-    server: "153.56.230.6"
-    port: 443
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    udp: true
-    tls: true
-    servername: "0592efg.us8.h1clayd.click"
-    reality-opts:
-      public-key: "cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk"
-      short-id: "bd8f712209a9c283"
-    client-fingerprint: "edge"
-    network: "grpc"
-    grpc-opts:
-      grpc-service-name: "99f2107b03f8"
+    servername: "30b206c7.ferrin.uk"
   - name: "zhuhai.uk 🇺🇸美国 10 #4"
     type: "vless"
     server: "139.180.221.53"
@@ -9041,6 +9075,19 @@ proxies:
       path: "/ws"
       headers:
         Host: "itunes.apple.com"
+  - name: "zhuhai.uk 🇺🇸美国 10 #5"
+    type: "vless"
+    server: "144.34.171.49"
+    port: 443
+    uuid: "9e8ad642-c786-489a-b9b1-22379821fce8"
+    udp: true
+    tls: true
+    servername: "vpn.pokertool.site"
+    network: "ws"
+    ws-opts:
+      path: "/ws-70a22f9c78d4cfa9"
+      headers:
+        Host: "vpn.pokertool.site"
   - name: "zhuhai.uk 🇺🇸美国 11 #4"
     type: "vless"
     server: "162.35.101.177"
@@ -9069,6 +9116,19 @@ proxies:
       path: "/api/de2/stream"
       headers:
         Host: "foliose.merlano.monster"
+  - name: "zhuhai.uk 🇺🇸美国 16 #3"
+    type: "vless"
+    server: "api.videobereg.cc"
+    port: 443
+    uuid: "a5848112-56cc-432b-83b5-9f00e2064c4b"
+    udp: true
+    tls: true
+    servername: "api.videobereg.cc"
+    reality-opts:
+      public-key: "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs"
+      short-id: "a8"
+    client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇺🇸美国 22"
     type: "vless"
     server: "162.35.101.177"
@@ -9739,7 +9799,7 @@ proxies:
     tls: true
     servername: "fuck.rkn"
     flow: "xtls-rprx-vision"
-  - name: "zhuhai.uk 🇺🇸美国 01 #5"
+  - name: "zhuhai.uk 🇺🇸美国 01 #4"
     type: "vless"
     server: "free.fugui.lol"
     port: 47396
@@ -9803,6 +9863,20 @@ proxies:
     ws-opts:
       path: "/wes"
     tls: true
+  - name: "zhuhai.uk 🇺🇸美国 04 #5"
+    type: "vmess"
+    server: "US032010.westmgreen.com"
+    port: 443
+    uuid: "9fbdc725-5523-457c-a6f6-923073237162"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/wes"
+      headers:
+        Host: "US032010.westmgreen.com"
+    tls: true
+    servername: "US032010.westmgreen.com"
   - name: "zhuhai.uk 🇺🇸美国 05 #3"
     type: "vmess"
     server: "us16-4.998998.best"
@@ -9868,6 +9942,20 @@ proxies:
     ws-opts:
       path: "/wes"
     tls: true
+  - name: "zhuhai.uk 🇺🇸美国 15 #5"
+    type: "vmess"
+    server: "US032010.westmgreen.com"
+    port: 443
+    uuid: "9fbdc725-5523-457c-a6f6-923073237162"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/wes"
+      headers:
+        Host: "US032010.westmgreen.com"
+    tls: true
+    servername: "US032010.westmgreen.com"
   - name: "🇺🇸 机场推荐:dafei.de 美国 26_IPV4"
     type: "vmess"
     server: "www.shopify.com"
@@ -9960,6 +10048,30 @@ proxies:
       path: "/"
       headers:
         Host: "server32.beheshtbaneh.com"
+  - name: "zhuhai.uk 🇺🇸美国 12 #4"
+    type: "vmess"
+    server: "r5g9m.xiaoyan.io"
+    port: 16648
+    uuid: "40c97604-fae8-42cb-9c65-032432047f87"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
+  - name: "zhuhai.uk 🇺🇸美国 13 #3"
+    type: "vmess"
+    server: "b3z1a.xiaoyan.io"
+    port: 16648
+    uuid: "40c97604-fae8-42cb-9c65-032432047f87"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
   - name: "🇺🇸 美国 | USA #11 #3"
     type: "vmess"
     server: "192.220.47.85"
@@ -9976,6 +10088,12 @@ proxies:
   - name: "zhuhai.uk 🇻🇳越南 02"
     type: "socks5"
     server: "103.184.113.84"
+    port: 62000
+    username: "qT46DZLv"
+    password: "jHsK2gqs"
+  - name: "zhuhai.uk 🇻🇳越南 02 #2"
+    type: "socks5"
+    server: "103.184.113.190"
     port: 62000
     username: "qT46DZLv"
     password: "jHsK2gqs"
@@ -11089,7 +11207,6 @@ proxy-groups:
       - "zhuhai.uk 🇦🇪阿联酋 02 #2"
       - "zhuhai.uk 🇦🇪阿联酋 01 #3"
       - "zhuhai.uk 🇦🇪阿联酋 02 #3"
-      - "zhuhai.uk 🇦🇪阿联酋"
       - "🇦🇪[www.v2nodes.com] vless-AE-1..."
       - "🇦🇪[www.v2nodes.com] vless-AE-1... #1"
       - "🇦🇱 阿尔巴尼亚 Global 05"
@@ -11111,6 +11228,7 @@ proxy-groups:
       - "zhuhai.uk 🇧🇷巴西 02"
       - "zhuhai.uk 🇧🇷巴西 03"
       - "zhuhai.uk 🇧🇷巴西 01"
+      - "zhuhai.uk 🇧🇷巴西 02 #2"
       - "zhuhai.uk 🇧🇷巴西"
       - "🇧🇾[www.v2nodes.com] vless-BY-1... #1"
       - "🇧🇾[www.v2nodes.com] vless-BY-1..."
@@ -11156,15 +11274,12 @@ proxy-groups:
       - "🇨🇦[www.v2nodes.com] trojan-CA-..."
       - "zhuhai.uk 🇨🇦加拿大 02"
       - "zhuhai.uk 🇨🇦加拿大 02 #2"
-      - "zhuhai.uk 🇨🇦加拿大 02 #3"
       - "zhuhai.uk 🇨🇦加拿大 03 #3"
       - "zhuhai.uk 🇨🇦加拿大 03 #4"
-      - "zhuhai.uk 🇨🇦加拿大 03 #5"
       - "zhuhai.uk 🇨🇦加拿大 01 #2"
       - "zhuhai.uk 🇨🇦加拿大 01 #3"
       - "zhuhai.uk 🇨🇦加拿大 01 #4"
       - "zhuhai.uk 🇨🇦加拿大 04 #4"
-      - "zhuhai.uk 🇨🇦加拿大 01 #5"
       - "🇨🇭[www.v2nodes.com] ss-CH-1615..."
       - "🇨🇭[www.v2nodes.com] ss-CH-1615... #2"
       - "🇨🇭[www.v2nodes.com] ss-CH-1615... #1"
@@ -11172,9 +11287,6 @@ proxy-groups:
       - "🇨🇭[www.v2nodes.com] ss-CH-1616..."
       - "🇨🇭[www.v2nodes.com] ss-CH-1616... #2"
       - "zhuhai.uk 🇨🇭瑞士"
-      - "zhuhai.uk 🇨🇳中国"
-      - "zhuhai.uk 🇨🇾塞浦路斯 02"
-      - "zhuhai.uk 🇨🇾塞浦路斯 01"
       - "🇨🇾[www.v2nodes.com] vless-CY-1..."
       - "zhuhai.uk 🇨🇿捷克 01"
       - "zhuhai.uk 🇨🇿捷克 02"
@@ -11185,9 +11297,8 @@ proxy-groups:
       - "🇩🇪  29@exclavevpn"
       - "zhuhai.uk 🇩🇪德国 03"
       - "zhuhai.uk 🇩🇪德国 13"
-      - "zhuhai.uk 🇩🇪德国 01"
+      - "zhuhai.uk 🇩🇪德国"
       - "zhuhai.uk 🇩🇪德国 02"
-      - "zhuhai.uk 🇩🇪德国 03 #2"
       - "zhuhai.uk 🇩🇪德国 06"
       - "🇩🇪 德国 | DEU"
       - "🇩🇪 德国 | DEU #2"
@@ -11200,10 +11311,9 @@ proxy-groups:
       - "🇩🇪[www.v2nodes.com] ss-DE-1592..."
       - "🇩🇪[www.v2nodes.com] ss-DE-1592... #2"
       - "🇩🇪 德国 | DEU #4"
-      - "zhuhai.uk 🇩🇪德国 04"
       - "🇩🇪 德国 Oracle 02"
+      - "zhuhai.uk 🇩🇪德国 03 #2"
       - "zhuhai.uk 🇩🇪德国 03 #3"
-      - "zhuhai.uk 🇩🇪德国 03 #4"
       - "zhuhai.uk 🇩🇪德国 07"
       - "zhuhai.uk 🇩🇪德国 07 #2"
       - "zhuhai.uk 🇩🇪德国 08"
@@ -11214,8 +11324,8 @@ proxy-groups:
       - "zhuhai.uk 🇩🇪德国 12 #2"
       - "zhuhai.uk 🇩🇪德国 11"
       - "zhuhai.uk 🇩🇪德国 11 #2"
+      - "zhuhai.uk 🇩🇪德国 04"
       - "zhuhai.uk 🇩🇪德国 04 #2"
-      - "zhuhai.uk 🇩🇪德国 04 #3"
       - "zhuhai.uk 🇩🇪德国 05"
       - "zhuhai.uk 🇩🇪德国 05 #2"
       - "zhuhai.uk 🇩🇪德国 06 #2"
@@ -11223,10 +11333,9 @@ proxy-groups:
       - "zhuhai.uk 🇩🇪德国 10"
       - "zhuhai.uk 🇩🇪德国 10 #2"
       - "zhuhai.uk 🇩🇪德国 07 #3"
-      - "zhuhai.uk 🇩🇪德国 04 #4"
+      - "zhuhai.uk 🇩🇪德国 04 #3"
       - "zhuhai.uk 🇩🇪德国 05 #3"
-      - "zhuhai.uk 🇩🇪德国 02 #2"
-      - "zhuhai.uk 🇩🇪德国 04 #5"
+      - "zhuhai.uk 🇩🇪德国 04 #4"
       - "zhuhai.uk 🇩🇪德国 05 #4"
       - "zhuhai.uk 🇩🇪德国 08 #3"
       - "zhuhai.uk 🇩🇪德国 09 #3"
@@ -11257,22 +11366,22 @@ proxy-groups:
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #6"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #6 #2"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #7"
-      - "zhuhai.uk 🇩🇪德国 01 #2"
-      - "zhuhai.uk 🇩🇪德国 03 #5"
+      - "zhuhai.uk 🇩🇪德国 01"
+      - "zhuhai.uk 🇩🇪德国 03 #4"
       - "🇩🇪 德国 | DEU #1 #2"
       - "🇩🇪 德国 | DEU #2 #2"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #1 #2"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #4 #2"
-      - "zhuhai.uk 🇩🇪德国 01 #3"
+      - "zhuhai.uk 🇩🇪德国 01 #2"
       - "zhuhai.uk 🇩🇪德国 10 #3"
       - "zhuhai.uk 🇩🇪德国 11 #3"
-      - "zhuhai.uk 🇩🇪德国 02 #3"
+      - "zhuhai.uk 🇩🇪德国 02 #2"
       - "🇩🇪 德国 | DEU #8"
       - "🇩🇪 德国 | DEU #12"
+      - "zhuhai.uk 🇩🇪德国 01 #3"
       - "zhuhai.uk 🇩🇪德国 01 #4"
-      - "zhuhai.uk 🇩🇪德国 01 #5"
+      - "zhuhai.uk 🇩🇪德国 02 #3"
       - "zhuhai.uk 🇩🇪德国 02 #4"
-      - "zhuhai.uk 🇩🇪德国 02 #5"
       - "🇩🇪 德国 | DEU #7"
       - "🇩🇪 德国 | DEU 7"
       - "zhuhai.uk 🇩🇰丹麦"
@@ -11306,26 +11415,36 @@ proxy-groups:
       - "zhuhai.uk 🇪🇸西班牙 03 #2"
       - "zhuhai.uk 🇪🇸西班牙 04"
       - "zhuhai.uk 🇪🇸西班牙 04 #2"
-      - "zhuhai.uk 🇪🇸西班牙 04 #3"
       - "zhuhai.uk 🇪🇸西班牙 05"
       - "zhuhai.uk 🇪🇸西班牙 05 #2"
+      - "zhuhai.uk 🇪🇸西班牙 05 #3"
       - "zhuhai.uk 🇪🇸西班牙 06"
+      - "zhuhai.uk 🇪🇸西班牙 06 #2"
       - "zhuhai.uk 🇪🇸西班牙 07"
       - "zhuhai.uk 🇪🇸西班牙 07 #2"
       - "zhuhai.uk 🇪🇸西班牙 07 #3"
       - "zhuhai.uk 🇪🇸西班牙 08"
       - "zhuhai.uk 🇪🇸西班牙 08 #2"
+      - "zhuhai.uk 🇪🇸西班牙 08 #3"
       - "zhuhai.uk 🇪🇸西班牙 09"
       - "zhuhai.uk 🇪🇸西班牙 09 #2"
-      - "zhuhai.uk 🇪🇸西班牙 11"
-      - "zhuhai.uk 🇪🇸西班牙 12"
-      - "zhuhai.uk 🇪🇸西班牙 13"
       - "zhuhai.uk 🇪🇸西班牙 10"
+      - "zhuhai.uk 🇪🇸西班牙 11"
+      - "zhuhai.uk 🇪🇸西班牙 11 #2"
+      - "zhuhai.uk 🇪🇸西班牙 12"
+      - "zhuhai.uk 🇪🇸西班牙 12 #2"
+      - "zhuhai.uk 🇪🇸西班牙 13"
+      - "zhuhai.uk 🇪🇸西班牙 13 #2"
+      - "zhuhai.uk 🇪🇸西班牙 14"
+      - "zhuhai.uk 🇪🇸西班牙 15"
+      - "zhuhai.uk 🇪🇸西班牙 16"
+      - "zhuhai.uk 🇪🇸西班牙 17"
+      - "zhuhai.uk 🇪🇸西班牙 18"
       - "zhuhai.uk 🇪🇸西班牙 10 #2"
+      - "zhuhai.uk 🇪🇸西班牙 10 #3"
       - "zhuhai.uk 🇪🇸西班牙 01 #3"
       - "zhuhai.uk 🇪🇸西班牙 02 #3"
       - "zhuhai.uk 🇪🇸西班牙 03 #3"
-      - "zhuhai.uk 🇪🇸西班牙 06 #2"
       - "zhuhai.uk 🇪🇸西班牙 132"
       - "🇪🇸[www.v2nodes.com] vless-ES-1..."
       - "🇫🇮[www.v2nodes.com] ss-FI-1621..."
@@ -11334,6 +11453,7 @@ proxy-groups:
       - "zhuhai.uk 🇫🇮芬兰 #2"
       - "🇫🇮[www.v2nodes.com] trojan-FI-..."
       - "🇫🇮[www.v2nodes.com] trojan-FI-... #2"
+      - "zhuhai.uk 🇫🇮芬兰 #3"
       - "zhuhai.uk 🇫🇮芬兰 01"
       - "zhuhai.uk 🇫🇮芬兰 02"
       - "zhuhai.uk 🇫🇮芬兰 03"
@@ -11346,7 +11466,7 @@ proxy-groups:
       - "🇫🇮FI_5|1.4MB/s"
       - "🇫🇮[www.v2nodes.com] vless-FI-1..."
       - "🇫🇮[www.v2nodes.com] vless-FI-1... #1"
-      - "zhuhai.uk 🇫🇷法国"
+      - "zhuhai.uk 🇫🇷法国 03"
       - "🇫🇷[www.v2nodes.com] ss-FR-1615..."
       - "🇫🇷[www.v2nodes.com] ss-FR-1615... #2"
       - "🇫🇷[www.v2nodes.com] ss-FR-1615... #3"
@@ -11364,10 +11484,11 @@ proxy-groups:
       - "zhuhai.uk 🇫🇷法国 02"
       - "zhuhai.uk 🇫🇷法国 02 #2"
       - "zhuhai.uk 🇫🇷法国 02 #3"
-      - "zhuhai.uk 🇫🇷法国 03"
+      - "zhuhai.uk 🇫🇷法国 03 #2"
       - "🇫🇷 法国 HMS 01"
       - "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
       - "🇫🇷[www.v2nodes.com] vless-FR-1... #4"
+      - "zhuhai.uk 🇫🇷法国 02 #4"
       - "zhuhai.uk 🇫🇷法国 04"
       - "zhuhai.uk 🇫🇷法国 05"
       - "zhuhai.uk 🇫🇷法国 06"
@@ -11390,7 +11511,6 @@ proxy-groups:
       - "zhuhai.uk 🇬🇧英国 06"
       - "zhuhai.uk 🇬🇧英国 09"
       - "zhuhai.uk 🇬🇧英国 13"
-      - "zhuhai.uk 🇬🇧英国 01 #3"
       - "zhuhai.uk 🇬🇧英国 06 #2"
       - "🇬🇧[www.v2nodes.com] ss-GB-1451..."
       - "🇬🇧[www.v2nodes.com] ss-GB-1451... #2"
@@ -11412,17 +11532,20 @@ proxy-groups:
       - "🇬🇧 英国 Oracle 05"
       - "zhuhai.uk 🇬🇧英国 02 #2"
       - "zhuhai.uk 🇬🇧英国 02 #3"
+      - "zhuhai.uk 🇬🇧英国 01 #3"
       - "zhuhai.uk 🇬🇧英国 03 #2"
       - "zhuhai.uk 🇬🇧英国 05 #2"
-      - "zhuhai.uk 🇬🇧英国 02 #4"
-      - "zhuhai.uk 🇬🇧英国 03 #3"
+      - "zhuhai.uk 🇬🇧英国 06 #3"
       - "zhuhai.uk 🇬🇧英国 07"
       - "🇬🇧[www.v2nodes.com] vless-GB-1..."
       - "zhuhai.uk 🇬🇧英国 01 #4"
       - "zhuhai.uk 🇬🇧英国 01 #5"
       - "zhuhai.uk 🇬🇧英国 04 #3"
       - "zhuhai.uk 🇬🇧英国 10"
+      - "zhuhai.uk 🇬🇧英国 04 #4"
+      - "zhuhai.uk 🇬🇧英国 05 #3"
       - "zhuhai.uk 🇬🇷希腊 01"
+      - "zhuhai.uk 🇭🇰香港 01"
       - "zhuhai.uk 🇭🇰香港 08"
       - "zhuhai.uk 🇭🇰香港 08 #2"
       - "🇭🇰_HK_香港_IPV4"
@@ -11490,7 +11613,6 @@ proxy-groups:
       - "@ConfigV2RayNG 🇭🇰"
       - "🇭🇰【亚洲】香港01丨直连"
       - "zhuhai.uk 🇭🇰香港 04"
-      - "zhuhai.uk 🇭🇰香港"
       - "zhuhai.uk 🇭🇰香港 09"
       - "zhuhai.uk 🇭🇰香港 03"
       - "zhuhai.uk 🇭🇰香港 03 #2"
@@ -11512,13 +11634,13 @@ proxy-groups:
       - "zhuhai.uk 🇭🇰香港 09 #2"
       - "zhuhai.uk 🇭🇰香港 09 #3"
       - "zhuhai.uk 🇭🇰香港 06 #3"
-      - "zhuhai.uk 🇭🇰香港 01"
+      - "zhuhai.uk 🇭🇰香港 01 #2"
       - "zhuhai.uk 🇭🇰香港 03 #3"
       - "zhuhai.uk 🇭🇰香港 07 #3"
       - "zhuhai.uk 🇭🇰香港 05 #3"
       - "🇭🇰【亚洲】香港01丨V6【1x】"
       - "🇭🇰【亚洲】香港02丨V6【1x】"
-      - "zhuhai.uk 🇭🇰香港 01 #2"
+      - "zhuhai.uk 🇭🇰香港 01 #3"
       - "zhuhai.uk 🇭🇰香港 02 #3"
       - "zhuhai.uk 🇭🇰香港 08 #3"
       - "香港1|@ripaojiedian"
@@ -11529,13 +11651,16 @@ proxy-groups:
       - "🇭🇰 香港 | HKG #4 #3"
       - "🇭🇰HK_1|1.5MB/s"
       - "🇭🇰[www.v2nodes.com] vless-HK-1..."
-      - "zhuhai.uk 🇭🇰香港 01 #3"
       - "zhuhai.uk 🇭🇰香港 01 #4"
+      - "zhuhai.uk 🇭🇰香港 01 #5"
       - "🇭🇰 香港 | HKG #23"
       - "🇭🇰 香港 | HKG #21 #2"
       - "🇭🇰 香港 | HKG #21 #3"
       - "🇭🇰 香港 | HKG #3 #3"
       - "zhuhai.uk 🇭🇰香港 02 #4"
+      - "zhuhai.uk 🇭🇰香港 05 #4"
+      - "zhuhai.uk 🇭🇰香港 06 #4"
+      - "zhuhai.uk 🇭🇰香港 03 #4"
       - "🇭🇰 香港 | HKG #40"
       - "🇭🇰 香港 | HKG #23 #2"
       - "🇭🇰 香港 | HKG #23 #3"
@@ -11546,6 +11671,7 @@ proxy-groups:
       - "zhuhai.uk 🇭🇺匈牙利 01"
       - "zhuhai.uk 🇭🇺匈牙利 02"
       - "zhuhai.uk 🇭🇺匈牙利 03"
+      - "zhuhai.uk 🇮🇩印度尼西亚"
       - "zhuhai.uk 🇮🇩印度尼西亚 01"
       - "zhuhai.uk 🇮🇩印度尼西亚 02"
       - "zhuhai.uk 🇮🇩印度尼西亚 03"
@@ -11562,7 +11688,6 @@ proxy-groups:
       - "zhuhai.uk 🇮🇱以色列 01"
       - "zhuhai.uk 🇮🇱以色列 02"
       - "zhuhai.uk 🇮🇱以色列 03"
-      - "zhuhai.uk 🇮🇱以色列 #2"
       - "🇮🇱 以色列 | ISR"
       - "🇮🇱 以色列 | ISR #1"
       - "🇮🇱[www.v2nodes.com] vless-IL-1..."
@@ -11577,26 +11702,33 @@ proxy-groups:
       - "github.com/freefq - 印度  10"
       - "github.com/freefq - 印度  2"
       - "github.com/freefq - 印度  3"
-      - "zhuhai.uk 🇮🇳印度 #2"
       - "🇮🇷 伊朗 | IRN #1"
       - "🇮🇹236215 | ⚡️Telegram = t.me/S..."
+      - "zhuhai.uk 🇮🇹意大利 02"
+      - "zhuhai.uk 🇮🇹意大利 06"
       - "🇮🇹[www.v2nodes.com] ss-IT-1623..."
       - "🇮🇹[www.v2nodes.com] ss-IT-1623... #2"
       - "zhuhai.uk 🇮🇹意大利 01"
-      - "zhuhai.uk 🇮🇹意大利 02"
+      - "zhuhai.uk 🇮🇹意大利 02 #2"
       - "zhuhai.uk 🇮🇹意大利 03"
       - "zhuhai.uk 🇮🇹意大利 03 #2"
       - "zhuhai.uk 🇮🇹意大利 04"
       - "zhuhai.uk 🇮🇹意大利 04 #2"
       - "zhuhai.uk 🇮🇹意大利 05"
-      - "zhuhai.uk 🇮🇹意大利 06"
       - "zhuhai.uk 🇮🇹意大利 06 #2"
+      - "zhuhai.uk 🇮🇹意大利 06 #3"
       - "zhuhai.uk 🇮🇹意大利 07"
       - "zhuhai.uk 🇮🇹意大利 07 #2"
+      - "zhuhai.uk 🇮🇹意大利 07 #3"
       - "zhuhai.uk 🇮🇹意大利 08"
       - "zhuhai.uk 🇮🇹意大利 08 #2"
+      - "zhuhai.uk 🇮🇹意大利 08 #3"
       - "zhuhai.uk 🇮🇹意大利 09"
+      - "zhuhai.uk 🇮🇹意大利 09 #2"
       - "zhuhai.uk 🇮🇹意大利 10"
+      - "zhuhai.uk 🇮🇹意大利 10 #2"
+      - "zhuhai.uk 🇮🇹意大利 11"
+      - "zhuhai.uk 🇮🇹意大利 12"
       - "意大利2|@ripaojiedian"
       - "意大利2|@ripaojiedian #2"
       - "意大利|@ripaojiedian"
@@ -11638,11 +11770,12 @@ proxy-groups:
       - "🇮🇹_IT_意大利_IPV4 (8)"
       - "zhuhai.uk 🇮🇹意大利 05 #2"
       - "zhuhai.uk 🇮🇹意大利 01 #2"
-      - "zhuhai.uk 🇮🇹意大利 02 #2"
+      - "zhuhai.uk 🇮🇹意大利 02 #3"
       - "🇮🇹[www.v2nodes.com] vless-IT-1... #1"
       - "🇮🇹[www.v2nodes.com] vless-IT-1... #2"
       - "zhuhai.uk 🇮🇹意大利 01 #3"
-      - "zhuhai.uk 🇮🇹意大利 02 #3"
+      - "zhuhai.uk 🇮🇹意大利 03 #3"
+      - "zhuhai.uk 🇮🇹意大利 05 #3"
       - "zhuhai.uk 🇮🇹意大利 159"
       - "🇮🇹IT_11|2.8MB/s"
       - "🇮🇹[www.v2nodes.com] vless-IT-1..."
@@ -11654,7 +11787,6 @@ proxy-groups:
       - "zhuhai.uk 🇯🇵日本 09"
       - "🇯🇵[www.v2nodes.com] ss-JP-1544..."
       - "🇯🇵[www.v2nodes.com] ss-JP-1544... #2"
-      - "zhuhai.uk 🇯🇵日本 02"
       - "🇯🇵[www.v2nodes.com] ss-JP-1291..."
       - "🇯🇵[www.v2nodes.com] ss-JP-1291... #2"
       - "🇯🇵[www.v2nodes.com] ss-JP-5141..."
@@ -11669,20 +11801,6 @@ proxy-groups:
       - "🇯🇵 日本 Black 04"
       - "zhuhai.uk 🇯🇵日本 01"
       - "zhuhai.uk 🇯🇵日本 01 #2"
-      - "zhuhai.uk 🇯🇵日本 02 #2"
-      - "zhuhai.uk 🇯🇵日本 02 #3"
-      - "zhuhai.uk 🇯🇵日本 08"
-      - "zhuhai.uk 🇯🇵日本 04 #4"
-      - "🇯🇵【亚洲】日本01丨V6【1x】"
-      - "🇯🇵【亚洲】日本02丨V6【1x】"
-      - "zhuhai.uk 🇯🇵日本 01 #3"
-      - "zhuhai.uk 🇯🇵日本 02 #4"
-      - "zhuhai.uk 🇯🇵日本 02 #5"
-      - "zhuhai.uk 🇯🇵日本 03 #2"
-      - "zhuhai.uk 🇯🇵日本 03 #3"
-      - "zhuhai.uk 🇯🇵日本 03 #4"
-      - "zhuhai.uk 🇯🇵日本 06"
-      - "zhuhai.uk 🇯🇵日本 06 #2"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

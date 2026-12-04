@@ -205,8 +205,8 @@ zhuhai.uk 🇬🇧英国 01,vmess,eu2.998998.best,443,method=none,password=bfc87
 zhuhai.uk 🇬🇧英国 04,vmess,yg2.needss.top,12007,method=none,password=82fe4bde-7d9c-4106-8398-078697582192,transport=ws,path=/
 zhuhai.uk 🇬🇧英国 10,vmess,yg2.needss.top,12007,method=none,password=82fe4bde-7d9c-4106-8398-078697582192,transport=ws,path=/
 zhuhai.uk 🇬🇷希腊 01,hysteria2,128.254.186.190,13337,password=900c8c92-1979-4c7c-8f2f-63e87d53d8fe,tls-name=mother-earth.fyi
-🇭🇰【亚洲】香港03丨直连,hysteria2,42.200.173.166,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
-🇭🇰【亚洲】香港04丨直连,hysteria2,42.200.231.136,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
+🇭🇰【亚洲】香港02丨直连,hysteria2,42.200.173.166,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
+🇭🇰【亚洲】香港03丨直连,hysteria2,42.200.231.136,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
 @ConfigV2RayNG 🇭🇰,hysteria2,152.32.254.68,5010,password=eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ,tls-name=nas.aizhzo.com
 🇭🇰【亚洲】香港01丨直连,hysteria2,42.200.172.20,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.shopify.com
 zhuhai.uk 🇭🇰香港 04,socks5,61.142.113.42,6666,,
@@ -460,7 +460,7 @@ github.com/freefq - 俄罗斯  1,shadowsocks,185.242.86.156,54170,chacha20-ietf-
 🇸🇬 新加坡 | SGP #2,hysteria2,13.229.96.49,443,password=7e68e32f-8015-4f37-9082-70e8b0b58043,tls-name=www.bing.com
 🇸🇬214601 | ⚡️Telegram = t.me/v...,hysteria2,18.143.176.12,443,password=7e68e32f-8015-4f37-9082-70e8b0b58043,tls-name=www.bing.com
 🇸🇬【亚洲】新加坡01丨直连,hysteria2,103.3.63.83,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
-🇸🇬【亚洲】新加坡03丨直连,hysteria2,139.162.46.92,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
+🇸🇬【亚洲】新加坡02丨直连,hysteria2,139.162.46.92,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
 zhuhai.uk 🇸🇬新加坡 02,socks5,66.80.2.252,62000,usereb7d,c0a34a
 zhuhai.uk 🇸🇬新加坡 03,socks5,66.80.2.252,62000,usereb7d,c0a34a
 zhuhai.uk 🇸🇬新加坡 06,socks5,66.80.2.252,62000,usereb7d,c0a34a

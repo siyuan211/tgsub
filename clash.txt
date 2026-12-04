@@ -2872,7 +2872,7 @@ proxies:
     udp: true
     sni: "docs.microsoft.com"
     skip-cert-verify: true
-  - name: "🇭🇰【亚洲】香港03丨直连"
+  - name: "🇭🇰【亚洲】香港02丨直连"
     server: "42.200.173.166"
     port: 443
     udp: true
@@ -2880,7 +2880,7 @@ proxies:
     sni: "www.bing.com"
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
-  - name: "🇭🇰【亚洲】香港04丨直连"
+  - name: "🇭🇰【亚洲】香港03丨直连"
     server: "42.200.231.136"
     port: 443
     udp: true
@@ -6574,7 +6574,7 @@ proxies:
     sni: "www.bing.com"
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
-  - name: "🇸🇬【亚洲】新加坡03丨直连"
+  - name: "🇸🇬【亚洲】新加坡02丨直连"
     server: "139.162.46.92"
     port: 20000
     udp: true
@@ -10047,8 +10047,8 @@ proxy-groups:
       - "zhuhai.uk 🇭🇰香港 08 #2"
       - "🇭🇰_HK_香港_IPV4"
       - "🇭🇰_HK_香港_IPV4 (2)"
+      - "🇭🇰【亚洲】香港02丨直连"
       - "🇭🇰【亚洲】香港03丨直连"
-      - "🇭🇰【亚洲】香港04丨直连"
       - "@ConfigV2RayNG 🇭🇰"
       - "🇭🇰【亚洲】香港01丨直连"
       - "zhuhai.uk 🇭🇰香港 04"

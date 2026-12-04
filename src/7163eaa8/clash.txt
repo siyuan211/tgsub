@@ -63,14 +63,6 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港02丨直连"
-    server: "42.200.172.20"
-    port: 20000
-    udp: true
-    skip-cert-verify: true
-    sni: "www.shopify.com"
-    type: "hysteria2"
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-  - name: "🇭🇰【亚洲】香港03丨直连"
     server: "42.200.173.166"
     port: 443
     udp: true
@@ -78,7 +70,7 @@ proxies:
     sni: "www.bing.com"
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
-  - name: "🇭🇰【亚洲】香港04丨直连"
+  - name: "🇭🇰【亚洲】香港03丨直连"
     server: "42.200.231.136"
     port: 443
     udp: true
@@ -95,22 +87,6 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡02丨直连"
-    server: "103.3.63.83"
-    port: 20000
-    udp: true
-    skip-cert-verify: true
-    sni: "www.bing.com"
-    type: "hysteria2"
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-  - name: "🇸🇬【亚洲】新加坡03丨直连"
-    server: "139.162.46.92"
-    port: 20000
-    udp: true
-    skip-cert-verify: true
-    sni: "www.bing.com"
-    type: "hysteria2"
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-  - name: "🇸🇬【亚洲】新加坡04丨直连"
     server: "139.162.46.92"
     port: 20000
     udp: true
@@ -151,26 +127,7 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: "ios"
     servername: "www.bing.com"
-  - name: "🇯🇵【亚洲】日本02丨Vless"
-    type: "vless"
-    server: "52.195.164.215"
-    port: 443
-    uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    skip-cert-verify: true
-    client-fingerprint: "chrome"
-    servername: "www.bing.com"
-  - name: "🇯🇵【亚洲】日本03丨测试"
-    type: "trojan"
-    server: "54.95.128.78"
-    port: 443
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-    udp: true
-    sni: "www.bing.com"
-    skip-cert-verify: true
-  - name: "🇯🇵【亚洲】日本04丨测试"
+  - name: "🇯🇵【亚洲】日本02丨直连"
     type: "trojan"
     server: "54.95.128.78"
     port: 443
@@ -179,14 +136,6 @@ proxies:
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "🇰🇷【亚洲】韩国01三网优化 2x"
-    type: "trojan"
-    server: "43.203.148.54"
-    port: 443
-    password: "e45c8289-54d3-431f-9510-4bc14636862e"
-    udp: true
-    sni: "m.sinsangmarket.kr"
-    skip-cert-verify: true
-  - name: "🇰🇷【亚洲】韩国02三网优化 2x"
     type: "trojan"
     server: "43.203.148.54"
     port: 443
@@ -289,19 +238,13 @@ proxy-groups:
       - "🇭🇰【亚洲】香港01丨直连"
       - "🇭🇰【亚洲】香港02丨直连"
       - "🇭🇰【亚洲】香港03丨直连"
-      - "🇭🇰【亚洲】香港04丨直连"
       - "🇸🇬【亚洲】新加坡01丨直连"
       - "🇸🇬【亚洲】新加坡02丨直连"
-      - "🇸🇬【亚洲】新加坡03丨直连"
-      - "🇸🇬【亚洲】新加坡04丨直连"
       - "🇸🇬 【亚洲】新加坡01丨Vless"
       - "🇸🇬 【亚洲】新加坡02丨Vless"
       - "🇯🇵【亚洲】日本01丨Vless"
-      - "🇯🇵【亚洲】日本02丨Vless"
-      - "🇯🇵【亚洲】日本03丨测试"
-      - "🇯🇵【亚洲】日本04丨测试"
+      - "🇯🇵【亚洲】日本02丨直连"
       - "🇰🇷【亚洲】韩国01三网优化 2x"
-      - "🇰🇷【亚洲】韩国02三网优化 2x"
       - "🇺🇸【北美洲】美国01原生丨直连【2x】"
       - "🇺🇸【北美洲】美国02原生丨直连【2x】"
       - "🇭🇰【亚洲】香港01丨V6【1x】"

@@ -296,10 +296,10 @@ zhuhai.uk 🇬🇷希腊 01 = hysteria2, 128.254.186.190, 13337, password=900c8c
 🇭🇰 香港 | HKG #7 = hysteria2, 7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com, 443, password=20f87b02-0eaa-11eb-8684-f23c913c8d2b, sni=7bc65a80-tpneo0-tphvvu-gacy.hk3.hyhuawei.com, skip-cert-verify=true
 🇭🇰 香港 | HKG #8 = hysteria2, 119.236.249.180, 443, password=a2313fba-74a6-11ed-a8bf-f23c91cfbbc9, sni=7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com, skip-cert-verify=true
 🇭🇰 香港 | HKG #9 = hysteria2, 119.236.249.180, 443, password=6857f1bc-f27b-11ea-87ad-f23c913c8d2b, sni=ef9e35ce-tpneo0-tzxeoy-hns7.hk3.hyhuawei.com, skip-cert-verify=true
-🇭🇰【亚洲】香港02丨直连 = hysteria2, 42.200.173.171, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
-🇭🇰【亚洲】香港03丨直连 = hysteria2, 42.200.172.132, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇭🇰【亚洲】香港02丨直连 = hysteria2, 42.200.173.171, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
+🇭🇰【亚洲】香港03丨直连 = hysteria2, 42.200.172.132, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
 @ConfigV2RayNG 🇭🇰 = hysteria2, 152.32.254.68, 5010, password=eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ, sni=nas.aizhzo.com
-🇭🇰【亚洲】香港01丨直连 = hysteria2, 42.200.172.20, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.shopify.com, skip-cert-verify=true
+🇭🇰【亚洲】香港01丨直连 = hysteria2, 42.200.172.20, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
 zhuhai.uk 🇭🇰香港 04 = socks5, 61.142.113.42, 6666
 zhuhai.uk 🇭🇰香港 09 = socks5, 109.66.136.35, 62000, r3ZzP8WW, zdnivBaI
 zhuhai.uk 🇭🇰香港 03 = ss, c.6.x.4.1.o.a.d.1.hk03-ae5.entry.v51124-6.qpon, 764, encrypt-method=aes-256-gcm, password=7c197754-399d-3233-b0ad-7a2c96bb9d4e

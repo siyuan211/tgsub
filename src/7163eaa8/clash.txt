@@ -58,24 +58,24 @@ proxies:
     server: "42.200.172.20"
     port: 20000
     udp: true
-    skip-cert-verify: true
-    sni: "www.shopify.com"
+    skip-cert-verify: false
+    sni: "www.78778m.cn"
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港02丨直连"
     server: "42.200.173.171"
     port: 443
     udp: true
-    skip-cert-verify: true
-    sni: "www.bing.com"
+    skip-cert-verify: false
+    sni: "www.78778m.cn"
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港03丨直连"
     server: "42.200.172.132"
     port: 443
     udp: true
-    skip-cert-verify: true
-    sni: "www.bing.com"
+    skip-cert-verify: false
+    sni: "www.78778m.cn"
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡01丨直连"

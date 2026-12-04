@@ -12,7 +12,6 @@ trojan=89.125.139.115:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls
 shadowsocks=152.53.1.57:8388, method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tag=🇦🇹[www.v2nodes.com] ss-AT-1614...
 shadowsocks=152.53.1.57:8388, method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx, tag=🇦🇹[www.v2nodes.com] ss-AT-1614...
 shadowsocks=82.110.60.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇦🇹[www.v2nodes.com] ss-AT-1595...
-shadowsocks=82.110.60.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇦🇹[www.v2nodes.com] ss-AT-1595...
 trojan=92.112.48.149:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server41.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇦🇹奥地利
 trojan=92.112.48.149:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server41.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇦🇹奥地利
 trojan=sclass-01.catcat321.com:20127,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇦🇺澳大利亚
@@ -59,14 +58,12 @@ trojan=104.19.149.171:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls
 trojan=104.17.145.43:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇨🇦加拿大 11
 trojan=104.17.145.43:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇨🇦加拿大 11
 trojan=www.wto.org:8443,password=ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f,over-tls=true,tls-host=jiangjc.pages.dev,skip-cert-verify=true,tag=🇨🇦[www.v2nodes.com] trojan-CA-...
-trojan=www.wto.org:8443,password=ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f,over-tls=true,tls-host=jiangjc.pages.dev,skip-cert-verify=true,tag=🇨🇦[www.v2nodes.com] trojan-CA-...
 shadowsocks=186.190.215.251:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1615...
 shadowsocks=186.190.215.251:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1615...
 shadowsocks=79.127.184.104:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1615... #1
 shadowsocks=79.127.184.104:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1615... #1
 shadowsocks=23.166.88.127:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1616...
 shadowsocks=23.166.88.127:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇨🇭[www.v2nodes.com] ss-CH-1616...
-trojan=sclass-01.catcat321.com:20114,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=🇨🇳 CN_45
 shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇨🇾塞浦路斯 02
 socks5=157.90.113.23:9052, , , tag=zhuhai.uk 🇩🇪德国 03
 socks5=157.90.113.23:9052, , , tag=zhuhai.uk 🇩🇪德国 13
@@ -74,10 +71,13 @@ shadowsocks=47.254.149.88:443, method=2022-blake3-chacha20-poly1305, password=8y
 shadowsocks=47.254.128.109:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 02
 shadowsocks=47.254.171.1:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 03
 shadowsocks=47.254.170.95:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=zhuhai.uk 🇩🇪德国 06
-shadowsocks=47.254.143.169:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪 德国 | DEU
-shadowsocks=8.211.50.195:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪 德国 | DEU
+shadowsocks=47.254.171.1:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪 德国 | DEU
+shadowsocks=47.254.171.1:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪 德国 | DEU #2
 shadowsocks=47.254.149.216:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪[www.v2nodes.com] ss-DE-1608...
+shadowsocks=47.254.143.169:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪[www.v2nodes.com] ss-DE-1622...
 shadowsocks=47.254.170.95:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪[www.v2nodes.com] ss-DE-1622...
+shadowsocks=47.254.128.109:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪[www.v2nodes.com] ss-DE-1624...
+shadowsocks=47.254.170.95:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪[www.v2nodes.com] ss-DE-1624... #1
 shadowsocks=47.254.149.88:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🇩🇪_DE_德国_IPV4
 shadowsocks=57.129.113.16:8388, method=chacha20-ietf-poly1305, password=NcAXc0UZI6yQJE1p8QmOv8, tag=🇩🇪[www.v2nodes.com] ss-DE-1592...
 shadowsocks=57.129.113.16:8388, method=chacha20-ietf-poly1305, password=NcAXc0UZI6yQJE1p8QmOv8, tag=🇩🇪[www.v2nodes.com] ss-DE-1592...
@@ -112,9 +112,7 @@ vmess=mix2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e
 vmess=uk2-2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/waetasiuofguiwer,obfs-host=server3.9966338.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇩🇪德国 02
 vmess=uk2-2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇩🇪德国 02
 vmess=65.109.184.160:36467,method=none,password=4960b687-db9f-4a25-96dd-1ced88214c34,fast-open=false,udp-relay=false,tag=🇩🇪 德国 | DEU #7
-vmess=65.109.184.160:36467,method=none,password=4960b687-db9f-4a25-96dd-1ced88214c34,tls-verification=true,fast-open=false,udp-relay=false,tag=🇩🇪 德国 | DEU #7
 vmess=65.109.184.160:36467,method=none,password=4960b687-db9f-4a25-96dd-1ced88214c34,fast-open=false,udp-relay=false,tag=🇩🇪 德国 | DEU 7
-vmess=65.109.184.160:36467,method=none,password=4960b687-db9f-4a25-96dd-1ced88214c34,tls-verification=false,fast-open=false,udp-relay=false,tag=🇩🇪 德国 | DEU 7
 trojan=5.249.255.116:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇩🇰丹麦
 trojan=5.249.255.116:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server39.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇩🇰丹麦
 trojan=181.36.229.212:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat3.xxai.dpdns.org,skip-cert-verify=false,tag=zhuhai.uk 🇩🇴多米尼加
@@ -126,6 +124,8 @@ vmess=eu3.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e7
 vmess=eu3.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇪🇪爱沙尼亚 01
 shadowsocks=38.54.59.102:443, method=aes-256-gcm, password=pKEW8JPByTVTLtM, tag=🇪🇬[www.v2nodes.com] ss-EG-1599...
 shadowsocks=38.54.59.102:443, method=aes-256-gcm, password=pKEW8JPByTVTLtM, tag=🇪🇬[www.v2nodes.com] ss-EG-1599...
+shadowsocks=108.181.121.170:443, method=chacha20-ietf-poly1305, password=qItG8SueYQcP, tag=🇪🇸[www.v2nodes.com] ss-ES-1443...
+shadowsocks=108.181.121.170:443, method=chacha20-ietf-poly1305, password=qItG8SueYQcP, tag=🇪🇸[www.v2nodes.com] ss-ES-1443...
 shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇪🇸西班牙 01
 shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇪🇸西班牙 01
 shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇪🇸西班牙 02
@@ -157,11 +157,16 @@ trojan=2.27.51.233:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=tr
 trojan=msl-fl-100.marshonet.store:8228,password=gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB,over-tls=true,tls-host=msl-fl-100.marshonet.store,skip-cert-verify=true,tag=🇫🇮[www.v2nodes.com] trojan-FI-...
 trojan=msl-fl-100.marshonet.store:8228,password=gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB,over-tls=true,tls-host=msl-fl-100.marshonet.store,skip-cert-verify=true,tag=🇫🇮[www.v2nodes.com] trojan-FI-...
 socks5=144.56.22.78:42000, L8wP3kQx, Zn5mR7vA, tag=zhuhai.uk 🇫🇷法国
+shadowsocks=38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615...
+shadowsocks=38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615...
 shadowsocks=172.99.189.142:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615...
-shadowsocks=172.99.189.142:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615...
+shadowsocks=167.17.64.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #1
+shadowsocks=167.17.64.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #1
 shadowsocks=167.17.64.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #1
-shadowsocks=167.17.64.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #1
-shadowsocks=23.162.152.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1616...
+shadowsocks=167.17.64.175:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #2
+shadowsocks=167.17.64.175:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #2
+shadowsocks=167.17.64.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #3
+shadowsocks=167.17.64.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1615... #3
 shadowsocks=23.162.152.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇫🇷[www.v2nodes.com] ss-FR-1616...
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:21191, method=aes-256-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇫🇷 法国 Oracle 02
 trojan=37.59.114.37:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat3.xxai.dpdns.org,skip-cert-verify=false,tag=zhuhai.uk 🇫🇷法国 01
@@ -185,15 +190,20 @@ socks5=94.194.164.203:62000, rVkkraqT, 2j7CCZQb, tag=zhuhai.uk 🇬🇧英国 01
 socks5=94.194.165.32:62000, QyVdo5ks, lcFa8dTH, tag=zhuhai.uk 🇬🇧英国 06
 shadowsocks=158.173.24.73:443, method=aes-128-gcm, password=shadowsocks, tag=🇬🇧[www.v2nodes.com] ss-GB-1451...
 shadowsocks=158.173.24.73:443, method=aes-128-gcm, password=shadowsocks, tag=🇬🇧[www.v2nodes.com] ss-GB-1451...
+shadowsocks=141.98.101.178:443, method=aes-128-gcm, password=shadowsocks, tag=🇬🇧[www.v2nodes.com] ss-GB-8004...
+shadowsocks=141.98.101.178:443, method=aes-128-gcm, password=shadowsocks, tag=🇬🇧[www.v2nodes.com] ss-GB-8004...
 shadowsocks=141.98.101.181:443, method=aes-128-gcm, password=shadowsocks, tag=🇬🇧[www.v2nodes.com] ss-GB-9184...
 shadowsocks=141.98.101.181:443, method=aes-128-gcm, password=shadowsocks, tag=🇬🇧[www.v2nodes.com] ss-GB-9184...
 shadowsocks=94.156.250.148:7001, method=aes-256-gcm, password=RexnBgU7EV5ADxG, tag=🇬🇧[www.v2nodes.com] ss-GB-1247...
 shadowsocks=94.156.250.148:7001, method=aes-256-gcm, password=RexnBgU7EV5ADxG, tag=🇬🇧[www.v2nodes.com] ss-GB-1247...
+shadowsocks=185.176.206.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1602...
+shadowsocks=185.176.206.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1602...
 shadowsocks=142.202.51.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1615...
 shadowsocks=142.202.51.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1615...
 shadowsocks=38.114.120.221:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1615... #1
 shadowsocks=38.114.120.221:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1615... #1
-shadowsocks=198.244.202.215:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1616...
+shadowsocks=198.244.201.129:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1616...
+shadowsocks=198.244.201.129:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1616...
 shadowsocks=198.244.202.215:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇬🇧[www.v2nodes.com] ss-GB-1616...
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:21193, method=aes-256-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇬🇧 英国 Oracle 05
 trojan=209.97.191.125:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server41.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇬🇧英国 02
@@ -233,14 +243,18 @@ trojan=ptxl01-v6.52pokemon66.cc:54357,password=e45c8289-54d3-431f-9510-4bc146368
 trojan=ptxl02-v6.52pokemon66.cc:54357,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.lamer.com.hk,skip-cert-verify=true,tag=🇭🇰【亚洲】香港02丨V6【1x】
 vmess=hk2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/asivewritten,obfs-host=server15.9966338.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 01
 vmess=hk2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 01
-vmess=47.86.90.31:443,method=none,password=234a8041-2b4d-44a3-a8d8-523cbfd58dc4,obfs=ws,obfs-uri=/ws-vmess,obfs-host=bywxdhirqkjj8xaz.v.3dns.vip,tls-verification=true,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG
+vmess=continent-urw-caribbean-respective.trycloudflare.com:443,method=none,password=2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea,obfs=ws,obfs-uri=/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm,obfs-host=continent-urw-caribbean-respective.trycloudflare.com,tls-verification=true,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG
+vmess=continent-urw-caribbean-respective.trycloudflare.com:443,method=none,password=2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea,obfs=ws,obfs-uri=/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm,obfs-host=continent-urw-caribbean-respective.trycloudflare.com,tls-verification=true,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #21
+vmess=continent-urw-caribbean-respective.trycloudflare.com:443,method=none,password=2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea,obfs=ws,obfs-uri=/,tls-verification=false,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #21
 vmess=maintained-therefore-publications-transport.trycloudflare.com:443,method=none,password=2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea,obfs=ws,obfs-uri=/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm,obfs-host=maintained-therefore-publications-transport.trycloudflare.com,tls-verification=true,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #3
-vmess=maintained-therefore-publications-transport.trycloudflare.com:443,method=none,password=2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea,obfs=ws,obfs-uri=/,tls-verification=false,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #3
 vmess=38.55.96.246:2082,method=none,password=e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8,obfs=ws,obfs-uri=/vmess,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 02
-vmess=47.244.120.197:23026,method=none,password=b9de1bc9-baa7-41ac-86f7-ccd59695cb21,obfs=ws,obfs-uri=/arki,obfs-host=47.244.120.197,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG
 vmess=47.244.120.197:36703,method=none,password=45b83519-9c4f-4052-a11b-02e017b636d4,obfs=ws,obfs-uri=/arki,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG
+vmess=47.244.120.197:36703,method=none,password=45b83519-9c4f-4052-a11b-02e017b636d4,obfs=ws,obfs-uri=/arki,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #23
+vmess=47.244.120.197:36703,method=none,password=45b83519-9c4f-4052-a11b-02e017b636d4,obfs=ws,obfs-uri=/,tls-verification=false,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #23
+vmess=47.244.120.197:44867,method=none,password=845e6b08-2919-4290-ade0-5dc7dcea59ca,obfs=ws,obfs-uri=/arki,obfs-host=47.244.120.197,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG
+vmess=47.244.120.197:44867,method=none,password=845e6b08-2919-4290-ade0-5dc7dcea59ca,obfs=ws,obfs-uri=/arki,obfs-host=47.244.120.197,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #13
+vmess=47.244.120.197:44867,method=none,password=845e6b08-2919-4290-ade0-5dc7dcea59ca,obfs=ws,obfs-uri=/,tls-verification=false,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #13
 vmess=47.244.120.197:44867,method=none,password=845e6b08-2919-4290-ade0-5dc7dcea59ca,obfs=ws,obfs-uri=/arki,obfs-host=47.244.120.197,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #6
-vmess=47.244.120.197:44867,method=none,password=845e6b08-2919-4290-ade0-5dc7dcea59ca,obfs=ws,obfs-uri=/,tls-verification=false,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG #6
 socks5=202.155.99.212:62000, gebHTLF6, APJ7RmY9, tag=zhuhai.uk 🇮🇩印度尼西亚 01
 socks5=202.155.99.222:62000, gebHTLF6, APJ7RmY9, tag=zhuhai.uk 🇮🇩印度尼西亚 02
 socks5=202.155.99.32:62000, gebHTLF6, APJ7RmY9, tag=zhuhai.uk 🇮🇩印度尼西亚 03
@@ -258,7 +272,6 @@ socks5=109.66.136.194:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇮🇱以色列
 socks5=109.66.135.179:62000, BKE6uict, iPCfwOuw, tag=zhuhai.uk 🇮🇱以色列 03
 socks5=104.234.70.121:42000, rnt2L4XO, KT5hiU8o, tag=zhuhai.uk 🇮🇳印度
 trojan=sclass-c2.catcat321.com:20034,password=40a8a71b-91d3-4b63-9907-5e12ad2259c1,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=🇮🇳 印度 Melbikomas 03
-trojan=sclass-c2.catcat321.com:20034,password=40a8a71b-91d3-4b63-9907-5e12ad2259c1,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=🇮🇳 印度 | IND #1
 trojan=sclass-c2.catcat321.com:20034,password=40a8a71b-91d3-4b63-9907-5e12ad2259c1,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=🇮🇳 印度 | IND #1
 trojan=sclass-01.catcat321.com:20171,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇮🇳印度 02
 vmess=202.78.162.5:443,method=none,password=716eded6-2201-4dbd-9d63-1638c9e8e677,obfs=ws,obfs-uri=/@forwardv2ray,obfs-host=pendar.onthewifi.com,tls-verification=true,fast-open=false,udp-relay=false,tag=github.com/freefq - 印度  10
@@ -283,40 +296,38 @@ shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhp
 shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 09
 shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇮🇹意大利 10
 shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利2|@ripaojiedian
+shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利2|@ripaojiedian
+shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利2|@ripaojiedian
+shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利|@ripaojiedian
+shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利|@ripaojiedian
 shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=意大利|@ripaojiedian
 shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 EUROPEAN-LEASE1 02
-shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.45:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA
-shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA #1
 shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA #1
 shadowsocks=202.50.253.45:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA #2
-shadowsocks=202.50.253.45:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹 意大利 | ITA #2
-shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_3|3.7MB/s
+shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_1|1.1MB/s
+shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_1|1.1MB/s
 shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_3|3.7MB/s
 shadowsocks=202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_4|2.8MB/s
-shadowsocks=202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_4|2.8MB/s
-shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_5|3.1MB/s
 shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_5|3.1MB/s
 shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_6|3.7MB/s
-shadowsocks=202.50.253.54:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_6|3.7MB/s
-shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_7|3.4MB/s
 shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_7|3.4MB/s
 shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_8|3.2MB/s
-shadowsocks=202.50.253.18:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_8|3.2MB/s
-shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_9|2.5MB/s
 shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹IT_9|2.5MB/s
 shadowsocks=185.164.175.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1597...
-shadowsocks=185.164.175.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1597...
+shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619...
+shadowsocks=202.50.253.72:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619...
+shadowsocks=202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #1
+shadowsocks=202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #1
 shadowsocks=202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #2
 shadowsocks=202.50.253.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #2
+shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #4
+shadowsocks=202.50.253.99:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #4
+shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #5
+shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #5
+shadowsocks=202.50.253.45:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #6
+shadowsocks=202.50.253.45:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #6
+shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #7
+shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹[www.v2nodes.com] ss-IT-1619... #7
 shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹_IT_意大利_IPV4
 shadowsocks=202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹_IT_意大利_IPV4 (2)
 shadowsocks=202.50.253.63:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇮🇹_IT_意大利_IPV4 (3)
@@ -331,6 +342,8 @@ trojan=sclass-01.catcat321.com:20217,password=7ad79fc1-d708-45cb-8bfc-a3cbe14009
 socks5=101.36.104.46:10808, , , tag=zhuhai.uk 🇯🇵日本 05
 socks5=103.248.150.238:42000, tB4vN7qP, J5rM2xL9, tag=zhuhai.uk 🇯🇵日本 05
 socks5=103.248.150.66:42000, paZFN3JA, EGJDy5Kg, tag=zhuhai.uk 🇯🇵日本 09
+shadowsocks=84.247.155.196:80, method=aes-256-gcm, password=3eOFeNssde7PYYMv, tag=🇯🇵[www.v2nodes.com] ss-JP-1544...
+shadowsocks=84.247.155.196:80, method=aes-256-gcm, password=3eOFeNssde7PYYMv, tag=🇯🇵[www.v2nodes.com] ss-JP-1544...
 shadowsocks=a.xstupid.com:443, method=aes-128-gcm, password=nz5ZH0UdJ3ETvoF48hSwtxbp, tag=zhuhai.uk 🇯🇵日本 02
 shadowsocks=149.22.87.240:443, method=aes-128-gcm, password=shadowsocks, tag=🇯🇵[www.v2nodes.com] ss-JP-1291...
 shadowsocks=149.22.87.240:443, method=aes-128-gcm, password=shadowsocks, tag=🇯🇵[www.v2nodes.com] ss-JP-1291...
@@ -350,7 +363,6 @@ trojan=84.247.157.78:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls
 trojan=84.247.157.78:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 02
 trojan=sclass-01.catcat321.com:20004,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 08
 trojan=sclass-01.catcat321.com:20058,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 04
-trojan=qlql-b.catcat321.com:20082,password=086d7ac4-72c9-46e6-bd40-c925715ceb88,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=🇯🇵 日本 | JPN
 trojan=ptxl01-v6.52pokemon66.cc:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本01丨V6【1x】
 trojan=ptxl02-v6.52pokemon66.cc:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本02丨V6【1x】
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
@@ -358,6 +370,8 @@ vmess=rpn83.linuxlh.xin:16617,method=none,password=ee7c184a-8064-41dd-af7a-85848
 socks5=59.11.209.162:1080, , , tag=zhuhai.uk 🇰🇷韩国
 socks5=218.52.200.62:1080, , , tag=zhuhai.uk 🇰🇷韩国 01
 shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷 韩国 LG
+shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷[www.v2nodes.com] ss-KR-1624...
+shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷[www.v2nodes.com] ss-KR-1624...
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40027, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇰🇷 韩国 G-Core 07
 trojan=43.203.148.54:443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=m.sinsangmarket.kr,skip-cert-verify=true,tag=🇰🇷【亚洲】韩国01三网优化 2x
 trojan=sclass-01.catcat321.com:20001,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇰🇷韩国 02
@@ -374,12 +388,13 @@ socks5=94.194.165.96:62000, QyVdo5ks, lcFa8dTH, tag=zhuhai.uk 🇲🇽墨西哥 
 trojan=38.213.228.91:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇲🇽墨西哥 01
 trojan=38.213.228.91:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇲🇽墨西哥 01
 trojan=47.250.84.25:443,password=5931134d1cde66bf83a54acdfebe7ab2,over-tls=true,skip-cert-verify=false,tag=🇲🇾[www.v2nodes.com] trojan-MY-...
-trojan=47.250.84.25:443,password=5931134d1cde66bf83a54acdfebe7ab2,over-tls=true,skip-cert-verify=false,tag=🇲🇾[www.v2nodes.com] trojan-MY-...
 trojan=sclass-01.catcat321.com:20047,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇲🇾马来西亚
 trojan=sclass-01.catcat321.com:20047,password=40a8a71b-91d3-4b63-9907-5e12ad2259c1,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=🇲🇾 马来西亚 GB 03
 trojan=sclass-01.catcat321.com:20047,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=🇲🇾 马来西亚 GB 08
 trojan=sclass-01.catcat321.com:20047,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=🇲🇾 马来西亚 GB 10
 trojan=sclass-01.catcat321.com:20047,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=🇲🇾 马来西亚 GB 11
+shadowsocks=dlc.deltapc.digital:12947, method=xchacha20-ietf-poly1305, password=npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=, tag=🇳🇬[www.v2nodes.com] ss-NG-1624...
+shadowsocks=dlc.deltapc.digital:12947, method=xchacha20-ietf-poly1305, password=npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=, tag=🇳🇬[www.v2nodes.com] ss-NG-1624...
 trojan=sclass-c2.catcat321.com:20051,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇳🇬尼日利亚 02
 trojan=sclass-c2.catcat321.com:20051,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇳🇬尼日利亚 03
 trojan=sclass-a1.catcat321.com:20051,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇳🇬尼日利亚 04
@@ -391,32 +406,23 @@ socks5=109.66.136.35:62000, r3ZzP8WW, zdnivBaI, tag=zhuhai.uk 🇳🇱荷兰 04
 shadowsocks=82.38.31.162:443, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱[www.v2nodes.com] ss-NL-1510...
 shadowsocks=82.38.31.162:443, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱[www.v2nodes.com] ss-NL-1510...
 shadowsocks=178.83.185.156:8080, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱[www.v2nodes.com] ss-NL-1400...
-shadowsocks=178.83.185.156:8080, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱[www.v2nodes.com] ss-NL-1400...
-shadowsocks=82.38.31.178:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1451...
 shadowsocks=82.38.31.178:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1451...
 shadowsocks=82.38.31.181:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452...
 shadowsocks=82.38.31.181:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452...
 shadowsocks=82.38.31.216:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #1
-shadowsocks=82.38.31.216:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #1
-shadowsocks=82.38.31.207:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #2
 shadowsocks=82.38.31.207:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #2
 shadowsocks=82.38.31.203:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #3
-shadowsocks=82.38.31.203:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #3
 shadowsocks=193.29.139.198:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #4
-shadowsocks=193.29.139.198:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #4
-shadowsocks=82.38.31.213:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #5
 shadowsocks=82.38.31.213:8080, method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ, tag=🇳🇱[www.v2nodes.com] ss-NL-1452... #5
 shadowsocks=82.38.31.46:8080, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱[www.v2nodes.com] ss-NL-1564...
 shadowsocks=82.38.31.46:8080, method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A, tag=🇳🇱[www.v2nodes.com] ss-NL-1564...
 shadowsocks=202.50.253.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇳🇱荷兰 02
 shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇳🇱荷兰 03
 shadowsocks=202.50.253.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇳🇱荷兰 06
-shadowsocks=151.241.19.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇳🇱[www.v2nodes.com] ss-NL-1614...
+shadowsocks=151.241.19.29:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇳🇱[www.v2nodes.com] ss-NL-1614...
+shadowsocks=151.241.19.29:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇳🇱[www.v2nodes.com] ss-NL-1614...
 shadowsocks=151.241.19.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇳🇱[www.v2nodes.com] ss-NL-1614...
 shadowsocks=151.241.19.29:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇳🇱[www.v2nodes.com] ss-NL-1614... #1
-shadowsocks=151.241.19.29:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇳🇱[www.v2nodes.com] ss-NL-1614... #1
-shadowsocks=77.221.132.206:24759, method=chacha20-ietf-poly1305, password=hCgbUnMaoAfSgvE8IKdnGu, tag=🇳🇱 荷兰 | NLD
-shadowsocks=156.67.120.205:51628, method=chacha20-ietf-poly1305, password=29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF, tag=🇳🇱[www.v2nodes.com] ss-NL-1618...
 shadowsocks=156.67.120.205:51628, method=chacha20-ietf-poly1305, password=29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF, tag=🇳🇱[www.v2nodes.com] ss-NL-1618...
 trojan=uk8.998998.best:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server41.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇳🇱荷兰 02
 trojan=uk8.998998.best:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=server41.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇳🇱荷兰 02
@@ -466,12 +472,12 @@ trojan=178.128.118.19:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls
 trojan=178.128.118.19:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 06
 trojan=94.237.65.232:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 07
 trojan=94.237.65.232:443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls=true,tls-host=nat11.9966338.xyz,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 07
+trojan=104.18.35.86:2096,password=123456,over-tls=true,tls-host=321dfbc6.uir-9i6.pages.dev,skip-cert-verify=true,tag=🇸🇬[www.v2nodes.com] trojan-SG-...
+trojan=104.18.35.86:2096,password=123456,over-tls=true,tls-host=321dfbc6.uir-9i6.pages.dev,skip-cert-verify=true,tag=🇸🇬[www.v2nodes.com] trojan-SG-...
 trojan=qlql-a.catcat321.com:20067,password=938e6af7-fba4-44f7-a3fd-8994359a68e4,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 04
 trojan=sclass-c2.catcat321.com:20162,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 03
 trojan=sclass-01.catcat321.com:20177,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 01
 trojan=sclass-01.catcat321.com:20177,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 02
-trojan=173.234.15.84:48994,password=Z5lvhmLqSc,over-tls=true,tls-host=m.microsoft.com,skip-cert-verify=true,tag=🇸🇬 新加坡 | SGP
-trojan=matrix.phonicsindia.mobi:48994,password=Z5lvhmLqSc,over-tls=true,tls-host=m.microsoft.com,skip-cert-verify=true,tag=🇸🇬 新加坡 | SGP
 trojan=ptxl01-v6.52pokemon66.cc:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡07丨V6【1x】
 trojan=ptxl02-v6.52pokemon66.cc:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡08丨V6【1x】
 vmess=nsg1.anyco.vip:443,method=none,password=3811b24a-e41a-46ee-b477-a98209be07b1,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇸🇬新加坡 01
@@ -523,10 +529,12 @@ socks5=66.253.2.69:62000, u_rb1dba2, l1tlrdx52v, tag=zhuhai.uk 🇺🇸美国 11
 socks5=23.230.200.176:62000, u1f0cijj, ppyefe3k, tag=zhuhai.uk 🇺🇸美国 23
 socks5=216.132.114.27:62000, JzufiJ62, 75bPoRcB, tag=zhuhai.uk 🇺🇸美国 24
 socks5=216.132.114.27:62000, JzufiJ62, 75bPoRcB, tag=zhuhai.uk 🇺🇸美国 29
+shadowsocks=15.204.247.124:2375, method=aes-256-gcm, password=faBAoD54k87UJG7, tag=🇺🇸[www.v2nodes.com] ss-US-1539...
+shadowsocks=15.204.247.124:2375, method=aes-256-gcm, password=faBAoD54k87UJG7, tag=🇺🇸[www.v2nodes.com] ss-US-1539...
 shadowsocks=202.50.253.90:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=zhuhai.uk 🇺🇸美国 05
+shadowsocks=38.128.66.32:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1615...
+shadowsocks=38.128.66.32:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1615...
 shadowsocks=137.184.89.151:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1615...
-shadowsocks=137.184.89.151:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1615...
-shadowsocks=38.128.66.32:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1615... #1
 shadowsocks=38.128.66.32:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🇺🇸[www.v2nodes.com] ss-US-1615... #1
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40030, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇺🇸 美国 ReliableSite.Net 19
 shadowsocks=038b7750485a79a0.lebufflonfermegroup.us:40031, method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5, tag=🇺🇸 美国 ReliableSite.Net 20
@@ -582,43 +590,53 @@ vmess=www.darkroom.lol:8080,method=none,password=22826b44-5c1a-4b4b-dbaa-83a2e8b
 vmess=server31.beheshtbaneh.com:8880,method=none,password=4154143c-bbba-47a4-9f79-c2ed087cbcc9,obfs=ws,obfs-uri=/,obfs-host=server31.beheshtbaneh.com,fast-open=false,udp-relay=false,tag=github.com/freefq - 美国CloudFlare公司CDN节点 
 vmess=104.21.82.183:8880,method=none,password=5a7021e0-26b4-45d6-b175-fe551601ca97,obfs=ws,obfs-uri=/,obfs-host=server26.beheshtbaneh.com,fast-open=false,udp-relay=false,tag=github.com/freefq - 美国CloudFlare公司CDN节点 
 vmess=server32.beheshtbaneh.com:8880,method=none,password=044ba8ed-7285-472a-bc14-fb91dc6be4c9,obfs=ws,obfs-uri=/,obfs-host=server32.beheshtbaneh.com,fast-open=false,udp-relay=false,tag=github.com/freefq - 美国CloudFlare节点 14
-vmess=172.245.106.236:23567,method=none,password=94b804fa-f7f0-4105-9544-ec667c876bee,fast-open=false,udp-relay=false,tag=🇺🇸 美国 | USA
 vmess=192.220.47.85:44441,method=none,password=de4e0335-2a3b-4006-d746-c939fa85fdc3,fast-open=false,udp-relay=false,tag=🇺🇸 美国 | USA #11
-vmess=192.220.47.85:44441,method=none,password=de4e0335-2a3b-4006-d746-c939fa85fdc3,tls-verification=false,fast-open=false,udp-relay=false,tag=🇺🇸 美国 | USA #11
-vmess=172.245.106.236:52080,method=none,password=069b590d-895b-4707-bf71-7c204c3f6e77,fast-open=false,udp-relay=false,tag=🇺🇸 美国 | USA
 socks5=103.184.113.190:62000, qT46DZLv, jHsK2gqs, tag=zhuhai.uk 🇻🇳越南
 socks5=103.184.113.84:62000, qT46DZLv, jHsK2gqs, tag=zhuhai.uk 🇻🇳越南 02
 trojan=sclass-01.catcat321.com:20081,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇻🇳越南 01
+shadowsocks=102.37.156.224:443, method=chacha20-ietf-poly1305, password=aduB9HGxQHjA2SBMRjkHX6, tag=🇿🇦[www.v2nodes.com] ss-ZA-1336...
+shadowsocks=102.37.156.224:443, method=chacha20-ietf-poly1305, password=aduB9HGxQHjA2SBMRjkHX6, tag=🇿🇦[www.v2nodes.com] ss-ZA-1336...
 shadowsocks=102.133.165.160:16233, method=chacha20-ietf-poly1305, password=Xsy8Ox4yOV3xLlpxtjzs3X, tag=🇿🇦[www.v2nodes.com] ss-ZA-1333...
 shadowsocks=102.133.165.160:16233, method=chacha20-ietf-poly1305, password=Xsy8Ox4yOV3xLlpxtjzs3X, tag=🇿🇦[www.v2nodes.com] ss-ZA-1333...
 shadowsocks=47.254.128.109:443, method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=, tag=🏳[www.v2nodes.com] ss-
 shadowsocks=108.181.121.170:443, method=chacha20-ietf-poly1305, password=qItG8SueYQcP, tag=🏳[www.v2nodes.com] ss- #1
-shadowsocks=108.181.121.170:443, method=chacha20-ietf-poly1305, password=qItG8SueYQcP, tag=🏳[www.v2nodes.com] ss- #1
-shadowsocks=102.37.156.224:443, method=chacha20-ietf-poly1305, password=aduB9HGxQHjA2SBMRjkHX6, tag=🏳[www.v2nodes.com] ss- #13
 shadowsocks=102.37.156.224:443, method=chacha20-ietf-poly1305, password=aduB9HGxQHjA2SBMRjkHX6, tag=🏳[www.v2nodes.com] ss- #13
 shadowsocks=141.98.101.178:443, method=aes-128-gcm, password=shadowsocks, tag=🏳[www.v2nodes.com] ss- #7
-shadowsocks=141.98.101.178:443, method=aes-128-gcm, password=shadowsocks, tag=🏳[www.v2nodes.com] ss- #7
 shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🏳[www.v2nodes.com] ss- #11
-shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🏳[www.v2nodes.com] ss- #11
+shadowsocks=82.110.60.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss-
+shadowsocks=82.110.60.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss-
+shadowsocks=23.162.152.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #1
+shadowsocks=23.162.152.22:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #1
 shadowsocks=23.150.152.38:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #12
-shadowsocks=23.150.152.38:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #12
+shadowsocks=172.99.189.142:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #2
+shadowsocks=172.99.189.142:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #2
 shadowsocks=38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #2
-shadowsocks=38.109.228.110:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #2
+shadowsocks=198.244.202.215:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #3
+shadowsocks=198.244.202.215:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #3
 shadowsocks=167.17.64.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #3
-shadowsocks=167.17.64.27:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #3
-shadowsocks=167.17.64.175:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #4
+shadowsocks=185.164.175.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #4
+shadowsocks=185.164.175.81:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #4
 shadowsocks=167.17.64.175:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #4
 shadowsocks=198.244.201.129:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #5
-shadowsocks=198.244.201.129:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #5
+shadowsocks=151.241.19.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #6
+shadowsocks=151.241.19.36:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #6
 shadowsocks=185.176.206.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #6
-shadowsocks=185.176.206.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #6
+shadowsocks=23.150.152.38:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #7
+shadowsocks=23.150.152.38:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #7
+shadowsocks=137.184.89.151:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #8
+shadowsocks=137.184.89.151:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, tag=🏳[www.v2nodes.com] ss- #8
 shadowsocks=service.ouluyun9803.com:20003, method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2, tag=github.com/freefq - 广东省江门市移动 8
 shadowsocks=service.ouluyun9803.com:20005, method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2, tag=github.com/freefq - 广东省江门市移动 12
 shadowsocks=service.ouluyun9803.com:26667, method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2, tag=github.com/freefq - 广东省江门市移动 11
+shadowsocks=156.67.120.205:51628, method=chacha20-ietf-poly1305, password=29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF, tag=🏳[www.v2nodes.com] ss- #5
+shadowsocks=156.67.120.205:51628, method=chacha20-ietf-poly1305, password=29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF, tag=🏳[www.v2nodes.com] ss- #5
 trojan=3x-sub.linzhonghong.com:443,password=c48qMRRfLJ3kwD4P_XpgfIq6,over-tls=true,skip-cert-verify=false,tag=vps-trojan-ws-cf
 trojan=54.95.128.78:443,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=剩余流量：0
+trojan=47.250.84.25:443,password=5931134d1cde66bf83a54acdfebe7ab2,over-tls=true,skip-cert-verify=false,tag=🏳[www.v2nodes.com] trojan- #1
+trojan=47.250.84.25:443,password=5931134d1cde66bf83a54acdfebe7ab2,over-tls=true,skip-cert-verify=false,tag=🏳[www.v2nodes.com] trojan- #1
 trojan=104.18.35.86:2096,password=123456,over-tls=true,tls-host=321dfbc6.uir-9i6.pages.dev,skip-cert-verify=true,tag=🏳[www.v2nodes.com] trojan-
-trojan=104.18.35.86:2096,password=123456,over-tls=true,tls-host=321dfbc6.uir-9i6.pages.dev,skip-cert-verify=true,tag=🏳[www.v2nodes.com] trojan-
+trojan=www.wto.org:8443,password=ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f,over-tls=true,tls-host=jiangjc.pages.dev,skip-cert-verify=true,tag=🏳[www.v2nodes.com] trojan- #2
+trojan=www.wto.org:8443,password=ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f,over-tls=true,tls-host=jiangjc.pages.dev,skip-cert-verify=true,tag=🏳[www.v2nodes.com] trojan- #2
 vmess=使用前记得更新订阅:0,method=none,password=6a3bcc08-9c77-4c02-844b-4a694c4f2fea,fast-open=false,udp-relay=false,tag=更新于:02-07 04:00 -by BuLink.xyz- 以下节点不计流量
 vmess=127.0.0.53:80,method=none,password=88888888-8888-8888-8888-888888888888,fast-open=false,udp-relay=false,tag=防范境外势力渗透
 vmess=127.0.0.53:80,method=none,password=88888888-8888-8888-8888-888888888888,tls-verification=true,fast-open=false,udp-relay=false,tag=防范境外势力渗透

@@ -490,8 +490,8 @@ trojan=qlql-a.catcat321.com:20067,password=938e6af7-fba4-44f7-a3fd-8994359a68e4,
 trojan=sclass-c2.catcat321.com:20162,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 03
 trojan=sclass-01.catcat321.com:20177,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 01
 trojan=sclass-01.catcat321.com:20177,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 02
-trojan=ptxl01-v6.52pokemon66.cc:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡07丨V6【1x】
-trojan=ptxl02-v6.52pokemon66.cc:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡08丨V6【1x】
+trojan=ptxl01-v6.52pokemon66.cc:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡01丨V6【1x】
+trojan=ptxl02-v6.52pokemon66.cc:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡02丨V6【1x】
 vmess=nsg1.anyco.vip:443,method=none,password=3811b24a-e41a-46ee-b477-a98209be07b1,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇸🇬新加坡 01
 vmess=nsg1.anyco.vip:443,method=none,password=3811b24a-e41a-46ee-b477-a98209be07b1,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇸🇬新加坡 01
 vmess=sg-vm.5577472.xyz:443,method=none,password=367d1b1c-65b0-4b6c-a969-6eabc66e5824,obfs=ws,obfs-uri=/vmess-argo,obfs-host=sg-vm.5577472.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇸🇬新加坡 09

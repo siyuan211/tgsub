@@ -3491,7 +3491,7 @@ proxies:
     sni: "ef9e35ce-tpneo0-tzxeoy-hns7.hk3.hyhuawei.com"
     skip-cert-verify: true
   - name: "🇭🇰【亚洲】香港02丨直连"
-    server: "42.200.173.166"
+    server: "42.200.173.171"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -3499,7 +3499,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "42.200.231.136"
+    server: "42.200.172.132"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -7594,7 +7594,7 @@ proxies:
     udp: true
     sni: "sg.catxstar.com"
     skip-cert-verify: true
-  - name: "🇸🇬【亚洲】新加坡07丨V6【1x】"
+  - name: "🇸🇬【亚洲】新加坡01丨V6【1x】"
     type: "trojan"
     server: "ptxl01-v6.52pokemon66.cc"
     port: 54258
@@ -7602,7 +7602,7 @@ proxies:
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
-  - name: "🇸🇬【亚洲】新加坡08丨V6【1x】"
+  - name: "🇸🇬【亚洲】新加坡02丨V6【1x】"
     type: "trojan"
     server: "ptxl02-v6.52pokemon66.cc"
     port: 54258

@@ -508,6 +508,7 @@
         "🇯🇵 日本 Black 04",
         "zhuhai.uk 🇯🇵日本 01",
         "zhuhai.uk 🇯🇵日本 01 #2",
+        "🇯🇵【亚洲】日本03丨测试",
         "zhuhai.uk 🇯🇵日本 02 #2",
         "zhuhai.uk 🇯🇵日本 02 #3",
         "zhuhai.uk 🇯🇵日本 08",
@@ -6980,6 +6981,18 @@
       }
     },
     {
+      "tag": "🇯🇵【亚洲】日本03丨测试",
+      "type": "trojan",
+      "server": "54.95.128.78",
+      "server_port": 443,
+      "password": "e45c8289-54d3-431f-9510-4bc14636862e",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "www.bing.com"
+      }
+    },
+    {
       "tag": "zhuhai.uk 🇯🇵日本 02 #2",
       "type": "trojan",
       "server": "84.247.157.78",
@@ -7469,7 +7482,7 @@
     {
       "tag": "🇯🇵【亚洲】日本01丨Vless",
       "type": "vless",
-      "server": "52.195.191.16",
+      "server": "52.195.164.215",
       "server_port": 443,
       "uuid": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -10097,7 +10110,7 @@
     {
       "tag": "🇸🇬【亚洲】新加坡01丨直连",
       "type": "hysteria2",
-      "server": "139.144.127.23",
+      "server": "103.3.63.83",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -10109,7 +10122,7 @@
     {
       "tag": "🇸🇬【亚洲】新加坡03丨直连",
       "type": "hysteria2",
-      "server": "103.3.63.146",
+      "server": "172.105.121.8",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -10556,7 +10569,7 @@
     {
       "tag": "🇸🇬 【亚洲】新加坡01丨Vless",
       "type": "vless",
-      "server": "52.221.192.245",
+      "server": "3.0.180.69",
       "server_port": 443,
       "uuid": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -10569,7 +10582,7 @@
     {
       "tag": "🇸🇬 【亚洲】新加坡02丨Vless",
       "type": "vless",
-      "server": "47.129.240.255",
+      "server": "54.254.146.201",
       "server_port": 443,
       "uuid": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -11517,7 +11530,7 @@
     {
       "tag": "🇺🇸【北美洲】美国01原生丨直连【2x】",
       "type": "hysteria2",
-      "server": "172.236.227.137",
+      "server": "172.235.63.91",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -11529,7 +11542,7 @@
     {
       "tag": "🇺🇸【北美洲】美国02原生丨直连【2x】",
       "type": "hysteria2",
-      "server": "172.233.135.218",
+      "server": "172.235.63.33",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {

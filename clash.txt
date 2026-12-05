@@ -3636,7 +3636,7 @@ proxies:
     sni: "hk.catxstar.com"
   - name: "🇭🇰【亚洲】香港01丨V6【1x】"
     type: "trojan"
-    server: "ptxl01-v6.52pokemon66.cc"
+    server: "ptxlv601.131497.xyz"
     port: 54357
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -5117,7 +5117,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇯🇵【亚洲】日本01丨V6【1x】"
     type: "trojan"
-    server: "ptxl01-v6.52pokemon66.cc"
+    server: "ptxlv601.131497.xyz"
     port: 54261
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -7602,7 +7602,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇸🇬【亚洲】新加坡01丨V6【1x】"
     type: "trojan"
-    server: "ptxl01-v6.52pokemon66.cc"
+    server: "ptxlv601.131497.xyz"
     port: 54258
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -7691,7 +7691,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
-    server: "3.0.180.69"
+    server: "13.213.59.41"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -7702,7 +7702,7 @@ proxies:
     servername: "www.shopify.com"
   - name: "🇸🇬 【亚洲】新加坡02丨Vless"
     type: "vless"
-    server: "54.254.146.201"
+    server: "13.250.100.89"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -8972,7 +8972,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇺🇸【北美洲】美国01丨V6【1x】"
     type: "trojan"
-    server: "ptxl01-v6.52pokemon66.cc"
+    server: "ptxlv601.131497.xyz"
     port: 54273
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

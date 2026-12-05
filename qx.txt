@@ -257,7 +257,7 @@ trojan=sclass-01.catcat321.com:20101,password=2e7ebefd-1572-4a4e-b1ec-51a9cb4157
 trojan=sclass-01.catcat321.com:20101,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇭🇰香港 07
 trojan=sclass-01.catcat321.com:20134,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=false,tag=zhuhai.uk 🇭🇰香港 05
 trojan=ptxlv601.131497.xyz:54357,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.lamer.com.hk,skip-cert-verify=true,tag=🇭🇰【亚洲】香港01丨V6【1x】
-trojan=ptxl02-v6.52pokemon66.cc:54357,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.lamer.com.hk,skip-cert-verify=true,tag=🇭🇰【亚洲】香港02丨V6【1x】
+trojan=ptxlv602.131497.xyz:54357,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.lamer.com.hk,skip-cert-verify=true,tag=🇭🇰【亚洲】香港02丨V6【1x】
 vmess=hk2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/asivewritten,obfs-host=server15.9966338.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 01
 vmess=hk2.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇭🇰香港 01
 vmess=47.86.90.31:443,method=none,password=234a8041-2b4d-44a3-a8d8-523cbfd58dc4,obfs=ws,obfs-uri=/ws-vmess,obfs-host=bywxdhirqkjj8xaz.v.3dns.vip,tls-verification=true,fast-open=false,udp-relay=false,tag=🇭🇰 香港 | HKG
@@ -400,7 +400,7 @@ trojan=84.247.157.78:8443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,over-tls
 trojan=sclass-01.catcat321.com:20004,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 08
 trojan=sclass-01.catcat321.com:20058,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇯🇵日本 04
 trojan=ptxlv601.131497.xyz:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本01丨V6【1x】
-trojan=ptxl02-v6.52pokemon66.cc:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本02丨V6【1x】
+trojan=ptxlv602.131497.xyz:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本02丨V6【1x】
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
 socks5=218.52.200.62:1080, , , tag=zhuhai.uk 🇰🇷韩国 01
 shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷 韩国 LG
@@ -510,7 +510,7 @@ trojan=sclass-c2.catcat321.com:20162,password=82a1c880-a864-4966-9cdd-d606ef82a8
 trojan=sclass-01.catcat321.com:20177,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 01
 trojan=sclass-01.catcat321.com:20177,password=82a1c880-a864-4966-9cdd-d606ef82a83b,over-tls=true,tls-host=sg.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇸🇬新加坡 02
 trojan=ptxlv601.131497.xyz:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡01丨V6【1x】
-trojan=ptxl02-v6.52pokemon66.cc:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡02丨V6【1x】
+trojan=ptxlv602.131497.xyz:54258,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇸🇬【亚洲】新加坡02丨V6【1x】
 vmess=nsg1.anyco.vip:443,method=none,password=3811b24a-e41a-46ee-b477-a98209be07b1,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇸🇬新加坡 01
 vmess=nsg1.anyco.vip:443,method=none,password=3811b24a-e41a-46ee-b477-a98209be07b1,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇸🇬新加坡 01
 vmess=sg-vm.5577472.xyz:443,method=none,password=367d1b1c-65b0-4b6c-a969-6eabc66e5824,obfs=ws,obfs-uri=/vmess-argo,obfs-host=sg-vm.5577472.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇸🇬新加坡 09
@@ -616,7 +616,7 @@ trojan=qlql-a.catcat321.com:20094,password=086d7ac4-72c9-46e6-bd40-c925715ceb88,
 trojan=sclass-a1.catcat321.com:20148,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,over-tls=true,tls-host=us.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇺🇸美国 12
 trojan=qlql-a.catcat321.com:20187,password=938e6af7-fba4-44f7-a3fd-8994359a68e4,over-tls=true,tls-host=hk.catxstar.com,skip-cert-verify=true,tag=zhuhai.uk 🇺🇸美国 02
 trojan=ptxlv601.131497.xyz:54273,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇺🇸【北美洲】美国01丨V6【1x】
-trojan=ptxl02-v6.52pokemon66.cc:54273,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇺🇸【北美洲】美国02丨V6【1x】
+trojan=ptxlv602.131497.xyz:54273,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇺🇸【北美洲】美国02丨V6【1x】
 vmess=gov.uk:443,method=none,password=77848824-93b7-4b89-ffd0-e91afff406ce,obfs=ws,obfs-uri=/77848824,obfs-host=zheshiscp.com,tls-verification=true,fast-open=false,udp-relay=false,tag=github.com/freefq - 美国Fastly全球Anycast节点 
 vmess=us5-1.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/androirfdsreoightrjh,obfs-host=server4.9966338.xyz,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 02
 vmess=us5-1.998998.best:443,method=none,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,obfs=ws,obfs-uri=/,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇺🇸美国 02

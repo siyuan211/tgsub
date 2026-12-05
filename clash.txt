@@ -3644,7 +3644,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇭🇰【亚洲】香港02丨V6【1x】"
     type: "trojan"
-    server: "ptxl02-v6.52pokemon66.cc"
+    server: "ptxlv602.131497.xyz"
     port: 54357
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -5125,7 +5125,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇯🇵【亚洲】日本02丨V6【1x】"
     type: "trojan"
-    server: "ptxl02-v6.52pokemon66.cc"
+    server: "ptxlv602.131497.xyz"
     port: 54261
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -7610,7 +7610,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇸🇬【亚洲】新加坡02丨V6【1x】"
     type: "trojan"
-    server: "ptxl02-v6.52pokemon66.cc"
+    server: "ptxlv602.131497.xyz"
     port: 54258
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -8980,7 +8980,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇺🇸【北美洲】美国02丨V6【1x】"
     type: "trojan"
-    server: "ptxl02-v6.52pokemon66.cc"
+    server: "ptxlv602.131497.xyz"
     port: 54273
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

@@ -8113,7 +8113,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
-    server: "13.213.59.41"
+    server: "13.215.173.116"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -8124,7 +8124,7 @@ proxies:
     servername: "www.shopify.com"
   - name: "🇸🇬 【亚洲】新加坡02丨Vless"
     type: "vless"
-    server: "13.229.102.233"
+    server: "3.0.78.117"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

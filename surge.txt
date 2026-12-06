@@ -554,8 +554,8 @@ github.com/freefq - 俄罗斯  1 = ss, 185.242.86.156, 54170, encrypt-method=cha
 新加坡2|@ripaojiedian = hysteria2, 156.59.254.122, 443, password=UTMHi2CdZDhmWKEeBcdL9r3q, sni=sg.zen.fastline0927.com, skip-cert-verify=true
 🇸🇬 新加坡 | SGP #4 = hysteria2, 13.212.21.192, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
 🇸🇬214601 | ⚡️Telegram = t.me/v... = hysteria2, 18.143.176.12, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
-🇸🇬【亚洲】新加坡01丨直连 = hysteria2, 103.3.63.83, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
-🇸🇬【亚洲】新加坡02丨直连 = hysteria2, 139.162.46.92, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇸🇬【亚洲】新加坡01丨直连 = hysteria2, 172.104.62.16, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇸🇬【亚洲】新加坡02丨直连 = hysteria2, 139.162.61.204, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇸🇬新加坡 02 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a
 zhuhai.uk 🇸🇬新加坡 03 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a
 zhuhai.uk 🇸🇬新加坡 06 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a
@@ -647,8 +647,8 @@ zhuhai.uk 🇺🇸美国 04 = hysteria2, 176.122.147.114, 443, password=bwh-hy2-
 美国2|@ripaojiedian = hysteria2, ra1.us.fastinterbf.com, 443, password=Bo9mapZ4CC6Xb4JQyWIWsyoF, sni=ra1.us.fastinterbf.com, skip-cert-verify=true
 美国|@ripaojiedian = hysteria2, 143.203.81.124, 443, password=RZFRJEdyQQ3JKgYhzhXjhuX1, sni=us1.fastline0927.com, skip-cert-verify=true
 🇺🇸139909 | ⚡️Telegram = t.me/S... = hysteria2, 54.213.89.22, 443, password=qQe1z5kU8kN6SlKnDt9Ru3Qp, sni=vk.com, skip-cert-verify=true
-🇺🇸【北美洲】美国01原生丨直连【2x】 = hysteria2, 172.235.63.91, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=bing.com, skip-cert-verify=true
-🇺🇸【北美洲】美国02原生丨直连【2x】 = hysteria2, 172.236.254.25, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇺🇸【北美洲】美国01原生丨直连【2x】 = hysteria2, 172.235.44.172, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=bing.com, skip-cert-verify=true
+🇺🇸【北美洲】美国02原生丨直连【2x】 = hysteria2, 172.235.44.173, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇺🇸美国 10 = hysteria2, asb.arlozhang.qzz.io, 34473, password=d088405a-7e24-48c7-851d-5a4b48aa9e2e, sni=asb.arlozhang.qzz.io
 🇺🇸US_5|4.7MB/s = hysteria2, 108.181.17.92, 50246, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, sni=api.push.apple.com, skip-cert-verify=true
 zhuhai.uk 🇺🇸美国 09 = socks5, disp.oxylabs.io, 8001, user-disp_7bfce1e5, Elysia20009=

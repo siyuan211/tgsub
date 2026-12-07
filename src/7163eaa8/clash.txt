@@ -55,7 +55,7 @@ proxies:
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "🇭🇰【亚洲】香港01丨直连"
-    server: "42.200.231.247"
+    server: "203.198.8.22"
     port: 20000
     udp: true
     skip-cert-verify: true

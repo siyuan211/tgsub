@@ -259,7 +259,7 @@ zhuhai.uk 🇬🇷希腊 01,hysteria2,128.254.186.190,13337,password=900c8c92-19
 🇭🇰【亚洲】香港02丨直连,hysteria2,209.9.200.180,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.78778m.cn
 🇭🇰【亚洲】香港03丨直连,hysteria2,42.200.172.132,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.78778m.cn
 @ConfigV2RayNG 🇭🇰,hysteria2,152.32.254.68,5010,password=eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ,tls-name=nas.aizhzo.com
-🇭🇰【亚洲】香港01丨直连,hysteria2,42.200.231.247,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.78778m.cn
+🇭🇰【亚洲】香港01丨直连,hysteria2,203.198.8.22,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.78778m.cn
 🇭🇰HK_5|1.5MB/s,hysteria2,45.196.221.231,50568,password=2c366360-0333-4738-9423-6d5b378e3594,tls-name=iosapps.itunes.apple.com
 🇭🇰HK_4|3.6MB/s,hysteria2,45.196.221.231,51463,password=2c366360-0333-4738-9423-6d5b378e3594,tls-name=iosapps.itunes.apple.com
 🇭🇰HK_3|3.2MB/s,hysteria2,45.196.221.231,52891,password=2c366360-0333-4738-9423-6d5b378e3594,tls-name=iosapps.itunes.apple.com

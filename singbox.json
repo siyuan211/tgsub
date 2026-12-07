@@ -200,6 +200,7 @@
         "zhuhai.uk 🇩🇪德国 11 #3",
         "🇩🇪DE_2|1.9MB/s",
         "zhuhai.uk 🇩🇪德国 02 #2",
+        "德国1 免费线路 1x",
         "🇩🇪[www.v2nodes.com] vless-DE-1... #8 #2",
         "zhuhai.uk 🇩🇪德国 01 #3",
         "zhuhai.uk 🇩🇪德国 01 #4",
@@ -373,6 +374,7 @@
         "🇬🇧[www.v2nodes.com] vless-GB-1...",
         "zhuhai.uk 🇬🇧英国 07",
         "🇬🇧[www.v2nodes.com] vless-GB-1... #1",
+        "英国1 免费线路 1x",
         "zhuhai.uk 🇬🇧英国 01 #4",
         "zhuhai.uk 🇬🇧英国 01 #5",
         "zhuhai.uk 🇬🇧英国 04 #3",
@@ -435,6 +437,7 @@
         "香港|@ripaojiedian",
         "🇭🇰 香港 | HKG #4 #2",
         "🇭🇰 香港 | HKG #1 #2",
+        "香港2 免费线路 1x",
         "zhuhai.uk 🇭🇰香港 01 #4",
         "zhuhai.uk 🇭🇰香港 01 #5",
         "🇭🇰 香港 | HKG #3 #3",
@@ -619,6 +622,7 @@
         "🇯🇵【亚洲】日本01丨Vless",
         "zhuhai.uk 🇯🇵日本 11",
         "zhuhai.uk 🇯🇵日本 06 #4",
+        "日本1 免费线路 1x",
         "zhuhai.uk 🇯🇵日本 01 #5",
         "韩国2|@ripaojiedian",
         "🇰🇷 韩国 | KOR #1",
@@ -916,6 +920,7 @@
         "🇸🇬[www.v2nodes.com] vless-SG-1... #3",
         "zhuhai.uk 🇸🇬新加坡 10",
         "🇸🇬[www.v2nodes.com] vless-SG-1... #1",
+        "新加坡1 免费线路 1x",
         "zhuhai.uk 🇸🇬新加坡 01 #2",
         "zhuhai.uk 🇸🇬新加坡 01 #3",
         "zhuhai.uk 🇸🇬新加坡 09 #2",
@@ -1142,6 +1147,7 @@
         "🇺🇸 美国 | USA #5 #3",
         "🇺🇸US_2|2.7MB/s",
         "zhuhai.uk 🇺🇸美国 134",
+        "美国1 免费线路 1x",
         "zhuhai.uk 🇺🇸美国 01 #4",
         "github.com/freefq - 美国Fastly全球Anycast节点 13",
         "zhuhai.uk 🇺🇸美国 02 #3",
@@ -1318,6 +1324,7 @@
         "🏳[www.v2nodes.com] vless- #4 #2",
         "🏳[www.v2nodes.com] vless-",
         "TW_speednode_0026",
+        "剩余流量：498.74 GB",
         "🏳[www.v2nodes.com] vless- #5 #2",
         "更新于:02-07 04:00 -by BuLink.xyz- 以下节点不计流量",
         "防范境外势力渗透",
@@ -3807,6 +3814,24 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "tag": "德国1 免费线路 1x",
+      "type": "vless",
+      "server": "free.fugui.lol",
+      "server_port": 19482,
+      "uuid": "e9506a45-7e61-4a60-8a58-24023180b6fd",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "swdist.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
+          "short_id": "fa514b83"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "🇩🇪[www.v2nodes.com] vless-DE-1... #8 #2",
       "type": "vless",
       "server": "159.195.207.238",
@@ -5774,6 +5799,24 @@
       }
     },
     {
+      "tag": "英国1 免费线路 1x",
+      "type": "vless",
+      "server": "free.fugui.lol",
+      "server_port": 62015,
+      "uuid": "e9506a45-7e61-4a60-8a58-24023180b6fd",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "swdist.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
+          "short_id": "fa514b83"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "zhuhai.uk 🇬🇧英国 01 #4",
       "type": "vmess",
       "server": "eu2.998998.best",
@@ -6491,6 +6534,24 @@
         "enabled": true,
         "insecure": false,
         "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "香港2 免费线路 1x",
+      "type": "vless",
+      "server": "free.fugui.lol",
+      "server_port": 54075,
+      "uuid": "e9506a45-7e61-4a60-8a58-24023180b6fd",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "swdist.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
+          "short_id": "fa514b83"
+        }
       },
       "flow": "xtls-rprx-vision"
     },
@@ -8664,6 +8725,24 @@
           "enabled": true,
           "public_key": "kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY",
           "short_id": "ae8011590fe847fa"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "日本1 免费线路 1x",
+      "type": "vless",
+      "server": "free.fugui.lol",
+      "server_port": 24519,
+      "uuid": "e9506a45-7e61-4a60-8a58-24023180b6fd",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "swdist.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
+          "short_id": "fa514b83"
         }
       },
       "flow": "xtls-rprx-vision"
@@ -12407,6 +12486,24 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "tag": "新加坡1 免费线路 1x",
+      "type": "vless",
+      "server": "free.fugui.lol",
+      "server_port": 51283,
+      "uuid": "e9506a45-7e61-4a60-8a58-24023180b6fd",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "swdist.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
+          "short_id": "fa514b83"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "zhuhai.uk 🇸🇬新加坡 01 #2",
       "type": "vmess",
       "server": "nsg1.anyco.vip",
@@ -15352,6 +15449,24 @@
       }
     },
     {
+      "tag": "美国1 免费线路 1x",
+      "type": "vless",
+      "server": "free.fugui.lol",
+      "server_port": 38741,
+      "uuid": "e9506a45-7e61-4a60-8a58-24023180b6fd",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "swdist.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
+          "short_id": "fa514b83"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "zhuhai.uk 🇺🇸美国 01 #4",
       "type": "vless",
       "server": "free.fugui.lol",
@@ -17448,6 +17563,24 @@
         "server_name": "swdist.apple.com"
       },
       "flow": "xtls-rprx-vision-udp443"
+    },
+    {
+      "tag": "剩余流量：498.74 GB",
+      "type": "vless",
+      "server": "free.fugui.lol",
+      "server_port": 47396,
+      "uuid": "e9506a45-7e61-4a60-8a58-24023180b6fd",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "swdist.apple.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ",
+          "short_id": "fa514b83"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "🏳[www.v2nodes.com] vless- #5 #2",

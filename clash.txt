@@ -1738,6 +1738,21 @@ proxies:
       short-id: "fa514b83"
     client-fingerprint: "chrome"
     flow: "xtls-rprx-vision"
+  - name: "德国1 免费线路 1x"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 19482
+    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+      support-x25519mlkem768: "true"
   - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #8 #2"
     type: "vless"
     server: "159.195.207.238"
@@ -3172,6 +3187,21 @@ proxies:
     udp: true
     tls: true
     servername: "node-uk.connectsuite.org"
+  - name: "英国1 免费线路 1x"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 62015
+    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇬🇧英国 01 #4"
     type: "vmess"
     server: "eu2.998998.best"
@@ -3669,6 +3699,21 @@ proxies:
     tls: true
     servername: "www.apple.com"
     flow: "xtls-rprx-vision"
+  - name: "香港2 免费线路 1x"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 54075
+    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇭🇰香港 01 #4"
     type: "vmess"
     server: "hk2.998998.best"
@@ -5224,6 +5269,21 @@ proxies:
       short-id: "ae8011590fe847fa"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
+  - name: "日本1 免费线路 1x"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 24519
+    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇯🇵日本 01 #5"
     type: "vmess"
     server: "JP032004.ssgreen.org"
@@ -7876,6 +7936,21 @@ proxies:
     tls: true
     servername: "www.tesla.com"
     flow: "xtls-rprx-vision"
+  - name: "新加坡1 免费线路 1x"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 51283
+    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇸🇬新加坡 01 #2"
     type: "vmess"
     server: "nsg1.anyco.vip"
@@ -9865,6 +9940,21 @@ proxies:
       public-key: "6vubZmkLVtaiFF8JyGFy7XSy2pc7ywN4P625QLKw8wc"
       short-id: "11979c0c9b2da371"
     client-fingerprint: "firefox"
+  - name: "美国1 免费线路 1x"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 38741
+    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇺🇸美国 01 #4"
     type: "vless"
     server: "free.fugui.lol"
@@ -11337,6 +11427,21 @@ proxies:
     udp: true
     tls: true
     servername: "swdist.apple.com"
+  - name: "剩余流量：498.74 GB"
+    type: "vless"
+    server: "free.fugui.lol"
+    port: 47396
+    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "ios"
+    servername: "swdist.apple.com"
+    reality-opts:
+      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
+      short-id: "fa514b83"
+      support-x25519mlkem768: "true"
   - name: "🏳[www.v2nodes.com] vless- #5 #2"
     type: "vless"
     server: "159.195.207.238"
@@ -11727,6 +11832,7 @@ proxy-groups:
       - "zhuhai.uk 🇩🇪德国 11 #3"
       - "🇩🇪DE_2|1.9MB/s"
       - "zhuhai.uk 🇩🇪德国 02 #2"
+      - "德国1 免费线路 1x"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #8 #2"
       - "zhuhai.uk 🇩🇪德国 01 #3"
       - "zhuhai.uk 🇩🇪德国 01 #4"
@@ -11900,6 +12006,7 @@ proxy-groups:
       - "🇬🇧[www.v2nodes.com] vless-GB-1..."
       - "zhuhai.uk 🇬🇧英国 07"
       - "🇬🇧[www.v2nodes.com] vless-GB-1... #1"
+      - "英国1 免费线路 1x"
       - "zhuhai.uk 🇬🇧英国 01 #4"
       - "zhuhai.uk 🇬🇧英国 01 #5"
       - "zhuhai.uk 🇬🇧英国 04 #3"
@@ -11961,6 +12068,7 @@ proxy-groups:
       - "香港|@ripaojiedian"
       - "🇭🇰 香港 | HKG #4"
       - "🇭🇰 香港 | HKG #1 #2"
+      - "香港2 免费线路 1x"
       - "zhuhai.uk 🇭🇰香港 01 #4"
       - "zhuhai.uk 🇭🇰香港 01 #5"
       - "🇭🇰 香港 | HKG #3 #3"
@@ -12132,9 +12240,6 @@ proxy-groups:
       - "zhuhai.uk 🇯🇵日本 08 #2"
       - "zhuhai.uk 🇯🇵日本 08 #3"
       - "zhuhai.uk 🇯🇵日本 09 #2"
-      - "zhuhai.uk 🇯🇵日本 10"
-      - "日本2|@ripaojiedian"
-      - "日本3|@ripaojiedian"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

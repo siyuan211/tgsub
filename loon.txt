@@ -489,7 +489,7 @@ github.com/freefq - 俄罗斯  1,shadowsocks,185.242.86.156,54170,chacha20-ietf-
 🇸🇬 新加坡 | SGP #3,hysteria2,starlink-sg7.6send.com,443,password=V_PzBLuAVI339iLj3pn7Opbd,tls-name=www.cloudflare.com
 🇸🇬 新加坡 | SGP #4,hysteria2,starlink-sg3.6send.com,443,password=V_PzBLuAVI339iLj3pn7Opbd,tls-name=www.cloudflare.com
 🇸🇬214601 | ⚡️Telegram = t.me/v...,hysteria2,18.143.176.12,443,password=7e68e32f-8015-4f37-9082-70e8b0b58043,tls-name=www.bing.com
-🇸🇬【亚洲】新加坡01丨直连,hysteria2,172.104.62.16,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
+🇸🇬【亚洲】新加坡01丨直连,hysteria2,172.104.167.78,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
 🇸🇬【亚洲】新加坡02丨直连,hysteria2,139.162.61.204,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
 zhuhai.uk 🇸🇬新加坡 02,socks5,66.80.2.252,62000,usereb7d,c0a34a
 zhuhai.uk 🇸🇬新加坡 03,socks5,66.80.2.252,62000,usereb7d,c0a34a
@@ -581,8 +581,8 @@ zhuhai.uk 🇺🇸美国 04,hysteria2,176.122.147.114,443,password=bwh-hy2-9f4a7
 🇺🇸 美国 | USA #8,hysteria2,starlink-us6.6send.com,443,password=V_PzBLuAVI339iLj3pn7Opbd,tls-name=www.cloudflare.com
 🇺🇸139909 | ⚡️Telegram = t.me/S...,hysteria2,54.213.89.22,443,password=qQe1z5kU8kN6SlKnDt9Ru3Qp,tls-name=vk.com
 🇺🇸238789 | ⚡️Telegram = t.me/S...,hysteria2,107.174.40.74,443,password=aeMYG6D9j9a9WwKELztMbmoo,tls-name=www.microsoft.com
-🇺🇸【北美洲】美国01原生丨直连【2x】,hysteria2,172.235.44.172,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=bing.com
-🇺🇸【北美洲】美国02原生丨直连【2x】,hysteria2,172.235.44.173,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
+🇺🇸【北美洲】美国01原生丨直连【2x】,hysteria2,172.235.36.105,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=bing.com
+🇺🇸【北美洲】美国02原生丨直连【2x】,hysteria2,172.233.154.246,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
 zhuhai.uk 🇺🇸美国 10,hysteria2,asb.arlozhang.qzz.io,34473,password=d088405a-7e24-48c7-851d-5a4b48aa9e2e,tls-name=asb.arlozhang.qzz.io
 🇺🇸US_9|4.4MB/s,hysteria2,108.181.9.242,51768,password=2c366360-0333-4738-9423-6d5b378e3594,tls-name=iosapps.itunes.apple.com
 🇺🇸US_10|2.4MB/s,hysteria2,108.181.17.92,51993,password=2c366360-0333-4738-9423-6d5b378e3594,tls-name=api.push.apple.com

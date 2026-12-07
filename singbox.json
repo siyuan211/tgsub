@@ -1137,7 +1137,7 @@
         "🏳[www.v2nodes.com] vless- #14",
         "🏳[www.v2nodes.com] vless-",
         "TW_speednode_0026",
-        "剩余流量：476.96 GB",
+        "剩余流量：476.8 GB",
         "🏳[www.v2nodes.com] vless- #5",
         "更新于:02-07 04:00 -by BuLink.xyz- 以下节点不计流量",
         "防范境外势力渗透",
@@ -10232,7 +10232,7 @@
     {
       "tag": "🇸🇬【亚洲】新加坡01丨直连",
       "type": "hysteria2",
-      "server": "172.104.62.16",
+      "server": "172.104.167.78",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -11953,7 +11953,7 @@
     {
       "tag": "🇺🇸【北美洲】美国01原生丨直连【2x】",
       "type": "hysteria2",
-      "server": "172.235.44.172",
+      "server": "172.235.36.105",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -11965,7 +11965,7 @@
     {
       "tag": "🇺🇸【北美洲】美国02原生丨直连【2x】",
       "type": "hysteria2",
-      "server": "172.235.44.173",
+      "server": "172.233.154.246",
       "server_port": 20000,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -15191,7 +15191,7 @@
       "flow": "xtls-rprx-vision-udp443"
     },
     {
-      "tag": "剩余流量：476.96 GB",
+      "tag": "剩余流量：476.8 GB",
       "type": "vless",
       "server": "free.fugui.lol",
       "server_port": 47396,

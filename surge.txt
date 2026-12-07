@@ -542,7 +542,7 @@ github.com/freefq - 俄罗斯  1 = ss, 185.242.86.156, 54170, encrypt-method=cha
 🇸🇬 新加坡 | SGP #4 = hysteria2, starlink-sg3.6send.com, 443, password=V_PzBLuAVI339iLj3pn7Opbd, sni=www.cloudflare.com, skip-cert-verify=true
 🇸🇬214601 | ⚡️Telegram = t.me/v... = hysteria2, 18.143.176.12, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
 🇸🇬【亚洲】新加坡01丨直连 = hysteria2, 172.104.167.78, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
-🇸🇬【亚洲】新加坡02丨直连 = hysteria2, 139.162.8.234, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇸🇬【亚洲】新加坡02丨直连 = hysteria2, 139.162.48.52, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇸🇬新加坡 02 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a
 zhuhai.uk 🇸🇬新加坡 03 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a
 zhuhai.uk 🇸🇬新加坡 06 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a

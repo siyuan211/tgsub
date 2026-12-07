@@ -87,7 +87,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡02丨直连"
-    server: "139.162.8.234"
+    server: "139.162.48.52"
     port: 20000
     udp: true
     skip-cert-verify: true

@@ -66,6 +66,15 @@ proxies:
     skip-cert-verify: true
   - name: "🇦🇪[www.v2nodes.com] vless-AE-1..."
     type: "vless"
+    server: "144.31.130.140"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    udp: true
+    tls: true
+    servername: "ae1.nfnpx.online"
+    flow: "xtls-rprx-vision"
+  - name: "🇦🇪[www.v2nodes.com] vless-AE-1... #2"
+    type: "vless"
     server: "95.174.68.188"
     port: 14430
     uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
@@ -75,6 +84,28 @@ proxies:
       path: "/vless"
       headers:
         Host: "95.174.68.188"
+  - name: "🇦🇪[www.v2nodes.com] vless-AE-1... #1"
+    type: "vless"
+    server: "95.174.68.188"
+    port: 14430
+    uuid: "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "95.174.68.188"
+  - name: "🇦🇪[www.v2nodes.com] vless-AE-1... #2 #2"
+    type: "vless"
+    server: "84.235.244.108"
+    port: 22573
+    uuid: "39947382-3212-41c9-bc3a-589574ac8b23"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "uae.unixzone.us"
   - name: "🇦🇱 阿尔巴尼亚 Global 05"
     type: "ss"
     server: "038b7750485a79a0.lebufflonfermegroup.us"
@@ -636,17 +667,6 @@ proxies:
       path: "/"
       headers:
         Host: "likejennie.pages.dev"
-  - name: "🇨🇦 加拿大 | CAN #2"
-    network: "ws"
-    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
-    port: 2053
-    server: "104.248.107.186"
-    skip-cert-verify: true
-    sni: "likejennie.pages.dev"
-    type: "trojan"
-    udp: true
-    ws-opts:
-      path: "/"
   - name: "🇨🇦 加拿大 | CAN #1"
     type: "trojan"
     server: "104.248.107.186"
@@ -655,13 +675,6 @@ proxies:
     udp: true
     sni: "likejennie.pages.dev"
     skip-cert-verify: true
-  - name: "🇨🇦 加拿大 | CAN #1 #2"
-    password: "f426d3c9-fb43-43c0-868b-898dfa451a74"
-    port: 2053
-    server: "104.248.107.186"
-    skip-cert-verify: true
-    sni: "likejennie.pages.dev"
-    type: "trojan"
   - name: "zhuhai.uk 🇨🇦加拿大 02"
     type: "vless"
     server: "freev2.cloudflare.182682.xyz"
@@ -710,6 +723,19 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
+  - name: "🇨🇦 加拿大 | CAN #1 #2"
+    type: "vless"
+    server: "172.93.167.175"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
   - name: "🇨🇦[www.v2nodes.com] vless-CA-1..."
     type: "vless"
     server: "209.200.246.148"
@@ -766,7 +792,7 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/ws"
-  - name: "🇨🇦 加拿大 | CAN #2 #2"
+  - name: "🇨🇦 加拿大 | CAN #2"
     type: "vmess"
     server: "204.12.225.226"
     port: 443
@@ -780,23 +806,9 @@ proxies:
         Host: "avgobeat.org"
     tls: true
     servername: "avgobeat.org"
-  - name: "🇨🇦 加拿大 | CAN #2 #3"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    port: 443
-    server: "204.12.225.226"
-    servername: "avgobeat.org"
-    skip-cert-verify: true
-    tls: true
-    type: "vmess"
-    udp: true
-    uuid: "ee716238-0808-4db5-a6be-145dab475114"
-    ws-opts:
-      path: "/"
   - name: "🇨🇭[www.v2nodes.com] ss-CH-1615..."
     type: "ss"
-    server: "186.190.215.251"
+    server: "79.127.184.104"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -805,8 +817,15 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "186.190.215.251"
+    server: "79.127.184.104"
     type: "ss"
+  - name: "🇨🇭[www.v2nodes.com] ss-CH-1615... #3"
+    type: "ss"
+    server: "186.190.215.251"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇨🇭[www.v2nodes.com] ss-CH-1615... #1"
     type: "ss"
     server: "79.127.184.104"
@@ -814,12 +833,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇨🇭[www.v2nodes.com] ss-CH-1615... #1 #2"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    port: 19999
-    server: "79.127.184.104"
-    type: "ss"
   - name: "🇨🇭[www.v2nodes.com] ss-CH-1616..."
     type: "ss"
     server: "23.166.88.127"
@@ -874,6 +887,14 @@ proxies:
     tls: true
     servername: "4b7159t.ch3.nodegate.club"
     flow: "xtls-rprx-vision"
+  - name: "🇨🇭CH_1|1.4MB/s"
+    type: "vless"
+    server: "e3b2d8x.ch1.h1clayd.click"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    udp: true
+    tls: true
+    servername: "e3b2d8x.ch1.h1clayd.click"
   - name: "zhuhai.uk 🇨🇿捷克 01"
     type: "vless"
     server: "138.16.180.250"
@@ -1000,6 +1021,13 @@ proxies:
     udp: true
   - name: "🇩🇪 德国 | DEU #2 #2"
     type: "ss"
+    server: "89.127.3.124"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o="
+    udp: true
+  - name: "🇩🇪 德国 | DEU #2 #3"
+    type: "ss"
     server: "47.254.183.65"
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
@@ -1029,6 +1057,13 @@ proxies:
   - name: "🇩🇪[www.v2nodes.com] ss-DE-1624..."
     type: "ss"
     server: "47.254.149.216"
+    port: 443
+    cipher: "2022-blake3-chacha20-poly1305"
+    password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    udp: true
+  - name: "🇩🇪[www.v2nodes.com] ss-DE-1624... #1"
+    type: "ss"
+    server: "47.254.128.109"
     port: 443
     cipher: "2022-blake3-chacha20-poly1305"
     password: "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
@@ -1420,7 +1455,33 @@ proxies:
       path: "/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//"
       headers:
         Host: "d2z9bcyvvu13wk.cloudfront.net"
+  - name: "🇩🇪 德国 | DEU #4 #3"
+    type: "vless"
+    server: "172.66.129.230"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
   - name: "🇩🇪 德国 | DEU #6 #2"
+    type: "vless"
+    server: "99.86.109.20"
+    port: 443
+    uuid: "83e25355-f95f-4cba-bb7c-1a3cd0013ada"
+    udp: true
+    tls: true
+    servername: "d2z9bcyvvu13wk.cloudfront.net"
+    network: "ws"
+    ws-opts:
+      path: "/?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//fp=chrome"
+      headers:
+        Host: "d2z9bcyvvu13wk.cloudfront.net"
+  - name: "🇩🇪 德国 | DEU #6 #3"
     type: "vless"
     server: "92.243.74.21"
     port: 443
@@ -1431,6 +1492,15 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇩🇪 德国 | DEU #7 #2"
     type: "vless"
+    server: "static.104.108.98.91.clients.your-server.de"
+    port: 443
+    uuid: "18106ee2-4ca5-416d-a122-a3ab6217abf9"
+    udp: true
+    tls: true
+    servername: "static.153.244.31.2.clients.your-server.de"
+    flow: "xtls-rprx-vision"
+  - name: "🇩🇪 德国 | DEU #7 #3"
+    type: "vless"
     server: "bd5102t.de21.nodegate.club"
     port: 443
     uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
@@ -1438,6 +1508,14 @@ proxies:
     tls: true
     servername: "bd5102t.de21.nodegate.club"
   - name: "🇩🇪 德国 | DEU #8 #2"
+    type: "vless"
+    server: "153.56.231.190"
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    udp: true
+    tls: true
+    servername: "3312eax.fi20.nodegate.club"
+  - name: "🇩🇪 德国 | DEU #8 #3"
     type: "vless"
     server: "3e043ex.de40.hopnode.icu"
     port: 443
@@ -1447,13 +1525,57 @@ proxies:
     servername: "3e043ex.de40.hopnode.icu"
   - name: "🇩🇪 德国 | DEU #9 #2"
     type: "vless"
+    server: "5.222.59.141"
+    port: 443
+    uuid: "6692a5a0-22b6-403f-b41a-e12eedfc50d6"
+    udp: true
+    tls: true
+    servername: "forall.proasist.cl"
+  - name: "🇩🇪 德国 | DEU #9 #3"
+    type: "vless"
     server: "153.56.231.190"
     port: 443
     uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
     udp: true
     tls: true
     servername: "3312eax.fi20.nodegate.club"
+  - name: "🇩🇪 德国 | DEU 9"
+    type: "vless"
+    server: "5.222.59.141"
+    port: 443
+    uuid: "6692a5a0-22b6-403f-b41a-e12eedfc50d6"
+    udp: true
+    tls: true
+    servername: "forall.proasist.cl"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "syncae60ad36af601694e92bafad"
+  - name: "🇩🇪DE_6|1.2MB/s"
+    type: "vless"
+    server: "c3c488t.de27.hopnode.icu"
+    port: 443
+    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
+    udp: true
+    tls: true
+    servername: "c3c488t.de27.hopnode.icu"
+  - name: "🇩🇪DE_7|3.2MB/s"
+    type: "vless"
+    server: "212.17.225.65"
+    port: 443
+    uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
+    udp: true
+    tls: true
+    servername: "ger10.starmy.store"
   - name: "🇩🇪[www.v2nodes.com] vless-DE-1..."
+    type: "vless"
+    server: "13.141.36.63"
+    port: 443
+    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
+    udp: true
+    tls: true
+    servername: "4935e4t.de25.h1clayd.click"
+    flow: "xtls-rprx-vision"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
     type: "vless"
     server: "xray-bzvhnc.cranl.net"
     port: 443
@@ -1468,6 +1590,19 @@ proxies:
         Host: "xray-bzvhnc.cranl.net"
   - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #1"
     type: "vless"
+    server: "xray-bzvhnc.cranl.net"
+    port: 443
+    uuid: "3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07"
+    udp: true
+    tls: true
+    servername: "xray-bzvhnc.cranl.net"
+    network: "ws"
+    ws-opts:
+      path: "/vlessfp=chrome"
+      headers:
+        Host: "xray-bzvhnc.cranl.net"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #1 #2"
+    type: "vless"
     server: "179.254.166.7"
     port: 443
     uuid: "a5ab68e6-705d-4df6-af68-a6968d11f0bb"
@@ -1477,7 +1612,18 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #2 #2"
+    type: "vless"
+    server: "179.254.166.7"
+    port: 443
+    uuid: "a5ab68e6-705d-4df6-af68-a6968d11f0bb"
+    udp: true
+    tls: true
+    servername: "slotsecondary.cleanfoodshop.org"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #2 #3"
     type: "vless"
     server: "46.247.109.135"
     port: 443
@@ -1498,6 +1644,17 @@ proxies:
       path: "/vlessfp=chrome"
       headers:
         Host: "xray-c02-3pkt1e.cranl.net"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
+    type: "vless"
+    server: "179.254.166.6"
+    port: 443
+    uuid: "adbd32cd-5086-413b-bb93-66b01ac33f7c"
+    udp: true
+    tls: true
+    servername: "voucherportal.cleanfoodshop.org"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
   - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #5"
     type: "vless"
     server: "179.254.166.8"
@@ -1509,7 +1666,27 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #6"
+    type: "vless"
+    server: "179.254.166.8"
+    port: 443
+    uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff"
+    udp: true
+    tls: true
+    servername: "rankbackoff.cleanfoodshop.org"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
   - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #7"
+    type: "vless"
+    server: "82.39.171.12"
+    port: 443
+    uuid: "d65cc14c-f53f-4fe2-b262-97856601319c"
+    udp: true
+    tls: true
+    servername: "yahoo.com"
+    flow: "xtls-rprx-vision"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #8"
     type: "vless"
     server: "82.39.171.12"
     port: 443
@@ -1534,6 +1711,19 @@ proxies:
     servername: "polarladder.com"
   - name: "🇩🇪 德国 | DEU #5 #2"
     type: "vless"
+    server: "94.72.141.85"
+    port: 2053
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
+  - name: "🇩🇪 德国 | DEU #5 #3"
+    type: "vless"
     server: "104.26.6.109"
     port: 2053
     uuid: "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
@@ -1545,13 +1735,30 @@ proxies:
       path: "/fp=chrome"
       headers:
         Host: "pilot4f8f.pages.dev"
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #4 #2"
     type: "vless"
     server: "94.159.98.82"
     port: 2053
     uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
     udp: true
     tls: true
+    flow: "xtls-rprx-vision"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #5 #2"
+    type: "vless"
+    server: "94.159.98.82"
+    port: 2053
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    flow: "xtls-rprx-vision"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #7 #2"
+    type: "vless"
+    server: "185.125.50.21"
+    port: 2053
+    uuid: "fbe22815-0718-4eae-816f-e91c67d15b54"
+    udp: true
+    tls: true
+    servername: "185.125.50.21"
     flow: "xtls-rprx-vision"
   - name: "🇩🇪 德国 | DEU #12"
     type: "vless"
@@ -1600,6 +1807,19 @@ proxies:
     tls: true
     servername: "usr-6b09ce88-api-v3.alcors.net"
     flow: "xtls-rprx-vision"
+  - name: "🇩🇪 德国 | DEU #3 #3"
+    type: "vless"
+    server: "152.53.236.116"
+    port: 8443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
   - name: "zhuhai.uk 🇩🇪德国 02 #2"
     type: "vless"
     server: "free.fugui.lol"
@@ -1628,7 +1848,7 @@ proxies:
       public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
       short-id: "fa514b83"
       support-x25519mlkem768: "true"
-  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #6"
+  - name: "🇩🇪[www.v2nodes.com] vless-DE-1... #6 #2"
     type: "vless"
     server: "159.195.207.238"
     port: 49313
@@ -1835,6 +2055,15 @@ proxies:
     udp: true
     tls: true
     servername: "ea3933t.fi1.h1clayd.click"
+  - name: "🇪🇪 爱沙尼亚 | EST #2"
+    type: "vless"
+    server: "196.242.10.64"
+    port: 443
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    udp: true
+    tls: true
+    servername: "805c0et.il1.safetunn.shop"
+    flow: "xtls-rprx-vision"
   - name: "zhuhai.uk 🇪🇪爱沙尼亚 01 #2"
     type: "vmess"
     server: "eu3.998998.best"
@@ -2210,6 +2439,28 @@ proxies:
     udp: true
     sni: "server39.9966338.xyz"
     skip-cert-verify: true
+  - name: "🇫🇮FI_2|2.5MB/s"
+    type: "trojan"
+    server: "5.222.50.86"
+    port: 443
+    password: "ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs"
+    udp: true
+    sni: "5.222.50.86"
+    network: "ws"
+    ws-opts:
+      path: "/connect/c793b4d749868ce5ebc23da06570f20e"
+  - name: "🇫🇮FI_2|2.5MB/s #2"
+    client-fingerprint: "chrome"
+    network: "ws"
+    password: "ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs"
+    port: 443
+    server: "5.222.50.86"
+    skip-cert-verify: false
+    sni: "5.222.50.86"
+    type: "trojan"
+    udp: true
+    ws-opts:
+      path: "/"
   - name: "zhuhai.uk 🇫🇮芬兰 #3"
     type: "vless"
     server: "107.150.93.52"
@@ -2269,6 +2520,14 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "syncae60ad36af601694e92bafad"
+  - name: "🇫🇮FI_3|1.1MB/s"
+    type: "vless"
+    server: "r9.pythonmakemigreat.wiki"
+    port: 8443
+    uuid: "f8d52ece-fad4-478d-875d-df6eed3befa7"
+    udp: true
+    tls: true
+    servername: "stream.study.golangwikito.cfd"
   - name: "🇫🇮[www.v2nodes.com] vless-FI-1..."
     type: "vless"
     server: "45.144.234.157"
@@ -2407,6 +2666,20 @@ proxies:
     cipher: "aes-256-gcm"
     password: "d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5"
     udp: true
+  - name: "🇫🇷[www.v2nodes.com] trojan-FR-..."
+    type: "trojan"
+    server: "159.194.246.98"
+    port: 2083
+    password: "5GLNLmNZFM"
+    udp: true
+    sni: "159.194.246.98"
+  - name: "🇫🇷[www.v2nodes.com] trojan-FR-... #2"
+    password: "5GLNLmNZFM"
+    port: 2083
+    server: "159.194.246.98"
+    skip-cert-verify: false
+    sni: "159.194.246.98"
+    type: "trojan"
   - name: "zhuhai.uk 🇫🇷法国 01"
     type: "trojan"
     server: "37.59.114.37"
@@ -2537,6 +2810,39 @@ proxies:
     tls: true
     servername: "crops-video.download"
     flow: "xtls-rprx-vision"
+  - name: "🇫🇷 法国 | FRA #2"
+    type: "vless"
+    server: "api.ferrin.uk"
+    port: 443
+    uuid: "96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50"
+    udp: true
+    tls: true
+    servername: "96c7d0b7.ferrin.uk"
+  - name: "🇫🇷FR_2|4.3MB/s"
+    type: "vless"
+    server: "nl-ams-ovh-01.kolhoz.fuck-rkn.xyz"
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    udp: true
+    tls: true
+    servername: "crops-video.download"
+  - name: "🇫🇷FR_6|3.4MB/s"
+    type: "vless"
+    server: "nl-ams-ovh-02.kolhoz.fuck-rkn.xyz"
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    udp: true
+    tls: true
+    servername: "crops-video.download"
+  - name: "🇫🇷[www.v2nodes.com] vless-FR-1..."
+    type: "vless"
+    server: "94.183.234.245"
+    port: 443
+    uuid: "5de0c218-0138-45d8-94d2-c2c3f37a1a6d"
+    udp: true
+    tls: true
+    servername: "www.bing.com"
+    flow: "xtls-rprx-vision"
   - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
     type: "vless"
     server: "108.158.198.2"
@@ -2563,6 +2869,17 @@ proxies:
       short-id: "d9a2600fdecd7be2"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
+  - name: "🇫🇷FR_7|4.9MB/s"
+    type: "vless"
+    server: "78.17.208.185"
+    port: 8444
+    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
+    udp: true
+    tls: true
+    servername: "78-17-208-185.sslip.io"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
     type: "vless"
     server: "138.124.70.41"
@@ -2707,15 +3024,9 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1602... #2"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    port: 19999
-    server: "185.176.206.9"
-    type: "ss"
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1615..."
     type: "ss"
-    server: "142.202.51.22"
+    server: "38.114.120.221"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -2724,8 +3035,15 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "142.202.51.22"
+    server: "38.114.120.221"
     type: "ss"
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1615... #3"
+    type: "ss"
+    server: "142.202.51.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1615... #1"
     type: "ss"
     server: "38.114.120.221"
@@ -2733,12 +3051,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1615... #1 #2"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    port: 19999
-    server: "38.114.120.221"
-    type: "ss"
   - name: "🇬🇧[www.v2nodes.com] ss-GB-1616..."
     type: "ss"
     server: "198.244.201.129"
@@ -2806,7 +3118,20 @@ proxies:
       path: "/images"
       headers:
         Host: "0o3vr2n5k2.bpuk2026.top"
-  - name: "🇬🇧[www.v2nodes.com] trojan-GB-... #2"
+  - name: "🇬🇧[www.v2nodes.com] trojan-GB-... #1"
+    type: "trojan"
+    server: "77.239.98.161"
+    port: 443
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
+    udp: true
+    sni: "0o3vr2n5k2.bpuk2026.top"
+    skip-cert-verify: true
+    network: "ws"
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "0o3vr2n5k2.bpuk2026.top"
+  - name: "🇬🇧[www.v2nodes.com] trojan-GB-... #1 #2"
     network: "ws"
     password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
     port: 443
@@ -2816,6 +3141,20 @@ proxies:
     type: "trojan"
     ws-opts:
       path: "/"
+  - name: "🇬🇧[www.v2nodes.com] trojan-GB-... #2"
+    type: "trojan"
+    server: "159.194.246.98"
+    port: 2095
+    password: "5GLNLmNZFM"
+    udp: true
+    sni: "159.194.246.98"
+  - name: "🇬🇧[www.v2nodes.com] trojan-GB-... #3"
+    password: "5GLNLmNZFM"
+    port: 2095
+    server: "159.194.246.98"
+    skip-cert-verify: false
+    sni: "159.194.246.98"
+    type: "trojan"
   - name: "zhuhai.uk 🇬🇧英国 01 #3"
     type: "vless"
     server: "195.72.166.251"
@@ -2887,6 +3226,12 @@ proxies:
     port: 4443
     uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
     udp: true
+  - name: "🇬🇧 英国 | GBR #1 #2"
+    type: "vless"
+    server: "57.129.131.200"
+    port: 4443
+    uuid: "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    udp: true
   - name: "zhuhai.uk 🇬🇧英国 07"
     type: "vless"
     server: "39.109.110.11"
@@ -2948,6 +3293,34 @@ proxies:
     tls: true
     servername: "server47.9966338.xyz"
     network: "ws"
+    ws-opts:
+      path: "/"
+  - name: "🇬🇧GB_2|3.5MB/s"
+    type: "vmess"
+    server: "uk01a.anyco.vip"
+    port: 443
+    uuid: "9242ddb3-4b5c-451e-890a-7d7294a28f8f"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    ws-opts:
+      path: "/ccLS/fsldse_192.m3u8"
+      headers:
+        Host: "www.bing.com"
+    tls: true
+    servername: "uk01a.anyco.vip"
+  - name: "🇬🇧GB_2|3.5MB/s #2"
+    alterId: 0
+    cipher: "auto"
+    network: "ws"
+    port: 443
+    server: "uk01a.anyco.vip"
+    servername: "uk01a.anyco.vip"
+    skip-cert-verify: false
+    tls: true
+    type: "vmess"
+    udp: true
+    uuid: "9242ddb3-4b5c-451e-890a-7d7294a28f8f"
     ws-opts:
       path: "/"
   - name: "zhuhai.uk 🇬🇧英国 04 #3"
@@ -3417,20 +3790,6 @@ proxies:
         Host: "bywxdhirqkjj8xaz.v.3dns.vip"
     tls: true
     servername: "bywxdhirqkjj8xaz.v.3dns.vip"
-  - name: "🇭🇰 香港 | HKG #3 #2"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    port: 443
-    server: "47.86.90.31"
-    servername: "bywxdhirqkjj8xaz.v.3dns.vip"
-    skip-cert-verify: true
-    tls: true
-    type: "vmess"
-    udp: true
-    uuid: "234a8041-2b4d-44a3-a8d8-523cbfd58dc4"
-    ws-opts:
-      path: "/"
   - name: "zhuhai.uk 🇭🇰香港 02 #4"
     type: "vmess"
     server: "38.55.96.246"
@@ -3943,13 +4302,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇹 意大利 | ITA #10 #2"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    port: 19999
-    server: "202.50.253.99"
-    type: "ss"
-    udp: true
   - name: "🇮🇹 意大利 | ITA #2 #2"
     type: "ss"
     server: "202.50.253.27"
@@ -3980,7 +4332,7 @@ proxies:
     udp: true
   - name: "🇮🇹 意大利 | ITA #4 #2"
     type: "ss"
-    server: "202.50.253.45"
+    server: "202.50.253.63"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -3989,12 +4341,19 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "202.50.253.45"
+    server: "202.50.253.63"
     type: "ss"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA #4 #4"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇮🇹 意大利 | ITA #5 #2"
     type: "ss"
-    server: "202.50.253.54"
+    server: "202.50.253.72"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -4003,12 +4362,19 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "202.50.253.54"
+    server: "202.50.253.72"
     type: "ss"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA #5 #4"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇮🇹 意大利 | ITA #6 #2"
     type: "ss"
-    server: "202.50.253.63"
+    server: "202.50.253.81"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -4017,12 +4383,19 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "202.50.253.63"
+    server: "202.50.253.81"
     type: "ss"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA #6 #4"
+    type: "ss"
+    server: "202.50.253.63"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇮🇹 意大利 | ITA #7 #2"
     type: "ss"
-    server: "202.50.253.72"
+    server: "202.50.253.90"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -4031,12 +4404,19 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "202.50.253.72"
+    server: "202.50.253.90"
     type: "ss"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA #7 #4"
+    type: "ss"
+    server: "202.50.253.72"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇮🇹 意大利 | ITA #8 #2"
     type: "ss"
-    server: "202.50.253.81"
+    server: "202.50.253.99"
     port: 19999
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -4045,8 +4425,15 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "202.50.253.81"
+    server: "202.50.253.99"
     type: "ss"
+    udp: true
+  - name: "🇮🇹 意大利 | ITA #8 #4"
+    type: "ss"
+    server: "202.50.253.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇮🇹 意大利 | ITA #9"
     type: "ss"
@@ -4055,11 +4442,18 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇹 意大利 | ITA #9 #2"
+  - name: "🇮🇹IT_6|2.7MB/s"
+    type: "ss"
+    server: "202.50.253.54"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇮🇹IT_6|2.7MB/s #2"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "202.50.253.90"
+    server: "202.50.253.54"
     type: "ss"
     udp: true
   - name: "🇮🇹[www.v2nodes.com] ss-IT-1597..."
@@ -4069,11 +4463,18 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1597... #2"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #4"
+    type: "ss"
+    server: "202.50.253.45"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #4 #2"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
-    server: "185.164.175.81"
+    server: "202.50.253.45"
     type: "ss"
   - name: "🇮🇹_IT_意大利_IPV4"
     type: "ss"
@@ -4723,9 +5124,34 @@ proxies:
     ws-opts:
       path: "/wes"
     tls: true
+  - name: "🇯🇵JP_1|3.8MB/s"
+    type: "vmess"
+    server: "116.206.92.180"
+    port: 443
+    uuid: "a7e26545-0fb8-4d50-94bc-3740d57a33e8"
+    alterId: 0
+    cipher: "auto"
+  - name: "🇯🇵JP_1|3.8MB/s #2"
+    alterId: 0
+    cipher: "auto"
+    network: "tcp"
+    port: 443
+    server: "116.206.92.180"
+    skip-cert-verify: false
+    tls: false
+    type: "vmess"
+    udp: true
+    uuid: "a7e26545-0fb8-4d50-94bc-3740d57a33e8"
   - name: "🇰🇷 韩国 | KOR"
     type: "hysteria2"
     server: "3.36.78.57"
+    port: 443
+    password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇰🇷 韩国 | KOR #1"
+    type: "hysteria2"
+    server: "3.35.133.118"
     port: 443
     password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
     sni: "www.bing.com"
@@ -4753,6 +5179,19 @@ proxies:
     password: "qpowi_vip_tunnel_2026_secure"
     port: 8388
     server: "211.233.33.228"
+    type: "ss"
+  - name: "🇰🇷[www.v2nodes.com] ss-KR-1126..."
+    type: "ss"
+    server: "115.161.136.145"
+    port: 10099
+    cipher: "chacha20-ietf-poly1305"
+    password: "12242"
+    udp: true
+  - name: "🇰🇷[www.v2nodes.com] ss-KR-1126... #2"
+    cipher: "chacha20-ietf-poly1305"
+    password: "12242"
+    port: 10099
+    server: "115.161.136.145"
     type: "ss"
   - name: "🇰🇷 韩国 G-Core 07"
     type: "ss"
@@ -4815,6 +5254,15 @@ proxies:
       public-key: "tSqILw2UzVM-vkow_AqrlPZjx8Zr2dUg28mVv0hFg30"
       short-id: "1133"
     client-fingerprint: "firefox"
+    flow: "xtls-rprx-vision"
+  - name: "🇰🇷 韩国 | KOR #2 #2"
+    type: "vless"
+    server: "3.35.133.118"
+    port: 443
+    uuid: "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    udp: true
+    tls: true
+    servername: "jupyter.humax-parcs.com"
     flow: "xtls-rprx-vision"
   - name: "🇰🇷[www.v2nodes.com] vless-KR-1... #1"
     type: "vless"
@@ -4933,6 +5381,17 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
+  - name: "🇱🇻LV_1|3.4MB/s"
+    type: "vless"
+    server: "91.108.189.10"
+    port: 443
+    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
+    udp: true
+    tls: true
+    servername: "91-108-189-10.sslip.io"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
   - name: "zhuhai.uk 🇱🇻拉脱维亚 02"
     type: "vless"
     server: "196.198.111.173"
@@ -5060,6 +5519,20 @@ proxies:
     cipher: "aes-256-cfb"
     password: "amazonskr05"
     udp: true
+  - name: "🇲🇾 马来西亚 | MYS #1"
+    type: "ss"
+    server: "47.250.88.209"
+    port: 443
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    udp: true
+  - name: "🇲🇾 马来西亚 | MYS #1 #2"
+    cipher: "aes-256-cfb"
+    password: "amazonskr05"
+    port: 443
+    server: "47.250.88.209"
+    type: "ss"
+    udp: true
   - name: "🇲🇾[www.v2nodes.com] trojan-MY-..."
     type: "trojan"
     server: "85.237.207.141"
@@ -5176,6 +5649,20 @@ proxies:
     password: "82a1c880-a864-4966-9cdd-d606ef82a83b"
     udp: true
     sni: "hk.catxstar.com"
+    skip-cert-verify: true
+  - name: "🇳🇱NL_13|3.6MB/s"
+    type: "hysteria2"
+    server: "big2.cf-data-sync.ru"
+    port: 443
+    password: "a4b069f8-c87a-424a-a196-46743963f06c"
+    sni: "big2.cf-data-sync.ru"
+    skip-cert-verify: true
+  - name: "🇳🇱 荷兰 | NLD #1"
+    type: "hysteria2"
+    server: "nl.angelinavpn.com"
+    port: 14443
+    password: "7ce0ea0c-34d8-4e4b-b4ed-cac22487e158"
+    sni: "top8hs.online"
     skip-cert-verify: true
   - name: "zhuhai.uk 🇳🇱荷兰 05"
     type: "socks5"
@@ -5586,7 +6073,7 @@ proxies:
     uuid: "d45449a2-f35a-493d-a40f-ba8a934017d0"
     udp: true
     tls: true
-  - name: "🇳🇱 荷兰 | NLD #1"
+  - name: "🇳🇱 荷兰 | NLD #1 #2"
     type: "vless"
     server: "13.141.36.136"
     port: 443
@@ -5604,6 +6091,15 @@ proxies:
     servername: "ru-nltw1.wemakecode.ru"
   - name: "🇳🇱 荷兰 | NLD #2 #2"
     type: "vless"
+    server: "185.134.203.106"
+    port: 443
+    uuid: "11fbe374-35e9-45f7-8402-01a7b6842768"
+    udp: true
+    tls: true
+    servername: "1.3.3.7"
+    flow: "xtls-rprx-vision"
+  - name: "🇳🇱 荷兰 | NLD #2 #3"
+    type: "vless"
     server: "13.141.51.162"
     port: 443
     uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
@@ -5612,12 +6108,28 @@ proxies:
     servername: "55661dt.nl9.hopnode.icu"
   - name: "🇳🇱 荷兰 | NLD #3 #2"
     type: "vless"
+    server: "196.240.4.22"
+    port: 443
+    uuid: "4c922a45-0f84-449e-8bc9-99d9e2b7cf06"
+    udp: true
+    tls: true
+    servername: "4c922a45.ferrin.uk"
+  - name: "🇳🇱 荷兰 | NLD #3 #3"
+    type: "vless"
     server: "164.5.225.125"
     port: 443
     uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
     udp: true
     tls: true
     servername: "55661dt.nl9.hopnode.icu"
+  - name: "🇳🇱 荷兰 | NLD #4 #2"
+    type: "vless"
+    server: "ru-nltw1.wemakecode.ru"
+    port: 443
+    uuid: "8b068a65-22c3-47bc-9adf-177cb7b96b8d"
+    udp: true
+    tls: true
+    servername: "ru-nltw1.wemakecode.ru"
   - name: "🇳🇱 荷兰 | NLD #5"
     type: "vless"
     server: "185.134.203.106"
@@ -5664,6 +6176,57 @@ proxies:
     tls: true
     servername: "nl3.nfnpx.online"
     flow: "xtls-rprx-vision"
+  - name: "🇳🇱NL_10|1.1MB/s"
+    type: "vless"
+    server: "196.242.10.64"
+    port: 443
+    uuid: "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+    udp: true
+    tls: true
+    servername: "805c0et.il1.safetunn.shop"
+  - name: "🇳🇱NL_11|2.3MB/s"
+    type: "vless"
+    server: "164.5.225.125"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+  - name: "🇳🇱NL_12|2.1MB/s"
+    type: "vless"
+    server: "13.141.51.162"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
+  - name: "🇳🇱NL_14|2.9MB/s"
+    type: "vless"
+    server: "31.59.169.173"
+    port: 443
+    uuid: "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
+    udp: true
+    tls: true
+    servername: "31-59-169-173.sslip.io"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "grpc"
+  - name: "🇳🇱NL_1|1.4MB/s"
+    type: "vless"
+    server: "196.240.4.23"
+    port: 443
+    uuid: "0a6d793d-c0a7-4085-ab1e-7a8273c6516e"
+    udp: true
+    tls: true
+    servername: "0a6d793d.ferrin.uk"
+  - name: "🇳🇱NL_2|3.2MB/s"
+    type: "vless"
+    server: "164.5.225.125"
+    port: 443
+    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
+    udp: true
+    tls: true
+    servername: "55661dt.nl9.hopnode.icu"
   - name: "🇳🇱[www.v2nodes.com] vless-NL-1..."
     type: "vless"
     server: "94.228.222.89"
@@ -5675,6 +6238,15 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #1"
     type: "vless"
+    server: "94.228.222.89"
+    port: 443
+    uuid: "792adb6f-cf3d-0001-92a7-018295ec24e6"
+    udp: true
+    tls: true
+    servername: "key-master-saver.com"
+    flow: "xtls-rprx-vision"
+  - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #1 #2"
+    type: "vless"
     server: "5.23.53.44"
     port: 443
     uuid: "62713f49-9138-410b-b249-7a53c843c5d2"
@@ -5685,6 +6257,17 @@ proxies:
     ws-opts:
       path: "/fp=edge"
   - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #2"
+    type: "vless"
+    server: "5.23.53.44"
+    port: 443
+    uuid: "62713f49-9138-410b-b249-7a53c843c5d2"
+    udp: true
+    tls: true
+    servername: "baza221.wba-pn.ru"
+    network: "ws"
+    ws-opts:
+      path: "/fp=edge"
+  - name: "🇳🇱[www.v2nodes.com] vless-NL-1... #2 #2"
     type: "vless"
     server: "2.59.183.167"
     port: 443
@@ -5829,6 +6412,32 @@ proxies:
       short-id: "f61b0a5407ee1ccb"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
+  - name: "🇳🇴 挪威 | NOR #1"
+    type: "vless"
+    server: "194.5.98.83"
+    port: 8443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
+  - name: "🇳🇿 新西兰 | NZL #1"
+    type: "vless"
+    server: "185.71.230.237"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
   - name: "zhuhai.uk 🇵🇭菲律宾"
     type: "socks5"
     server: "103.18.230.167"
@@ -5854,6 +6463,15 @@ proxies:
     password: "26a4d668-904e-4fe9-874c-66860c593549"
     sni: "pl-reserv.alderfield.apruxdomain.xyz"
     skip-cert-verify: true
+  - name: "🇵🇱7@exclavevpn"
+    type: "hysteria2"
+    server: "194.35.226.195"
+    port: 443
+    password: "tg_7011805559_kochkodevocka_ix3"
+    sni: "network-pl.cpay.life"
+    skip-cert-verify: true
+    obfs: "salamander"
+    obfs-password: "JQEfcJzsnKjSTzXkHTCGpO7Uv7byudo0"
   - name: "🇵🇱 波兰 Global 01"
     type: "ss"
     server: "038b7750485a79a0.lebufflonfermegroup.us"
@@ -5921,6 +6539,17 @@ proxies:
       grpc-service-name: "mobile.api.Event"
   - name: "🇵🇱 波兰 | POL"
     type: "vless"
+    server: "89.40.1.66"
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    udp: true
+    tls: true
+    servername: "4f008dg.pl9.nodegate.club"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "c93d46252fef"
+  - name: "🇵🇱 波兰 | POL #2"
+    type: "vless"
     server: "4f008dg.pl9.nodegate.club"
     port: 443
     uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
@@ -5931,7 +6560,7 @@ proxies:
       public-key: "k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo"
       short-id: "5a315c38f545398e"
     client-fingerprint: "firefox"
-  - name: "🇵🇱 波兰 | POL #2"
+  - name: "🇵🇱 波兰 | POL #1 #2"
     type: "vless"
     server: "89.40.1.66"
     port: 443
@@ -5939,11 +6568,15 @@ proxies:
     udp: true
     tls: true
     servername: "4f008dg.pl9.nodegate.club"
-    reality-opts:
-      public-key: "k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo"
-      short-id: "5a315c38f545398e"
-    client-fingerprint: "firefox"
   - name: "🇵🇱 波兰 | POL #2 #2"
+    type: "vless"
+    server: "4f008dg.pl9.nodegate.club"
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    udp: true
+    tls: true
+    servername: "4f008dg.pl9.nodegate.club"
+  - name: "🇵🇱 波兰 | POL #2 #3"
     type: "vless"
     server: "153.56.231.249"
     port: 443
@@ -5968,6 +6601,17 @@ proxies:
     tls: true
     servername: "4f008dg.pl9.nodegate.club"
   - name: "🇵🇱 波兰 | POL 2"
+    type: "vless"
+    server: "4f008dg.pl9.nodegate.club"
+    port: 443
+    uuid: "3f726ef3-1385-4715-9ca8-f3513c687240"
+    udp: true
+    tls: true
+    servername: "4f008dg.pl9.nodegate.club"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "c93d46252fef"
+  - name: "🇵🇱 波兰 | POL 2 #2"
     type: "vless"
     server: "153.56.231.249"
     port: 443
@@ -6000,6 +6644,14 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "c93d46252fef"
+  - name: "🇵🇱PL_1|3.7MB/s"
+    type: "vless"
+    server: "777.gosru.com"
+    port: 443
+    uuid: "95647d85-c055-4c04-93a2-25ebf46be05b"
+    udp: true
+    tls: true
+    servername: "777.gosru.com"
   - name: "zhuhai.uk 🇷🇴罗马尼亚 02"
     type: "ss"
     server: "202.50.253.54"
@@ -6035,6 +6687,19 @@ proxies:
     udp: true
     tls: true
     servername: "rusamicro67.richhoodfoc.com"
+  - name: "🇷🇴 罗马尼亚 | ROU #1"
+    type: "vless"
+    server: "5.181.156.158"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
   - name: "🇷🇴[www.v2nodes.com] vless-RO-1..."
     type: "vless"
     server: "46.28.67.55"
@@ -6299,6 +6964,14 @@ proxies:
     udp: true
     tls: true
     servername: "ru1.meowcat.me"
+  - name: "🇷🇺RU_1|3.0MB/s"
+    type: "vless"
+    server: "92.243.66.216"
+    port: 443
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    udp: true
+    tls: true
+    servername: "9a7c6ct.msk5.hopnode.icu"
   - name: "zhuhai.uk 🇷🇺俄罗斯 10"
     type: "vless"
     server: "136.234.179.41"
@@ -6360,12 +7033,6 @@ proxies:
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
-  - name: "🇸🇪[www.v2nodes.com] ss-SE-1615... #2"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    port: 19999
-    server: "138.199.55.243"
-    type: "ss"
   - name: "zhuhai.uk 🇸🇪瑞典 01"
     type: "vless"
     server: "188.124.47.142"
@@ -6471,6 +7138,14 @@ proxies:
     tls: true
     servername: "brointelengence.com"
     flow: "xtls-rprx-vision"
+  - name: "🇸🇪[www.v2nodes.com] vless-SE-1..."
+    type: "vless"
+    server: "196.196.148.227"
+    port: 443
+    uuid: "2d0e52a0-2600-46a2-9b98-14ac868ce341"
+    udp: true
+    tls: true
+    servername: "6d0d3ct.se5.h1clayd.shop"
   - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #2"
     type: "vless"
     server: "94.185.83.38"
@@ -6491,7 +7166,18 @@ proxies:
       path: "/vless"
       headers:
         Host: "5.178.109.174"
-  - name: "🇸🇪[www.v2nodes.com] vless-SE-1..."
+  - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #3"
+    type: "vless"
+    server: "138.124.86.230"
+    port: 48115
+    uuid: "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b"
+    udp: true
+    tls: true
+    servername: "138-124-86-230.sslip.io"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "138-124-86-230-sslip-io"
+  - name: "🇸🇪[www.v2nodes.com] vless-SE-1... #1 #2"
     type: "vless"
     server: "138.124.86.230"
     port: 48115
@@ -6511,6 +7197,13 @@ proxies:
     skip-cert-verify: true
   - name: "🇸🇬 新加坡 | SGP #1"
     type: "hysteria2"
+    server: "13.214.208.169"
+    port: 443
+    password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    sni: "www.bing.com"
+    skip-cert-verify: true
+  - name: "🇸🇬 新加坡 | SGP #1 #2"
+    type: "hysteria2"
     server: "47.128.255.17"
     port: 443
     password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
@@ -6523,6 +7216,24 @@ proxies:
     password: "7e68e32f-8015-4f37-9082-70e8b0b58043"
     sni: "www.bing.com"
     skip-cert-verify: true
+  - name: "🇸🇬239376 | ⚡️Telegram = t.me/S..."
+    type: "hysteria2"
+    server: "13.212.58.68"
+    port: 443
+    password: "qQe1z5kU8kN6SlKnDt9Ru3Qp"
+    sni: "vpn-sg-001.fastervpn.world"
+  - name: "🇸🇬239377 | ⚡️Telegram = t.me/S..."
+    type: "hysteria2"
+    server: "18.143.172.78"
+    port: 443
+    password: "qQe1z5kU8kN6SlKnDt9Ru3Qp"
+    sni: "vpn-sg-001.fastervpn.world"
+  - name: "🇸🇬239378 | ⚡️Telegram = t.me/S..."
+    type: "hysteria2"
+    server: "13.212.215.138"
+    port: 443
+    password: "qQe1z5kU8kN6SlKnDt9Ru3Qp"
+    sni: "vpn-sg-001.fastervpn.world"
   - name: "🇸🇬【亚洲】新加坡01丨直连"
     server: "172.104.167.78"
     port: 20000
@@ -6869,6 +7580,54 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: "ios"
     servername: "www.shopify.com"
+  - name: "🇸🇬 新加坡 | SGP #2"
+    type: "vless"
+    server: "13.214.208.169"
+    port: 443
+    uuid: "7e68e32f-8015-4f37-9082-70e8b0b58043"
+    udp: true
+    tls: true
+    servername: "artobs.myttem.com"
+    flow: "xtls-rprx-vision"
+  - name: "🇸🇬 新加坡 | SGP #3"
+    type: "vless"
+    server: "165.22.99.110"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
+  - name: "🇸🇬 新加坡 | SGP #4"
+    type: "vless"
+    server: "167.71.203.125"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
+  - name: "🇸🇬 新加坡 | SGP #5"
+    type: "vless"
+    server: "178.128.125.110"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
   - name: "🇸🇬[www.v2nodes.com] vless-SG #1"
     type: "vless"
     server: "kozel.cc.cd"
@@ -6895,6 +7654,15 @@ proxies:
       path: "/wsfp=chrome"
       headers:
         Host: "cdn.plumstatic.com"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
+    type: "vless"
+    server: "5.34.177.164"
+    port: 443
+    uuid: "ca678d26-5435-4d13-b378-06c4c3b070ff"
+    udp: true
+    tls: true
+    servername: "gateway.icloud.com"
+    flow: "xtls-rprx-vision"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-7..."
     type: "vless"
     server: "162.159.152.4"
@@ -6919,6 +7687,28 @@ proxies:
       path: "/fp=chromesecurity=tls"
       headers:
         Host: "rAyAn-007.mAxImA.DpDnS.OrG"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+    type: "vless"
+    server: "104.18.109.147"
+    port: 2052
+    uuid: "c29d39bd-92a4-45db-bb61-56013998617c"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/Telegram-XV2ry2?ed=2048"
+      headers:
+        Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
+    type: "vless"
+    server: "104.16.244.34"
+    port: 2053
+    uuid: "97514cec-cf70-42b1-9743-3f89122adc8e"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/?ed=2560fp=chromesecurity=tls"
+      headers:
+        Host: "cffq.pages.dev"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-8..._IPV4"
     type: "vless"
     server: "www.visa.com"
@@ -6932,7 +7722,7 @@ proxies:
       path: "/fp=chrome"
       headers:
         Host: "v4-77j.pages.dev"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #2 #2"
     type: "vless"
     server: "www.gov.se"
     port: 8080
@@ -6943,7 +7733,29 @@ proxies:
       path: "/"
       headers:
         Host: "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #3"
+    type: "vless"
+    server: "www.gov.se"
+    port: 8080
+    uuid: "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #1 #2"
+    type: "vless"
+    server: "104.26.13.31"
+    port: 8080
+    uuid: "3e06b1db-2efb-446e-ba2d-68850dfd2f9d"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-2... #2"
     type: "vless"
     server: "104.26.13.31"
     port: 8080
@@ -6967,7 +7779,7 @@ proxies:
       short-id: "d819a4be9016"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
-  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #1"
+  - name: "🇸🇬[www.v2nodes.com] vless-SG-1... #1 #2"
     type: "vless"
     server: "134.185.81.5"
     port: 47881
@@ -7522,6 +8334,12 @@ proxies:
     password: "aeMYG6D9j9a9WwKELztMbmoo"
     sni: "www.microsoft.com"
     skip-cert-verify: true
+  - name: "🇺🇸US_12|3.5MB/s"
+    type: "hysteria2"
+    server: "84.32.54.215"
+    port: 443
+    password: "ed27e986-9002-4e0a-aa2a-4e278afa4ebc"
+    sni: "hy-us-102-154.w-mebel.pro"
   - name: "🇺🇸【北美洲】美国01原生丨直连【2x】"
     server: "172.235.36.105"
     port: 20000
@@ -7632,12 +8450,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
     udp: true
-  - name: "🇺🇸[www.v2nodes.com] ss-US-1620... #2"
-    cipher: "chacha20-ietf-poly1305"
-    password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
-    port: 42878
-    server: "23.230.52.119"
-    type: "ss"
   - name: "zhuhai.uk 🇺🇸美国 08 #3"
     type: "ss"
     server: "129.146.200.42"
@@ -7851,6 +8663,45 @@ proxies:
     udp: true
     sni: "186.241.106.5"
     skip-cert-verify: true
+  - name: "🇺🇸 美国 | USA #9"
+    type: "trojan"
+    server: "104.26.7.37"
+    port: 443
+    password: "d0298536-d670-4045-bbb1-ddd5ea68683e"
+    udp: true
+    sni: "azadnet-4tt.pages.dev"
+    skip-cert-verify: true
+  - name: "🇺🇸 美国 | USA #9 #2"
+    password: "d0298536-d670-4045-bbb1-ddd5ea68683e"
+    port: 443
+    server: "104.26.7.37"
+    skip-cert-verify: true
+    sni: "azadnet-4tt.pages.dev"
+    type: "trojan"
+  - name: "🇺🇸 美国 | USA 9"
+    type: "trojan"
+    server: "104.26.7.37"
+    port: 443
+    password: "d0298536-d670-4045-bbb1-ddd5ea68683e"
+    udp: true
+    sni: "azadnet-4tt.pages.dev"
+    skip-cert-verify: true
+    network: "ws"
+    ws-opts:
+      path: "/azadnet-4tt.pages.dev/?ed=2560"
+      headers:
+        Host: "azadnet-4tt.pages.dev"
+  - name: "🇺🇸 美国 | USA 9 #2"
+    network: "ws"
+    password: "d0298536-d670-4045-bbb1-ddd5ea68683e"
+    port: 443
+    server: "104.26.7.37"
+    skip-cert-verify: true
+    sni: "azadnet-4tt.pages.dev"
+    type: "trojan"
+    udp: true
+    ws-opts:
+      path: "/"
   - name: "🇺🇸[www.v2nodes.com] trojan-US-..."
     type: "trojan"
     server: "172.86.126.128"
@@ -8317,7 +9168,7 @@ proxies:
     udp: true
     tls: true
     servername: "eeeeeeee.oooo-2.ccwu.cc"
-  - name: "🇺🇸 美国 | USA #9"
+  - name: "🇺🇸 美国 | USA #10"
     type: "vless"
     server: "199.102.217.41"
     port: 443
@@ -8325,7 +9176,7 @@ proxies:
     udp: true
     tls: true
     servername: "www.microsoft.com"
-  - name: "🇺🇸 美国 | USA #10"
+  - name: "🇺🇸 美国 | USA #11"
     type: "vless"
     server: "104.224.47.81"
     port: 443
@@ -8339,6 +9190,19 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇺🇸 美国 | USA #1"
     type: "vless"
+    server: "104.194.79.122"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
+  - name: "🇺🇸 美国 | USA #1 #2"
+    type: "vless"
     server: "104.224.47.81"
     port: 443
     uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
@@ -8347,6 +9211,19 @@ proxies:
     servername: "crops-video.download"
     flow: "xtls-rprx-vision"
   - name: "🇺🇸 美国 | USA #2 #2"
+    type: "vless"
+    server: "117.55.231.208"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
+  - name: "🇺🇸 美国 | USA #2 #3"
     type: "vless"
     server: "164.5.225.118"
     port: 443
@@ -8357,6 +9234,14 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇺🇸 美国 | USA #3 #2"
     type: "vless"
+    server: "153.52.85.204"
+    port: 443
+    uuid: "618f55cd-951d-411e-aa0f-ef8adc64930b"
+    udp: true
+    tls: true
+    servername: "142be7t.us17.nodegate.club"
+  - name: "🇺🇸 美国 | USA #3 #3"
+    type: "vless"
     server: "164.5.225.119"
     port: 443
     uuid: "fa68695f-0b9a-444b-9c7a-654cdc44203d"
@@ -8366,6 +9251,14 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇺🇸 美国 | USA #4 #2"
     type: "vless"
+    server: "153.56.230.6"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "0592efg.us8.h1clayd.click"
+  - name: "🇺🇸 美国 | USA #4 #3"
+    type: "vless"
     server: "usa3.nfnpx.online"
     port: 443
     uuid: "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
@@ -8374,6 +9267,19 @@ proxies:
     servername: "usa3.nfnpx.online"
     flow: "xtls-rprx-vision"
   - name: "🇺🇸 美国 | USA #5 #2"
+    type: "vless"
+    server: "43.174.195.1"
+    port: 443
+    uuid: "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+    udp: true
+    tls: true
+    servername: "proxytunnel-3uq.pages.dev"
+    network: "ws"
+    ws-opts:
+      path: "/fp=chrome"
+      headers:
+        Host: "proxytunnel-3uq.pages.dev"
+  - name: "🇺🇸 美国 | USA #5 #3"
     type: "vless"
     server: "qqqqqqq.33-02.kdns.fr"
     port: 443
@@ -8388,6 +9294,19 @@ proxies:
         Host: "qqqqqqq.33-02.kdns.fr"
   - name: "🇺🇸 美国 | USA #6 #2"
     type: "vless"
+    server: "qqqqqqq.33-02.kdns.fr"
+    port: 443
+    uuid: "8b10a8a5-3761-4e56-ada9-f1b989c47fde"
+    udp: true
+    tls: true
+    servername: "qqqqqqq.33-02.kdns.fr"
+    network: "ws"
+    ws-opts:
+      path: "/WszDPCAg5aSGUcUART0iRzqafp=chrome"
+      headers:
+        Host: "qqqqqqq.33-02.kdns.fr"
+  - name: "🇺🇸 美国 | USA #6 #3"
+    type: "vless"
     server: "us-tube-01.kolhoz.fuck-rkn.xyz"
     port: 443
     uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
@@ -8395,6 +9314,26 @@ proxies:
     tls: true
     servername: "crops-video.download"
     flow: "xtls-rprx-vision"
+  - name: "🇺🇸 美国 | USA #8 #2"
+    type: "vless"
+    server: "clash.zehh.de5.net"
+    port: 443
+    uuid: "753c69a3-c2c5-42fc-b212-d65be44eff11"
+    udp: true
+    tls: true
+    servername: "gateway.icloud.com"
+    flow: "xtls-rprx-vision"
+  - name: "🇺🇸 美国 | USA 4"
+    type: "vless"
+    server: "153.56.230.6"
+    port: 443
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    udp: true
+    tls: true
+    servername: "0592efg.us8.h1clayd.click"
+    network: "grpc"
+    grpc-opts:
+      grpc-service-name: "99f2107b03f8"
   - name: "🇺🇸US_2|2.3MB/s"
     type: "vless"
     server: "u88s.trx166.com"
@@ -8410,6 +9349,15 @@ proxies:
         Host: "u88s.trx166.com"
   - name: "🇺🇸[www.v2nodes.com] vless-US-1..."
     type: "vless"
+    server: "104.224.47.81"
+    port: 443
+    uuid: "3fca127d-f515-4afe-8742-32478fc784e4"
+    udp: true
+    tls: true
+    servername: "crops-video.download"
+    flow: "xtls-rprx-vision"
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #2"
+    type: "vless"
     server: "47.77.239.41"
     port: 443
     uuid: "cb42c4e1-bf58-4236-b2ca-80683b1f2562"
@@ -8417,7 +9365,16 @@ proxies:
     tls: true
     servername: "47.77.239.41"
     flow: "xtls-rprx-vision"
-  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #2"
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #1"
+    type: "vless"
+    server: "47.77.239.41"
+    port: 443
+    uuid: "cb42c4e1-bf58-4236-b2ca-80683b1f2562"
+    udp: true
+    tls: true
+    servername: "47.77.239.41"
+    flow: "xtls-rprx-vision"
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #2 #2"
     type: "vless"
     server: "153.56.230.6"
     port: 443
@@ -8429,6 +9386,14 @@ proxies:
     grpc-opts:
       grpc-service-name: "99f2107b03f8"
   - name: "🇺🇸[www.v2nodes.com] vless-US-1... #3"
+    type: "vless"
+    server: "199.102.217.41"
+    port: 443
+    uuid: "eafa9bd1-1cad-4815-9cdf-6a44b30f18d6"
+    udp: true
+    tls: true
+    servername: "www.microsoft.com"
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #4"
     type: "vless"
     server: "199.102.217.41"
     port: 443
@@ -8453,7 +9418,7 @@ proxies:
       path: "/ws"
       headers:
         Host: "itunes.apple.com"
-  - name: "🇺🇸 美国 | USA #11"
+  - name: "🇺🇸 美国 | USA #12"
     type: "vless"
     server: "3x.peanutblog.de5.net"
     port: 2083
@@ -8466,7 +9431,20 @@ proxies:
       path: "/kjaiefjnamkc"
       headers:
         Host: "3x.peanutblog.de5.net"
-  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #1"
+  - name: "🇺🇸 美国 | USA #7 #2"
+    type: "vless"
+    server: "3x.peanutblog.de5.net"
+    port: 2083
+    uuid: "a81f80c6-b66a-475d-b7c2-bf6b959e8b91"
+    udp: true
+    tls: true
+    servername: "3x.peanutblog.de5.net"
+    network: "ws"
+    ws-opts:
+      path: "/kjaiefjnamkcfp=chrome"
+      headers:
+        Host: "3x.peanutblog.de5.net"
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #1 #2"
     type: "vless"
     server: "cdn.crackerbinam.org"
     port: 2083
@@ -8479,6 +9457,30 @@ proxies:
       path: "/connect-a7b2fp=chrome"
       headers:
         Host: "cdn.crackerbinam.org"
+  - name: "🇺🇸[www.v2nodes.com] vless-US-1... #2 #3"
+    type: "vless"
+    server: "cdn.crackerbinam.org"
+    port: 2083
+    uuid: "47525ee4-b128-444a-bcc6-95917b5e2053"
+    udp: true
+    tls: true
+    servername: "cdn.crackerbinam.org"
+    network: "ws"
+    ws-opts:
+      path: "/connect-a7b2fp=chrome"
+      headers:
+        Host: "cdn.crackerbinam.org"
+  - name: "🇺🇸US_13|4.0MB/s"
+    type: "vless"
+    server: "cloudflare-dns.com"
+    port: 2095
+    uuid: "86c50e3a-5b87-49dd-bd20-03c7f2735e40"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "openapi.letmeshow.dpdns.org"
   - name: "zhuhai.uk 🇺🇸美国 134"
     type: "vless"
     server: "103.24.207.130"
@@ -8734,7 +9736,7 @@ proxies:
       path: "/"
       headers:
         Host: "www.darkroom.lol"
-  - name: "🇺🇸 美国 | USA #12"
+  - name: "🇺🇸 美国 | USA #13"
     type: "vmess"
     server: "192.220.0.57"
     port: 8080
@@ -8801,45 +9803,52 @@ proxies:
       path: "/"
       headers:
         Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
-  - name: "🇺🇸 美国 | USA #13"
-    type: "vmess"
-    server: "172.245.106.236"
-    port: 23567
-    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
-    alterId: 0
-    cipher: "auto"
-  - name: "🇺🇸 美国 | USA #8 #2"
-    type: "vmess"
-    server: "172.245.106.236"
-    port: 23567
-    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
-    alterId: 0
-    cipher: "auto"
-  - name: "🇺🇸 美国 | USA #8 #3"
-    network: "http"
-    port: 23567
-    server: "172.245.106.236"
-    skip-cert-verify: true
-    tls: false
-    type: "vmess"
-    udp: true
-    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
-    cipher: "auto"
   - name: "🇺🇸 美国 | USA #14"
     type: "vmess"
     server: "172.245.106.236"
-    port: 52080
-    uuid: "069b590d-895b-4707-bf71-7c204c3f6e77"
+    port: 23567
+    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
     alterId: 0
     cipher: "auto"
-  - name: "🇺🇸 美国 | USA #7 #2"
+  - name: "🇺🇸 美国 | USA #10 #2"
+    type: "vmess"
+    server: "172.245.106.236"
+    port: 23567
+    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
+    alterId: 0
+    cipher: "auto"
+  - name: "🇺🇸 美国 | USA #10 #3"
+    network: "http"
+    port: 23567
+    server: "172.245.106.236"
+    skip-cert-verify: true
+    tls: false
+    type: "vmess"
+    udp: true
+    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
+    cipher: "auto"
+  - name: "🇺🇸 美国 | USA #8 #3"
+    type: "vmess"
+    server: "172.245.106.236"
+    port: 23567
+    uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
+    alterId: 0
+    cipher: "auto"
+  - name: "🇺🇸 美国 | USA #15"
     type: "vmess"
     server: "172.245.106.236"
     port: 52080
     uuid: "069b590d-895b-4707-bf71-7c204c3f6e77"
     alterId: 0
     cipher: "auto"
-  - name: "🇺🇸 美国 | USA #7 #3"
+  - name: "🇺🇸 美国 | USA #11 #2"
+    type: "vmess"
+    server: "172.245.106.236"
+    port: 52080
+    uuid: "069b590d-895b-4707-bf71-7c204c3f6e77"
+    alterId: 0
+    cipher: "auto"
+  - name: "🇺🇸 美国 | USA #11 #3"
     network: "http"
     port: 52080
     server: "172.245.106.236"
@@ -8848,6 +9857,13 @@ proxies:
     type: "vmess"
     udp: true
     uuid: "069b590d-895b-4707-bf71-7c204c3f6e77"
+    cipher: "auto"
+  - name: "🇺🇸 美国 | USA #7 #3"
+    type: "vmess"
+    server: "172.245.106.236"
+    port: 52080
+    uuid: "069b590d-895b-4707-bf71-7c204c3f6e77"
+    alterId: 0
     cipher: "auto"
   - name: "zhuhai.uk 🇻🇳越南"
     type: "socks5"
@@ -8900,12 +9916,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "Xsy8Ox4yOV3xLlpxtjzs3X"
     udp: true
-  - name: "🇿🇦[www.v2nodes.com] ss-ZA-1333... #2"
-    cipher: "chacha20-ietf-poly1305"
-    password: "Xsy8Ox4yOV3xLlpxtjzs3X"
-    port: 16233
-    server: "102.133.165.160"
-    type: "ss"
   - name: "@OutlineReleasedKey #1"
     type: "hysteria2"
     server: "48.102.229.114"
@@ -8914,11 +9924,23 @@ proxies:
     sni: "der.substituteme.space"
   - name: "@OutlineReleasedKey #4"
     type: "hysteria2"
+    server: "pl.alderfield.apruxdomain.xyz"
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    sni: "pl.alderfield.apruxdomain.xyz"
+  - name: "@OutlineReleasedKey #4 #2"
+    type: "hysteria2"
     server: "se-reserv.alderfield.apruxdomain.xyz"
     port: 443
     password: "96c05d38-f509-4968-8970-4a11918983ec"
     sni: "se-reserv.alderfield.apruxdomain.xyz"
   - name: "@OutlineReleasedKey #5"
+    type: "hysteria2"
+    server: "se-reserv.alderfield.apruxdomain.xyz"
+    port: 443
+    password: "96c05d38-f509-4968-8970-4a11918983ec"
+    sni: "se-reserv.alderfield.apruxdomain.xyz"
+  - name: "@OutlineReleasedKey #5 #2"
     type: "hysteria2"
     server: "promo.betust.net"
     port: 443
@@ -8926,10 +9948,22 @@ proxies:
     skip-cert-verify: true
   - name: "@OutlineReleasedKey #6"
     type: "hysteria2"
+    server: "dc1.evilnet.lat"
+    port: 443
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    sni: "dc1.evilnet.lat"
+  - name: "@OutlineReleasedKey #6 #2"
+    type: "hysteria2"
     server: "5.35.89.180"
     port: 443
     password: "fb721937-6284-4892-9cbd-c3ba2cb66b4a"
     sni: "5-35-89-180.sslip.io"
+  - name: "@OutlineReleasedKey #8"
+    type: "hysteria2"
+    server: "promo.betust.net"
+    port: 443
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    skip-cert-verify: true
   - name: "@VPsave #2"
     type: "hysteria2"
     server: "pl.alderfield.apruxdomain.xyz"
@@ -9028,6 +10062,24 @@ proxies:
     port: 443
     password: "self"
     sni: "vps.wannian.fun"
+  - name: "🕹️12@oneclickvpnkeys"
+    type: "hysteria2"
+    server: "31.59.157.71"
+    port: 443
+    password: "fdffdc6d-5e23-4e7f-9158-45f7a691a1ca"
+    sni: "backup.medic-ml.ru"
+  - name: "🕹️31@oneclickvpnkeys"
+    type: "hysteria2"
+    server: "146.103.102.187"
+    port: 443
+    password: "9acefc01-f649-42f8-a09e-9d62414f140b"
+    sni: "docs.blog-forme.ru"
+  - name: "🕹️7@oneclickvpnkeys"
+    type: "hysteria2"
+    server: "78.17.215.224"
+    port: 443
+    password: "fdffdc6d-5e23-4e7f-9158-45f7a691a1ca"
+    sni: "ecg.medic-ml.ru"
   - name: "🚹11@oneclickvpnkeys"
     type: "hysteria2"
     server: "31.58.118.183"
@@ -9163,6 +10215,20 @@ proxies:
     port: 8443
     password: "0b396097d052915ef304b40d2bda6a2d"
     skip-cert-verify: true
+  - name: "برای اتصال دائمی جوین شو🫟 Tele..."
+    type: "hysteria2"
+    server: "49.12.106.247"
+    port: 8443
+    password: "psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY"
+    sni: "49.12.106.247"
+    obfs: "salamander"
+    obfs-password: "bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI"
+  - name: "🕹️3@oneclickvpnkeys"
+    type: "hysteria2"
+    server: "150.251.142.35"
+    port: 8443
+    password: "ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7"
+    sni: "speedtestmark.com"
   - name: "🩵+@Azarakhsh_Proxy+🩷"
     type: "hysteria2"
     server: "179.61.132.96"
@@ -9355,6 +10421,13 @@ proxies:
     port: 42848
     password: "04920673-035c-410d-94e4-5b1469d3fb6f"
     sni: "171.22.183.158"
+  - name: "@VPsave #3"
+    type: "hysteria2"
+    server: "192.9.179.140"
+    port: 51000
+    password: "8b1faf91-b14b-49fb-8b48-5e836d1969ce"
+    sni: "cn.cremedelamer.com"
+    skip-cert-verify: true
   - name: "@VPsave #1"
     type: "hysteria2"
     server: "192.9.179.140"
@@ -9371,6 +10444,84 @@ proxies:
     skip-cert-verify: true
     obfs: "salamander"
     obfs-password: "yrv38qwan34ik795"
+  - name: "🏳[www.v2nodes.com] ss- #8"
+    type: "ss"
+    server: "102.133.165.160"
+    port: 16233
+    cipher: "chacha20-ietf-poly1305"
+    password: "Xsy8Ox4yOV3xLlpxtjzs3X"
+    udp: true
+  - name: "🏳[www.v2nodes.com] ss- #8 #2"
+    cipher: "chacha20-ietf-poly1305"
+    password: "Xsy8Ox4yOV3xLlpxtjzs3X"
+    port: 16233
+    server: "102.133.165.160"
+    type: "ss"
+  - name: "🏳[www.v2nodes.com] ss-"
+    type: "ss"
+    server: "186.190.215.251"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🏳[www.v2nodes.com] ss- #2"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    port: 19999
+    server: "186.190.215.251"
+    type: "ss"
+  - name: "🏳[www.v2nodes.com] ss- #1"
+    type: "ss"
+    server: "142.202.51.22"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🏳[www.v2nodes.com] ss- #1 #2"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    port: 19999
+    server: "142.202.51.22"
+    type: "ss"
+  - name: "🏳[www.v2nodes.com] ss- #2 #2"
+    type: "ss"
+    server: "185.176.206.9"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🏳[www.v2nodes.com] ss- #2 #3"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    port: 19999
+    server: "185.176.206.9"
+    type: "ss"
+  - name: "🏳[www.v2nodes.com] ss- #5"
+    type: "ss"
+    server: "185.164.175.81"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🏳[www.v2nodes.com] ss- #5 #2"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    port: 19999
+    server: "185.164.175.81"
+    type: "ss"
+  - name: "🏳[www.v2nodes.com] ss- #6"
+    type: "ss"
+    server: "138.199.55.243"
+    port: 19999
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    udp: true
+  - name: "🏳[www.v2nodes.com] ss- #6 #2"
+    cipher: "aes-256-gcm"
+    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    port: 19999
+    server: "138.199.55.243"
+    type: "ss"
   - name: "github.com/freefq - 广东省江门市移动 8"
     type: "ss"
     server: "service.ouluyun9803.com"
@@ -9392,6 +10543,19 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "d6105bbd-be0d-45b2-82ad-31fd1071c1d2"
     udp: true
+  - name: "🏳[www.v2nodes.com] ss- #7"
+    type: "ss"
+    server: "23.230.52.119"
+    port: 42878
+    cipher: "chacha20-ietf-poly1305"
+    password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
+    udp: true
+  - name: "🏳[www.v2nodes.com] ss- #7 #2"
+    cipher: "chacha20-ietf-poly1305"
+    password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
+    port: 42878
+    server: "23.230.52.119"
+    type: "ss"
   - name: "vps-trojan-ws-cf"
     type: "trojan"
     server: "3x-sub.linzhonghong.com"
@@ -9495,7 +10659,29 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+  - name: "🏳[www.v2nodes.com] vless- #5"
+    type: "vless"
+    server: "136.176.68.34"
+    port: 443
+    uuid: "dbf3f074-3b18-43f3-b82a-debd8c879c69"
+    udp: true
+    tls: true
+    servername: "www.apple.com"
+    flow: "xtls-rprx-vision"
   - name: "🏳[www.v2nodes.com] vless- #6"
+    type: "vless"
+    server: "cdn2.plumstatic.com"
+    port: 443
+    uuid: "c9c0a897-3a9a-461d-9185-50654ed88180"
+    udp: true
+    tls: true
+    servername: "cdn2.plumstatic.com"
+    network: "ws"
+    ws-opts:
+      path: "/wsfp=chrome"
+      headers:
+        Host: "cdn2.plumstatic.com"
+  - name: "🏳[www.v2nodes.com] vless- #6 #2"
     type: "vless"
     server: "136.176.68.34"
     port: 443
@@ -9505,6 +10691,19 @@ proxies:
     servername: "www.apple.com"
     flow: "xtls-rprx-vision"
   - name: "🏳[www.v2nodes.com] vless- #7"
+    type: "vless"
+    server: "wallweb-f078.shipzo.tech"
+    port: 443
+    uuid: "781d1198-acd2-4aa9-a823-6452b469a330"
+    udp: true
+    tls: true
+    servername: "wallweb-f078.shipzo.tech"
+    network: "ws"
+    ws-opts:
+      path: "/vlessfp=chrome"
+      headers:
+        Host: "wallweb-f078.shipzo.tech"
+  - name: "🏳[www.v2nodes.com] vless- #7 #2"
     type: "vless"
     server: "cdn2.plumstatic.com"
     port: 443
@@ -9541,7 +10740,7 @@ proxies:
       path: "/Telegram-XV2ry2?ed=2048"
       headers:
         Host: "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
-  - name: "🏳[www.v2nodes.com] vless- #5"
+  - name: "🏳[www.v2nodes.com] vless- #5 #2"
     type: "vless"
     server: "185.125.50.21"
     port: 2053
@@ -9549,6 +10748,26 @@ proxies:
     udp: true
     tls: true
     servername: "185.125.50.21"
+    flow: "xtls-rprx-vision"
+  - name: "🏳[www.v2nodes.com] vless- #9"
+    type: "vless"
+    server: "8.6.112.86"
+    port: 8080
+    uuid: "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "free.nadun.store"
+  - name: "🏳[www.v2nodes.com] vless- #11 #2"
+    type: "vless"
+    server: "148.135.86.162"
+    port: 10000
+    uuid: "327b1113-049e-4256-8d72-8815643dbb65"
+    udp: true
+    tls: true
+    servername: "addons.mozilla.org"
     flow: "xtls-rprx-vision"
   - name: "🏳[www.v2nodes.com] vless- #13"
     type: "vless"
@@ -9559,7 +10778,18 @@ proxies:
     tls: true
     servername: "addons.mozilla.org"
     flow: "xtls-rprx-vision"
-  - name: "🏳[www.v2nodes.com] vless- #9"
+  - name: "🏳[www.v2nodes.com] vless- #8 #2"
+    type: "vless"
+    server: "13.140.56.100"
+    port: 14430
+    uuid: "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
+    udp: true
+    network: "ws"
+    ws-opts:
+      path: "/vless"
+      headers:
+        Host: "13.140.56.100"
+  - name: "🏳[www.v2nodes.com] vless- #9 #2"
     type: "vless"
     server: "13.140.56.100"
     port: 14430
@@ -9589,7 +10819,7 @@ proxies:
     udp: true
     tls: true
     servername: "swdist.apple.com"
-  - name: "剩余流量：355.92 GB"
+  - name: "剩余流量：354.3 GB"
     type: "vless"
     server: "free.fugui.lol"
     port: 47396
@@ -9604,6 +10834,12 @@ proxies:
       public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
       short-id: "fa514b83"
       support-x25519mlkem768: "true"
+  - name: "🏳[www.v2nodes.com] vless- #4 #2"
+    type: "vless"
+    server: "159.195.207.238"
+    port: 49313
+    uuid: "855c7aaa-e7d6-463e-971e-d36032744428"
+    udp: true
   - name: "防范境外势力渗透"
     type: "vmess"
     server: "127.0.0.53"
@@ -9803,6 +11039,9 @@ proxy-groups:
       - "zhuhai.uk 🇦🇪阿联酋 01 #3"
       - "zhuhai.uk 🇦🇪阿联酋 02 #3"
       - "🇦🇪[www.v2nodes.com] vless-AE-1..."
+      - "🇦🇪[www.v2nodes.com] vless-AE-1... #2"
+      - "🇦🇪[www.v2nodes.com] vless-AE-1... #1"
+      - "🇦🇪[www.v2nodes.com] vless-AE-1... #2 #2"
       - "🇦🇱 阿尔巴尼亚 Global 05"
       - "🇦🇱[www.v2nodes.com] ss-AL-1490..."
       - "🇦🇱[www.v2nodes.com] ss-AL-1490... #2"
@@ -9865,30 +11104,29 @@ proxy-groups:
       - "zhuhai.uk 🇨🇦加拿大 11"
       - "zhuhai.uk 🇨🇦加拿大 11 #2"
       - "🇨🇦 加拿大 | CAN"
-      - "🇨🇦 加拿大 | CAN #2"
       - "🇨🇦 加拿大 | CAN #1"
-      - "🇨🇦 加拿大 | CAN #1 #2"
       - "zhuhai.uk 🇨🇦加拿大 02"
       - "zhuhai.uk 🇨🇦加拿大 02 #2"
       - "zhuhai.uk 🇨🇦加拿大 03 #3"
       - "zhuhai.uk 🇨🇦加拿大 03 #4"
+      - "🇨🇦 加拿大 | CAN #1 #2"
       - "🇨🇦[www.v2nodes.com] vless-CA-1..."
       - "zhuhai.uk 🇨🇦加拿大 01 #2"
       - "zhuhai.uk 🇨🇦加拿大 01 #3"
       - "zhuhai.uk 🇨🇦加拿大 01 #4"
       - "zhuhai.uk 🇨🇦加拿大 04 #4"
-      - "🇨🇦 加拿大 | CAN #2 #2"
-      - "🇨🇦 加拿大 | CAN #2 #3"
+      - "🇨🇦 加拿大 | CAN #2"
       - "🇨🇭[www.v2nodes.com] ss-CH-1615..."
       - "🇨🇭[www.v2nodes.com] ss-CH-1615... #2"
+      - "🇨🇭[www.v2nodes.com] ss-CH-1615... #3"
       - "🇨🇭[www.v2nodes.com] ss-CH-1615... #1"
-      - "🇨🇭[www.v2nodes.com] ss-CH-1615... #1 #2"
       - "🇨🇭[www.v2nodes.com] ss-CH-1616..."
       - "🇨🇭[www.v2nodes.com] ss-CH-1616... #2"
       - "zhuhai.uk 🇨🇭瑞士"
       - "🇨🇭 瑞士 | CHE"
       - "🇨🇭 瑞士 | CHE #1"
       - "🇨🇭 瑞士 | CHE #2"
+      - "🇨🇭CH_1|1.4MB/s"
       - "zhuhai.uk 🇨🇿捷克 01"
       - "zhuhai.uk 🇨🇿捷克 02"
       - "🇩🇪DE_4|3.9MB/s"
@@ -9907,10 +11145,12 @@ proxy-groups:
       - "🇩🇪 德国 | DEU #8"
       - "🇩🇪 德国 | DEU #1"
       - "🇩🇪 德国 | DEU #2 #2"
+      - "🇩🇪 德国 | DEU #2 #3"
       - "🇩🇪 德国 | DEU #3 #2"
       - "🇩🇪 德国 | DEU #4 #2"
       - "🇩🇪[www.v2nodes.com] ss-DE-1622..."
       - "🇩🇪[www.v2nodes.com] ss-DE-1624..."
+      - "🇩🇪[www.v2nodes.com] ss-DE-1624... #1"
       - "🇩🇪[www.v2nodes.com] ss-DE-4959..."
       - "🇩🇪_DE_德国_IPV4"
       - "🇩🇪_DE_德国_IPV4 (2)"
@@ -9952,28 +11192,46 @@ proxy-groups:
       - "zhuhai.uk 🇩🇪德国 09 #3"
       - "🇩🇪 德国 | DEU #10"
       - "🇩🇪 德国 | DEU #11"
+      - "🇩🇪 德国 | DEU #4 #3"
       - "🇩🇪 德国 | DEU #6 #2"
+      - "🇩🇪 德国 | DEU #6 #3"
       - "🇩🇪 德国 | DEU #7 #2"
+      - "🇩🇪 德国 | DEU #7 #3"
       - "🇩🇪 德国 | DEU #8 #2"
+      - "🇩🇪 德国 | DEU #8 #3"
       - "🇩🇪 德国 | DEU #9 #2"
+      - "🇩🇪 德国 | DEU #9 #3"
+      - "🇩🇪 德国 | DEU 9"
+      - "🇩🇪DE_6|1.2MB/s"
+      - "🇩🇪DE_7|3.2MB/s"
       - "🇩🇪[www.v2nodes.com] vless-DE-1..."
-      - "🇩🇪[www.v2nodes.com] vless-DE-1... #1"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #2"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #1"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #1 #2"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #2 #2"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #2 #3"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #5"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #6"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #7"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #8"
       - "zhuhai.uk 🇩🇪德国 01"
       - "zhuhai.uk 🇩🇪德国 03 #4"
       - "🇩🇪 德国 | DEU #5 #2"
-      - "🇩🇪[www.v2nodes.com] vless-DE-1... #4"
+      - "🇩🇪 德国 | DEU #5 #3"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #4 #2"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #5 #2"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #7 #2"
       - "🇩🇪 德国 | DEU #12"
       - "🇩🇪DE_1|1.2MB/s"
       - "zhuhai.uk 🇩🇪德国 01 #2"
       - "zhuhai.uk 🇩🇪德国 10 #3"
       - "zhuhai.uk 🇩🇪德国 11 #3"
+      - "🇩🇪 德国 | DEU #3 #3"
       - "zhuhai.uk 🇩🇪德国 02 #2"
       - "德国1 免费线路 1x"
-      - "🇩🇪[www.v2nodes.com] vless-DE-1... #6"
+      - "🇩🇪[www.v2nodes.com] vless-DE-1... #6 #2"
       - "🇩🇪 德国 | DEU #13"
       - "zhuhai.uk 🇩🇪德国 01 #3"
       - "zhuhai.uk 🇩🇪德国 01 #4"
@@ -9992,6 +11250,7 @@ proxy-groups:
       - "zhuhai.uk 🇪🇪爱沙尼亚 02 #3"
       - "🇪🇪 爱沙尼亚 | EST"
       - "🇪🇪 爱沙尼亚 | EST #1"
+      - "🇪🇪 爱沙尼亚 | EST #2"
       - "zhuhai.uk 🇪🇪爱沙尼亚 01 #2"
       - "zhuhai.uk 🇪🇪爱沙尼亚 01 #3"
       - "🇪🇸[www.v2nodes.com] ss-ES-1443..."
@@ -10040,12 +11299,15 @@ proxy-groups:
       - "🇫🇮[www.v2nodes.com] ss-FI-1621... #2"
       - "zhuhai.uk 🇫🇮芬兰"
       - "zhuhai.uk 🇫🇮芬兰 #2"
+      - "🇫🇮FI_2|2.5MB/s"
+      - "🇫🇮FI_2|2.5MB/s #2"
       - "zhuhai.uk 🇫🇮芬兰 #3"
       - "zhuhai.uk 🇫🇮芬兰 01"
       - "zhuhai.uk 🇫🇮芬兰 02"
       - "zhuhai.uk 🇫🇮芬兰 03"
       - "zhuhai.uk 🇫🇮芬兰 146"
       - "🇫🇮FI_1|1.1MB/s"
+      - "🇫🇮FI_3|1.1MB/s"
       - "🇫🇮[www.v2nodes.com] vless-FI-1..."
       - "AhmadV2ray 🇫🇷"
       - "🇫🇷_FR_法国_IPV6"
@@ -10066,6 +11328,8 @@ proxy-groups:
       - "🇫🇷[www.v2nodes.com] ss-FR-1616..."
       - "🇫🇷[www.v2nodes.com] ss-FR-1616... #2"
       - "🇫🇷 法国 Oracle 02"
+      - "🇫🇷[www.v2nodes.com] trojan-FR-..."
+      - "🇫🇷[www.v2nodes.com] trojan-FR-... #2"
       - "zhuhai.uk 🇫🇷法国 01"
       - "zhuhai.uk 🇫🇷法国 01 #2"
       - "zhuhai.uk 🇫🇷法国 02"
@@ -10080,8 +11344,13 @@ proxy-groups:
       - "zhuhai.uk 🇫🇷法国 06"
       - "🇫🇷 法国 | FRA"
       - "🇫🇷 法国 | FRA #1"
+      - "🇫🇷 法国 | FRA #2"
+      - "🇫🇷FR_2|4.3MB/s"
+      - "🇫🇷FR_6|3.4MB/s"
+      - "🇫🇷[www.v2nodes.com] vless-FR-1..."
       - "🇫🇷[www.v2nodes.com] vless-FR-1... #1"
       - "zhuhai.uk 🇫🇷法国 01 #3"
+      - "🇫🇷FR_7|4.9MB/s"
       - "🇫🇷[www.v2nodes.com] vless-FR-1... #2"
       - "zhuhai.uk 🇬🇧英国 01"
       - "zhuhai.uk 🇬🇧英国 01 #2"
@@ -10104,11 +11373,10 @@ proxy-groups:
       - "🇬🇧[www.v2nodes.com] ss-GB-1247..."
       - "🇬🇧[www.v2nodes.com] ss-GB-1247... #2"
       - "🇬🇧[www.v2nodes.com] ss-GB-1602..."
-      - "🇬🇧[www.v2nodes.com] ss-GB-1602... #2"
       - "🇬🇧[www.v2nodes.com] ss-GB-1615..."
       - "🇬🇧[www.v2nodes.com] ss-GB-1615... #2"
+      - "🇬🇧[www.v2nodes.com] ss-GB-1615... #3"
       - "🇬🇧[www.v2nodes.com] ss-GB-1615... #1"
-      - "🇬🇧[www.v2nodes.com] ss-GB-1615... #1 #2"
       - "🇬🇧[www.v2nodes.com] ss-GB-1616..."
       - "🇬🇧[www.v2nodes.com] ss-GB-1616... #2"
       - "🇬🇧[www.v2nodes.com] ss-GB-1616... #1"
@@ -10117,7 +11385,10 @@ proxy-groups:
       - "zhuhai.uk 🇬🇧英国 02 #2"
       - "zhuhai.uk 🇬🇧英国 02 #3"
       - "🇬🇧[www.v2nodes.com] trojan-GB-..."
+      - "🇬🇧[www.v2nodes.com] trojan-GB-... #1"
+      - "🇬🇧[www.v2nodes.com] trojan-GB-... #1 #2"
       - "🇬🇧[www.v2nodes.com] trojan-GB-... #2"
+      - "🇬🇧[www.v2nodes.com] trojan-GB-... #3"
       - "zhuhai.uk 🇬🇧英国 01 #3"
       - "zhuhai.uk 🇬🇧英国 03 #2"
       - "zhuhai.uk 🇬🇧英国 05 #2"
@@ -10125,11 +11396,14 @@ proxy-groups:
       - "🇬🇧 英国 | GBR #1"
       - "🇬🇧[www.v2nodes.com] vless-GB-1..."
       - "🇬🇧 英国 | GBR #4"
+      - "🇬🇧 英国 | GBR #1 #2"
       - "zhuhai.uk 🇬🇧英国 07"
       - "🇬🇧[www.v2nodes.com] vless-GB-1... #1"
       - "英国1 免费线路 1x"
       - "zhuhai.uk 🇬🇧英国 01 #4"
       - "zhuhai.uk 🇬🇧英国 01 #5"
+      - "🇬🇧GB_2|3.5MB/s"
+      - "🇬🇧GB_2|3.5MB/s #2"
       - "zhuhai.uk 🇬🇧英国 04 #3"
       - "zhuhai.uk 🇬🇧英国 10"
       - "zhuhai.uk 🇬🇧英国 04 #4"
@@ -10184,7 +11458,6 @@ proxy-groups:
       - "zhuhai.uk 🇭🇰香港 01 #5"
       - "🇭🇰 香港 | HKG"
       - "🇭🇰 香港 | HKG #3"
-      - "🇭🇰 香港 | HKG #3 #2"
       - "zhuhai.uk 🇭🇰香港 02 #4"
       - "zhuhai.uk 🇭🇰香港 05 #4"
       - "zhuhai.uk 🇭🇰香港 06 #4"
@@ -10252,25 +11525,31 @@ proxy-groups:
       - "🇮🇹 意大利 | ITA #1"
       - "🇮🇹 意大利 | ITA #1 #2"
       - "🇮🇹 意大利 | ITA #10"
-      - "🇮🇹 意大利 | ITA #10 #2"
       - "🇮🇹 意大利 | ITA #2 #2"
       - "🇮🇹 意大利 | ITA #2 #3"
       - "🇮🇹 意大利 | ITA #3 #2"
       - "🇮🇹 意大利 | ITA #3 #3"
       - "🇮🇹 意大利 | ITA #4 #2"
       - "🇮🇹 意大利 | ITA #4 #3"
+      - "🇮🇹 意大利 | ITA #4 #4"
       - "🇮🇹 意大利 | ITA #5 #2"
       - "🇮🇹 意大利 | ITA #5 #3"
+      - "🇮🇹 意大利 | ITA #5 #4"
       - "🇮🇹 意大利 | ITA #6 #2"
       - "🇮🇹 意大利 | ITA #6 #3"
+      - "🇮🇹 意大利 | ITA #6 #4"
       - "🇮🇹 意大利 | ITA #7 #2"
       - "🇮🇹 意大利 | ITA #7 #3"
+      - "🇮🇹 意大利 | ITA #7 #4"
       - "🇮🇹 意大利 | ITA #8 #2"
       - "🇮🇹 意大利 | ITA #8 #3"
+      - "🇮🇹 意大利 | ITA #8 #4"
       - "🇮🇹 意大利 | ITA #9"
-      - "🇮🇹 意大利 | ITA #9 #2"
+      - "🇮🇹IT_6|2.7MB/s"
+      - "🇮🇹IT_6|2.7MB/s #2"
       - "🇮🇹[www.v2nodes.com] ss-IT-1597..."
-      - "🇮🇹[www.v2nodes.com] ss-IT-1597... #2"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #4"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #4 #2"
       - "🇮🇹_IT_意大利_IPV4"
       - "🇮🇹_IT_意大利_IPV4 (2)"
       - "🇮🇹_IT_意大利_IPV4 (3)"
@@ -10335,11 +11614,16 @@ proxy-groups:
       - "zhuhai.uk 🇯🇵日本 06 #4"
       - "日本1 免费线路 1x"
       - "zhuhai.uk 🇯🇵日本 01 #5"
+      - "🇯🇵JP_1|3.8MB/s"
+      - "🇯🇵JP_1|3.8MB/s #2"
       - "🇰🇷 韩国 | KOR"
+      - "🇰🇷 韩国 | KOR #1"
       - "zhuhai.uk 🇰🇷韩国 01"
       - "🇰🇷 韩国 LG"
       - "🇰🇷[www.v2nodes.com] ss-KR-1624..."
       - "🇰🇷[www.v2nodes.com] ss-KR-1624... #2"
+      - "🇰🇷[www.v2nodes.com] ss-KR-1126..."
+      - "🇰🇷[www.v2nodes.com] ss-KR-1126... #2"
       - "🇰🇷 韩国 G-Core 07"
       - "🇰🇷【亚洲】韩国01三网优化 2x"
       - "zhuhai.uk 🇰🇷韩国 02"
@@ -10347,55 +11631,7 @@ proxy-groups:
       - "🇰🇷 韩国 DACOM-PUBNETPLUS 03"
       - "🇰🇷 韩国 | KOR #2"
       - "🇰🇷 韩国 | KOR #3"
-      - "🇰🇷[www.v2nodes.com] vless-KR-1... #1"
-      - "🇰🇷[www.v2nodes.com] vless-KR-1..."
-      - "zhuhai.uk 🇰🇷韩国"
-      - "zhuhai.uk 🇰🇷韩国 #2"
-      - "🇱🇰 LK_31 #1"
-      - "🇱🇰[www.v2nodes.com] vless-LK-6..."
-      - "zhuhai.uk 🇱🇹立陶宛"
-      - "🇱🇹[www.v2nodes.com] vless-LT-1..."
-      - "🇱🇹[www.v2nodes.com] vless-LT-1... #1"
-      - "zhuhai.uk 🇱🇹立陶宛 #2"
-      - "zhuhai.uk 🇱🇻拉脱维亚 01"
-      - "zhuhai.uk 🇱🇻拉脱维亚 02"
-      - "zhuhai.uk 🇲🇩摩尔多瓦"
-      - "zhuhai.uk 🇲🇩摩尔多瓦 #2"
-      - "zhuhai.uk 🇲🇽墨西哥 02"
-      - "zhuhai.uk 🇲🇽墨西哥 02 #2"
-      - "zhuhai.uk 🇲🇽墨西哥 02 #3"
-      - "zhuhai.uk 🇲🇽墨西哥 03"
-      - "zhuhai.uk 🇲🇽墨西哥 06"
-      - "zhuhai.uk 🇲🇽墨西哥 01"
-      - "zhuhai.uk 🇲🇽墨西哥 01 #2"
-      - "zhuhai.uk 🇲🇽墨西哥 01 #3"
-      - "zhuhai.uk 🇲🇽墨西哥 04"
-      - "zhuhai.uk 🇲🇽墨西哥 05"
-      - "zhuhai.uk 🇲🇾马来西亚"
-      - "🇲🇾 马来西亚 | MYS"
-      - "🇲🇾[www.v2nodes.com] trojan-MY-..."
-      - "🇲🇾[www.v2nodes.com] trojan-MY-... #2"
-      - "🇲🇾[www.v2nodes.com] trojan-MY-... #1"
-      - "🇲🇾[www.v2nodes.com] trojan-MY-... #1 #2"
-      - "zhuhai.uk 🇲🇾马来西亚 #2"
-      - "🇲🇾 马来西亚 GB 03"
-      - "🇲🇾 马来西亚 GB 08"
-      - "🇲🇾 马来西亚 GB 10"
-      - "🇲🇾 马来西亚 GB 11"
-      - "zhuhai.uk 🇳🇬尼日利亚 02"
-      - "zhuhai.uk 🇳🇬尼日利亚 03"
-      - "zhuhai.uk 🇳🇬尼日利亚 04"
-      - "🇳🇬 尼日利亚 Melbikomas 11"
-      - "zhuhai.uk 🇳🇬尼日利亚 01"
-      - "🇳🇬 尼日利亚 Melbikomas 04"
-      - "zhuhai.uk 🇳🇱荷兰 05"
-      - "zhuhai.uk 🇳🇱荷兰 04"
-      - "🇳🇱[www.v2nodes.com] ss-NL-1510..."
-      - "🇳🇱[www.v2nodes.com] ss-NL-1510... #2"
-      - "🇳🇱[www.v2nodes.com] ss-NL-1625..."
-      - "🇳🇱[www.v2nodes.com] ss-NL-1625... #2"
-      - "🇳🇱[www.v2nodes.com] ss-NL-1400..."
-      - "🇳🇱[www.v2nodes.com] ss-NL-1400... #2"
+      - "🇰🇷 韩国 | KOR #2 #2"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

@@ -10907,7 +10907,7 @@ proxies:
     udp: true
     tls: true
     servername: "swdist.apple.com"
-  - name: "剩余流量：323.3 GB"
+  - name: "剩余流量：321 GB"
     type: "vless"
     server: "free.fugui.lol"
     port: 47396

@@ -144,7 +144,7 @@ proxies:
     port: 5003
     server: "51.222.155.32"
     type: "ss"
-  - name: "🇨🇦[www.v2nodes.com] ss-CA-1538..."
+  - name: "🏳[www.v2nodes.com] ss-"
     cipher: "aes-256-gcm"
     password: "zDNVedRFPQexG9v"
     port: 445
@@ -156,13 +156,13 @@ proxies:
     port: 19999
     server: "23.166.88.127"
     type: "ss"
-  - name: "🏳[www.v2nodes.com] ss-"
+  - name: "🇨🇭[www.v2nodes.com] ss-CH-1615..."
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "186.190.215.251"
     type: "ss"
-  - name: "🇨🇭[www.v2nodes.com] ss-CH-1615..."
+  - name: "🇨🇭[www.v2nodes.com] ss-CH-1615... #1"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
@@ -240,19 +240,19 @@ proxies:
     port: 19999
     server: "198.244.202.215"
     type: "ss"
-  - name: "🏳[www.v2nodes.com] ss- #1"
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1615..."
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "142.202.51.22"
     type: "ss"
-  - name: "🇬🇧[www.v2nodes.com] ss-GB-1615..."
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1615... #1"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "38.114.120.221"
     type: "ss"
-  - name: "🏳[www.v2nodes.com] ss- #2"
+  - name: "🇬🇧[www.v2nodes.com] ss-GB-1602..."
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
@@ -276,69 +276,62 @@ proxies:
     port: 443
     server: "141.98.101.178"
     type: "ss"
-  - name: "🇮🇹 意大利 | ITA #5"
+  - name: "🇮🇹 意大利 | ITA #1"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.72"
     type: "ss"
     udp: true
-  - name: "🇮🇹 意大利 | ITA #3"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1602..."
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.36"
     type: "ss"
-    udp: true
-  - name: "🇮🇹 意大利 | ITA #6"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #2"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.81"
     type: "ss"
-    udp: true
-  - name: "🇮🇹 意大利 | ITA #4"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #3"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.63"
     type: "ss"
-    udp: true
-  - name: "🇮🇹 意大利 | ITA #8"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #4"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.99"
     type: "ss"
-    udp: true
-  - name: "🇮🇹 意大利 | ITA #7"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #5"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.90"
     type: "ss"
-    udp: true
-  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #4"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #6"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.45"
     type: "ss"
-  - name: "🇮🇹 意大利 | ITA #2"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #7"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.27"
     type: "ss"
-    udp: true
-  - name: "🇮🇹IT_6|2.7MB/s"
+  - name: "🇮🇹[www.v2nodes.com] ss-IT-1619... #8"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
     server: "202.50.253.54"
     type: "ss"
-    udp: true
-  - name: "🏳[www.v2nodes.com] ss- #5"
+  - name: "🏳[www.v2nodes.com] ss- #2"
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
@@ -392,7 +385,13 @@ proxies:
     port: 19999
     server: "151.241.19.29"
     type: "ss"
-  - name: "🇳🇱[www.v2nodes.com] ss-NL-1564..."
+  - name: "🇳🇱[www.v2nodes.com] ss-NL-1565..."
+    cipher: "aes-256-gcm"
+    password: "iOaIXNsQXVIxwmkY"
+    port: 8388
+    server: "140.82.56.38"
+    type: "ss"
+  - name: "🏳[www.v2nodes.com] ss- #3"
     cipher: "chacha20-ietf-poly1305"
     password: "oZIoA69Q8yhcQV8ka3Pa3A"
     port: 8080
@@ -434,7 +433,7 @@ proxies:
     port: 8080
     server: "193.29.139.198"
     type: "ss"
-  - name: "🇳🇱[www.v2nodes.com] ss-NL-1452... #5"
+  - name: "🏳[www.v2nodes.com] ss- #4"
     cipher: "chacha20-ietf-poly1305"
     password: "k1dBOmOB4oqi7Ump37a1bQ"
     port: 8080
@@ -452,31 +451,13 @@ proxies:
     port: 8080
     server: "178.83.185.156"
     type: "ss"
-  - name: "🇳🇱[www.v2nodes.com] ss-NL-6585..."
-    cipher: "chacha20-ietf-poly1305"
-    password: "k1dBOmOB4oqi7Ump37a1bQ"
-    port: 8080
-    server: "82.38.31.194"
-    type: "ss"
-  - name: "🇳🇱[www.v2nodes.com] ss-NL-3790..."
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    port: 8080
-    server: "82.38.31.62"
-    type: "ss"
-  - name: "🇳🇱[www.v2nodes.com] ss-NL-2426..."
-    cipher: "chacha20-ietf-poly1305"
-    password: "oZIoA69Q8yhcQV8ka3Pa3A"
-    port: 8080
-    server: "82.38.31.66"
-    type: "ss"
   - name: "🇷🇺[www.v2nodes.com] ss-RU-1163..."
     cipher: "chacha20-ietf-poly1305"
     password: "VVlAff77CnAU43Aoc5j15Y"
     port: 5112
     server: "90.156.203.62"
     type: "ss"
-  - name: "🏳[www.v2nodes.com] ss- #6"
+  - name: "🇸🇪[www.v2nodes.com] ss-SE-1615..."
     cipher: "aes-256-gcm"
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     port: 19999
@@ -500,7 +481,7 @@ proxies:
     port: 19999
     server: "149.88.107.47"
     type: "ss"
-  - name: "🏳[www.v2nodes.com] ss- #7"
+  - name: "🇺🇸[www.v2nodes.com] ss-US-1620..."
     cipher: "chacha20-ietf-poly1305"
     password: "ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu"
     port: 42878
@@ -512,7 +493,7 @@ proxies:
     port: 443
     server: "102.37.156.224"
     type: "ss"
-  - name: "🏳[www.v2nodes.com] ss- #8"
+  - name: "🏳[www.v2nodes.com] ss- #5"
     cipher: "chacha20-ietf-poly1305"
     password: "Xsy8Ox4yOV3xLlpxtjzs3X"
     port: 16233
@@ -539,26 +520,23 @@ proxies:
     ws-opts:
       path: "/"
   - name: "🇩🇪[www.v2nodes.com] trojan-DE-..."
+    network: "tcp"
     password: "ca71cf46-cebd-42f1-8c1f-42f60dac6246"
     port: 20003
     server: "sclass-c2.catcat321.com"
     sni: "hk.catxstar.com"
     type: "trojan"
-  - name: "🇫🇷[www.v2nodes.com] trojan-FR-..."
-    password: "5GLNLmNZFM"
-    port: 2083
-    server: "159.194.246.98"
+  - name: "🇫🇮[www.v2nodes.com] trojan-FI-..."
+    network: "ws"
+    password: "ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs"
+    port: 443
+    server: "5.222.50.86"
     skip-cert-verify: false
-    sni: "159.194.246.98"
+    sni: "5.222.50.86"
     type: "trojan"
+    ws-opts:
+      path: "/"
   - name: "🇬🇧[www.v2nodes.com] trojan-GB-..."
-    password: "5GLNLmNZFM"
-    port: 2095
-    server: "159.194.246.98"
-    skip-cert-verify: false
-    sni: "159.194.246.98"
-    type: "trojan"
-  - name: "🇬🇧[www.v2nodes.com] trojan-GB-... #1"
     network: "ws"
     password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
     port: 443
@@ -593,16 +571,6 @@ proxies:
     port: 443
     server: "47.250.84.25"
     type: "trojan"
-  - name: "🇹🇼[www.v2nodes.com] trojan-TW-..."
-    network: "ws"
-    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
-    port: 443
-    server: "zhilegelian444.bpca2026.top"
-    skip-cert-verify: true
-    sni: "zhilegelian444.bpca2026.top"
-    type: "trojan"
-    ws-opts:
-      path: "/"
   - name: "🇺🇸[www.v2nodes.com] trojan-US-..."
     network: "ws"
     password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
@@ -613,21 +581,16 @@ proxies:
     type: "trojan"
     ws-opts:
       path: "/"
-  - name: "🇮🇹 意大利 | ITA #1"
-    cipher: "aes-256-gcm"
-    password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    port: 19999
-    server: "202.50.253.18"
-    type: "ss"
-    udp: true
-  - name: "🇲🇾 马来西亚 | MYS #1"
-    cipher: "aes-256-cfb"
-    password: "amazonskr05"
+  - name: "台湾1|@ripaojiedian"
+    network: "tcp"
+    password: "918cca0d-641f-4160-b3d2-1e48c15d1dd0"
     port: 443
-    server: "47.250.88.209"
-    type: "ss"
+    server: "zhilegelian444.bpca2026.top"
+    skip-cert-verify: true
+    sni: "zhilegelian444.bpca2026.top"
+    type: "trojan"
     udp: true
-  - name: "🇺🇸 美国 | USA #10"
+  - name: "🇺🇸 美国 | USA #6"
     network: "http"
     port: 23567
     server: "172.245.106.236"
@@ -637,71 +600,16 @@ proxies:
     udp: true
     uuid: "94b804fa-f7f0-4105-9544-ec667c876bee"
     cipher: "auto"
-  - name: "🇺🇸 美国 | USA #11"
+  - name: "🇺🇸 美国 | USA #22"
     network: "http"
-    port: 52080
-    server: "172.245.106.236"
+    port: 8080
+    server: "192.220.0.57"
     skip-cert-verify: true
     tls: false
     type: "vmess"
     udp: true
-    uuid: "069b590d-895b-4707-bf71-7c204c3f6e77"
+    uuid: "9f48d436-3c48-4553-d1d9-d87623948e23"
     cipher: "auto"
-  - name: "🇫🇮FI_2|2.5MB/s"
-    client-fingerprint: "chrome"
-    network: "ws"
-    password: "ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs"
-    port: 443
-    server: "5.222.50.86"
-    skip-cert-verify: false
-    sni: "5.222.50.86"
-    type: "trojan"
-    udp: true
-    ws-opts:
-      path: "/"
-  - name: "🇯🇵JP_1|3.8MB/s"
-    alterId: 0
-    cipher: "auto"
-    network: "tcp"
-    port: 443
-    server: "116.206.92.180"
-    skip-cert-verify: false
-    tls: false
-    type: "vmess"
-    udp: true
-    uuid: "a7e26545-0fb8-4d50-94bc-3740d57a33e8"
-  - name: "🇬🇧GB_2|3.5MB/s"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    port: 443
-    server: "uk01a.anyco.vip"
-    servername: "uk01a.anyco.vip"
-    skip-cert-verify: false
-    tls: true
-    type: "vmess"
-    udp: true
-    uuid: "9242ddb3-4b5c-451e-890a-7d7294a28f8f"
-    ws-opts:
-      path: "/"
-  - name: "🇺🇸 美国 | USA 9"
-    network: "ws"
-    password: "d0298536-d670-4045-bbb1-ddd5ea68683e"
-    port: 443
-    server: "104.26.7.37"
-    skip-cert-verify: true
-    sni: "azadnet-4tt.pages.dev"
-    type: "trojan"
-    udp: true
-    ws-opts:
-      path: "/"
-  - name: "🇺🇸 美国 | USA #9"
-    password: "d0298536-d670-4045-bbb1-ddd5ea68683e"
-    port: 443
-    server: "104.26.7.37"
-    skip-cert-verify: true
-    sni: "azadnet-4tt.pages.dev"
-    type: "trojan"
 
 proxy-groups:
   - name: PROXY
@@ -726,10 +634,10 @@ proxy-groups:
       - "🇨🇦[www.v2nodes.com] ss-CA-1557..."
       - "🇨🇦[www.v2nodes.com] ss-CA-1546..."
       - "🇨🇦[www.v2nodes.com] ss-CA-1546... #1"
-      - "🇨🇦[www.v2nodes.com] ss-CA-1538..."
-      - "🇨🇭[www.v2nodes.com] ss-CH-1616..."
       - "🏳[www.v2nodes.com] ss-"
+      - "🇨🇭[www.v2nodes.com] ss-CH-1616..."
       - "🇨🇭[www.v2nodes.com] ss-CH-1615..."
+      - "🇨🇭[www.v2nodes.com] ss-CH-1615... #1"
       - "🇩🇪[www.v2nodes.com] ss-DE-1592..."
       - "🇩🇪[www.v2nodes.com] ss-DE-1247..."
       - "🇪🇸[www.v2nodes.com] ss-ES-1443..."
@@ -742,22 +650,22 @@ proxy-groups:
       - "🇫🇷[www.v2nodes.com] ss-FR-1615... #4"
       - "🇬🇧[www.v2nodes.com] ss-GB-1616..."
       - "🇬🇧[www.v2nodes.com] ss-GB-1616... #1"
-      - "🏳[www.v2nodes.com] ss- #1"
       - "🇬🇧[www.v2nodes.com] ss-GB-1615..."
-      - "🏳[www.v2nodes.com] ss- #2"
+      - "🇬🇧[www.v2nodes.com] ss-GB-1615... #1"
+      - "🇬🇧[www.v2nodes.com] ss-GB-1602..."
       - "🇬🇧[www.v2nodes.com] ss-GB-1247..."
       - "🇬🇧[www.v2nodes.com] ss-GB-9184..."
       - "🇬🇧[www.v2nodes.com] ss-GB-8004..."
-      - "🇮🇹 意大利 | ITA #5"
-      - "🇮🇹 意大利 | ITA #3"
-      - "🇮🇹 意大利 | ITA #6"
-      - "🇮🇹 意大利 | ITA #4"
-      - "🇮🇹 意大利 | ITA #8"
-      - "🇮🇹 意大利 | ITA #7"
+      - "🇮🇹 意大利 | ITA #1"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1602..."
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #2"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #3"
       - "🇮🇹[www.v2nodes.com] ss-IT-1619... #4"
-      - "🇮🇹 意大利 | ITA #2"
-      - "🇮🇹IT_6|2.7MB/s"
-      - "🏳[www.v2nodes.com] ss- #5"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #5"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #6"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #7"
+      - "🇮🇹[www.v2nodes.com] ss-IT-1619... #8"
+      - "🏳[www.v2nodes.com] ss- #2"
       - "🇯🇵[www.v2nodes.com] ss-JP-1624..."
       - "🇯🇵[www.v2nodes.com] ss-JP-1544..."
       - "🇰🇷[www.v2nodes.com] ss-KR-1624..."
@@ -766,47 +674,37 @@ proxy-groups:
       - "🇳🇱[www.v2nodes.com] ss-NL-1618..."
       - "🇳🇱[www.v2nodes.com] ss-NL-1614..."
       - "🇳🇱[www.v2nodes.com] ss-NL-1614... #1"
-      - "🇳🇱[www.v2nodes.com] ss-NL-1564..."
+      - "🇳🇱[www.v2nodes.com] ss-NL-1565..."
+      - "🏳[www.v2nodes.com] ss- #3"
       - "🇳🇱[www.v2nodes.com] ss-NL-1510..."
       - "🇳🇱[www.v2nodes.com] ss-NL-1452..."
       - "🇳🇱[www.v2nodes.com] ss-NL-1452... #1"
       - "🇳🇱[www.v2nodes.com] ss-NL-1452... #2"
       - "🇳🇱[www.v2nodes.com] ss-NL-1452... #3"
       - "🇳🇱[www.v2nodes.com] ss-NL-1452... #4"
-      - "🇳🇱[www.v2nodes.com] ss-NL-1452... #5"
+      - "🏳[www.v2nodes.com] ss- #4"
       - "🇳🇱[www.v2nodes.com] ss-NL-1451..."
       - "🇳🇱[www.v2nodes.com] ss-NL-1400..."
-      - "🇳🇱[www.v2nodes.com] ss-NL-6585..."
-      - "🇳🇱[www.v2nodes.com] ss-NL-3790..."
-      - "🇳🇱[www.v2nodes.com] ss-NL-2426..."
       - "🇷🇺[www.v2nodes.com] ss-RU-1163..."
-      - "🏳[www.v2nodes.com] ss- #6"
+      - "🇸🇪[www.v2nodes.com] ss-SE-1615..."
       - "🇸🇬[www.v2nodes.com] ss-SG-1615..."
       - "🇸🇬[www.v2nodes.com] ss-SG-1615... #1"
       - "🇸🇬[www.v2nodes.com] ss-SG-1615... #2"
-      - "🏳[www.v2nodes.com] ss- #7"
+      - "🇺🇸[www.v2nodes.com] ss-US-1620..."
       - "🇿🇦[www.v2nodes.com] ss-ZA-1336..."
-      - "🏳[www.v2nodes.com] ss- #8"
+      - "🏳[www.v2nodes.com] ss- #5"
       - "🏳[www.v2nodes.com] trojan-"
       - "🇸🇬[www.v2nodes.com] trojan-SG #1"
       - "🇩🇪[www.v2nodes.com] trojan-DE-..."
-      - "🇫🇷[www.v2nodes.com] trojan-FR-..."
+      - "🇫🇮[www.v2nodes.com] trojan-FI-..."
       - "🇬🇧[www.v2nodes.com] trojan-GB-..."
-      - "🇬🇧[www.v2nodes.com] trojan-GB-... #1"
       - "🇭🇰[www.v2nodes.com] trojan-HK-..."
       - "🇲🇾[www.v2nodes.com] trojan-MY-..."
       - "🇲🇾[www.v2nodes.com] trojan-MY-... #1"
-      - "🇹🇼[www.v2nodes.com] trojan-TW-..."
       - "🇺🇸[www.v2nodes.com] trojan-US-..."
-      - "🇮🇹 意大利 | ITA #1"
-      - "🇲🇾 马来西亚 | MYS #1"
-      - "🇺🇸 美国 | USA #10"
-      - "🇺🇸 美国 | USA #11"
-      - "🇫🇮FI_2|2.5MB/s"
-      - "🇯🇵JP_1|3.8MB/s"
-      - "🇬🇧GB_2|3.5MB/s"
-      - "🇺🇸 美国 | USA 9"
-      - "🇺🇸 美国 | USA #9"
+      - "台湾1|@ripaojiedian"
+      - "🇺🇸 美国 | USA #6"
+      - "🇺🇸 美国 | USA #22"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

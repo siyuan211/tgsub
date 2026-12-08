@@ -1,0 +1,433 @@
+# tgsub generated config
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "🇭🇰 香港Y01"
+    server: "s.e.o.p.i.p.h.9.6.hk01-ae5.entry.v51124-3a.qpon"
+    port: 19273
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 日本Y01 | IEPL"
+    server: "1.t.o.a.6.x.0.9.6.jp01-ae5.entry.v51124-3a.qpon"
+    port: 474
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇭🇰 香港Y02 | IEPL"
+    server: "n.t.w.p.l.4.0.9.6.hk02-ae5.entry.v51124-3a.qpon"
+    port: 14561
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 日本Y02 | IEPL"
+    server: "1.e.o.a.i.p.h.9.6.jp02-ae5.entry.v51124-3a.qpon"
+    port: 484
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇭🇰 香港Y03 | IEPL"
+    server: "n.m.h.a.l.4.0.9.6.hk03-ae5.entry.v51124-3a.qpon"
+    port: 761
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 日本Y03 | IEPL"
+    server: "s.m.w.a.j.p.h.9.6.jp03-ae5.entry.v51124-3a.qpon"
+    port: 489
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇭🇰 香港Y04 | IEPL"
+    server: "7.t.w.a.j.p.0.9.6.hk04-ae5.entry.v51124-3a.qpon"
+    port: 805
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 日本Y04 | IEPL"
+    server: "1.t.w.g.l.4.3.9.6.jp04-ae5.entry.v51124-3a.qpon"
+    port: 494
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇭🇰 香港Y05 | IEPL"
+    server: "1.e.w.a.j.4.0.9.6.hk05-ae5.entry.v51124-3a.qpon"
+    port: 1813
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 日本Y05 | 下载专用 | x0.01"
+    server: "7mwpip3.g03.jp05-vm5.entry.rtysjur.quest"
+    port: 64656
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇭🇰 香港Y06 | x0.8"
+    server: "7.8.o.g.6.4.h.9.6.hk06-ae5.entry.v51124-3a.qpon"
+    port: 1414
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 日本Y06 | 下载专用 | x0.01"
+    server: "s8oalp3.g03.jp06-vm5.entry.rtysjur.quest"
+    port: 664
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇭🇰 香港Y07 | x0.8"
+    server: "7.t.o.p.i.x.h.9.6.hk07-ae5.entry.v51124-3a.qpon"
+    port: 1421
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 日本Y07 | IEPL"
+    server: "s.8.h.g.l.4.3.9.6.jp07-ae5.entry.v51124-3a.qpon"
+    port: 14006
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇭🇰 香港Y08 | x0.8"
+    server: "s.t.h.a.6.x.0.9.6.hk08-ae5.entry.v51124-3a.qpon"
+    port: 18644
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 日本Y08 | IEPL"
+    server: "s.8.h.a.6.p.0.9.6.jp08-ae5.entry.v51124-3a.qpon"
+    port: 12544
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇭🇰 香港Y09 | IEPL"
+    server: "n.e.w.a.l.4.0.9.6.hk09-vm5.entry.v51124-3a.qpon"
+    port: 15266
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇯🇵 日本Y09 | IEPL"
+    server: "n.t.h.p.j.p.h.9.6.jp09-ae5.entry.v51124-3a.qpon"
+    port: 11159
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇭🇰 香港Y10 | IEPL"
+    server: "7.8.w.g.l.4.v.9.6.hk10-vm5.entry.v51124-3a.qpon"
+    port: 13484
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/"
+      headers:
+        Host: "speedtest-bgp-01-10.entry-0.chinasnow.net"
+    udp: true
+  - name: "🇯🇵 日本Y10 | IEPL"
+    server: "1.e.h.g.l.4.v.9.6.jp10-ae5.entry.v51124-3a.qpon"
+    port: 16525
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇭🇰 香港Y11 | IEPL"
+    server: "1.8.o.p.i.4.0.9.6.hk11-vm5.entry.v51124-3a.qpon"
+    port: 576
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    network: "ws"
+    ws-opts:
+      path: "/tutorial/iphone13.m3u8"
+      headers:
+        Host: "speedtest-bgp-01-11.entry-0.chinasnow.net"
+    udp: true
+  - name: "🇯🇵 日本Y11 | IEPL"
+    server: "7.m.h.p.l.p.v.9.6.jp11-ae5.entry.v51124-3a.qpon"
+    port: 17742
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇸🇬 新加坡Y01 | IEPL | x2"
+    server: "s.m.h.g.l.p.h.9.6.sg01-ae5.entry.v51124-3a.qpon"
+    port: 20001
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇸🇬 新加坡Y02 | IEPL | x2"
+    server: "1.8.h.a.l.p.0.9.6.sg02-ae5.entry.v51124-3a.qpon"
+    port: 20076
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇸🇬 新加坡Y03 | IEPL | x2"
+    server: "s.e.h.p.l.4.h.9.6.sg03-ae5.entry.v51124-3a.qpon"
+    port: 20081
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇨🇳 台湾Y01 | IEPL | x2"
+    server: "7.t.w.p.i.x.0.9.6.tw01-ae5.entry.v51124-3a.qpon"
+    port: 20006
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇺🇲 美国Y01 | IEPL | x1.5"
+    server: "1.m.w.a.l.x.3.9.6.us01-ae5.entry.v51124-3a.qpon"
+    port: 20011
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇺🇲 美国Y02 | IEPL | x1.5"
+    server: "s.e.o.a.6.x.v.9.6.us02-ae5.entry.v51124-3a.qpon"
+    port: 20016
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇬🇧 英国Y01"
+    server: "7.t.h.g.i.4.0.9.6.gb01-ae5.entry.v51124-3a.qpon"
+    port: 20021
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇦🇷 阿根廷Y01"
+    server: "s.8.o.a.l.x.3.9.6.ar01-ae5.entry.v51124-3a.qpon"
+    port: 20026
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇷🇺 俄罗斯Y01"
+    server: "s.8.o.g.j.p.h.9.6.ru01-ae5.entry.v51124-3a.qpon"
+    port: 20031
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇹🇷 土耳其Y01"
+    server: "s.8.h.g.6.4.h.9.6.tr01-ae5.entry.v51124-3a.qpon"
+    port: 20036
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇰🇷 韩国Y01"
+    server: "s.e.h.p.l.x.h.9.6.kr01-ae5.entry.v51124-3a.qpon"
+    port: 20041
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇮🇳 印度Y01"
+    server: "s.m.o.a.j.x.3.9.6.in01-ae5.entry.v51124-3a.qpon"
+    port: 20046
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇩🇪 德国Y01"
+    server: "7.e.o.a.j.p.v.9.6.de01-ae5.entry.v51124-3a.qpon"
+    port: 20051
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇨🇦 加拿大Y01"
+    server: "n.8.h.a.j.x.0.9.6.ca01-ae5.entry.v51124-3a.qpon"
+    port: 20056
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇦🇺 澳大利亚Y01"
+    server: "s.e.w.p.j.4.h.9.6.au01-ae5.entry.v51124-3a.qpon"
+    port: 20061
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇫🇷 法国Y01"
+    server: "n.t.w.g.6.4.3.9.6.fr01-ae5.entry.v51124-3a.qpon"
+    port: 20066
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇺🇦 乌克兰Y01"
+    server: "s.e.w.a.j.p.v.9.6.ua01-ae5.entry.v51124-3a.qpon"
+    port: 20071
+    type: "ss"
+    cipher: "aes-256-gcm"
+    password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    udp: true
+  - name: "🇯🇵 免费-日本1-Ver.7"
+    server: "smwpjxv-g03.jp01-nn-vm0.entry.fr0528.art"
+    port: 21583
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "🇯🇵 免费-日本2-Ver.8"
+    server: "7ewpj43-g03.jp02-e3-vm0.entry.fr0528.art"
+    port: 11775
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇯🇵 免费-日本3-Ver.7"
+    server: "18oai4v-g03.jp03-j7-vm0.entry.fr0528.art"
+    port: 21583
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "🇯🇵 免费-日本4-Ver.8"
+    server: "1ewgjxh-g03.jp04-1d-vm0.entry.fr0528.art"
+    port: 446
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇯🇵 免费-日本5-Ver.9"
+    server: "78hg6pv-g03.jp05-h6-vm0.entry.fr0528.art"
+    port: 46484
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    udp: true
+  - name: "🇯🇵 免费-日本6-Ver.8"
+    server: "nthajx0-g03.jp06-jz-vm0.entry.fr0528.art"
+    port: 28785
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: true
+    skip-cert-verify: false
+    udp: true
+  - name: "🇯🇵 免费-日本7-Ver.2"
+    server: "1mha643-g03.jp07-sh-vm0.entry.fr0528.art"
+    port: 28785
+    type: "vmess"
+    uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
+    alterId: 1
+    cipher: "auto"
+    tls: false
+    skip-cert-verify: false
+    udp: true
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+      - "🇭🇰 香港Y01"
+      - "🇯🇵 日本Y01 | IEPL"
+      - "🇭🇰 香港Y02 | IEPL"
+      - "🇯🇵 日本Y02 | IEPL"
+      - "🇭🇰 香港Y03 | IEPL"
+      - "🇯🇵 日本Y03 | IEPL"
+      - "🇭🇰 香港Y04 | IEPL"
+      - "🇯🇵 日本Y04 | IEPL"
+      - "🇭🇰 香港Y05 | IEPL"
+      - "🇯🇵 日本Y05 | 下载专用 | x0.01"
+      - "🇭🇰 香港Y06 | x0.8"
+      - "🇯🇵 日本Y06 | 下载专用 | x0.01"
+      - "🇭🇰 香港Y07 | x0.8"
+      - "🇯🇵 日本Y07 | IEPL"
+      - "🇭🇰 香港Y08 | x0.8"
+      - "🇯🇵 日本Y08 | IEPL"
+      - "🇭🇰 香港Y09 | IEPL"
+      - "🇯🇵 日本Y09 | IEPL"
+      - "🇭🇰 香港Y10 | IEPL"
+      - "🇯🇵 日本Y10 | IEPL"
+      - "🇭🇰 香港Y11 | IEPL"
+      - "🇯🇵 日本Y11 | IEPL"
+      - "🇸🇬 新加坡Y01 | IEPL | x2"
+      - "🇸🇬 新加坡Y02 | IEPL | x2"
+      - "🇸🇬 新加坡Y03 | IEPL | x2"
+      - "🇨🇳 台湾Y01 | IEPL | x2"
+      - "🇺🇲 美国Y01 | IEPL | x1.5"
+      - "🇺🇲 美国Y02 | IEPL | x1.5"
+      - "🇬🇧 英国Y01"
+      - "🇦🇷 阿根廷Y01"
+      - "🇷🇺 俄罗斯Y01"
+      - "🇹🇷 土耳其Y01"
+      - "🇰🇷 韩国Y01"
+      - "🇮🇳 印度Y01"
+      - "🇩🇪 德国Y01"
+      - "🇨🇦 加拿大Y01"
+      - "🇦🇺 澳大利亚Y01"
+      - "🇫🇷 法国Y01"
+      - "🇺🇦 乌克兰Y01"
+      - "🇯🇵 免费-日本1-Ver.7"
+      - "🇯🇵 免费-日本2-Ver.8"
+      - "🇯🇵 免费-日本3-Ver.7"
+      - "🇯🇵 免费-日本4-Ver.8"
+      - "🇯🇵 免费-日本5-Ver.9"
+      - "🇯🇵 免费-日本6-Ver.8"
+      - "🇯🇵 免费-日本7-Ver.2"
+
+rules:
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

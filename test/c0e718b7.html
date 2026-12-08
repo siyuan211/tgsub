@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>节点自检 · mh6z1.no-mad-sub.one · 2026-12-08 · 46 节点</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0a0c10;color:#e6ebf2;
+ font:14px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:#7fd4ff;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:34px 20px 70px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+ padding-bottom:16px;border-bottom:1px solid #1a2028;margin-bottom:20px}
+.crumb{font-size:13px;color:#7d8899}
+h1{margin:6px 0 4px;font-size:24px;letter-spacing:-.01em}
+.meta{color:#6f7b89;font-size:12.5px;font-family:ui-monospace,Menlo,monospace}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px 0}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid #242f3b;
+ background:#131a22;color:#c9d6e3;padding:9px 16px;transition:.15s}
+button:hover{border-color:#3a5270;color:#fff}
+button.primary{background:linear-gradient(180deg,#1f7d5c,#186248);border-color:#2b8f6a;color:#eafff5;font-weight:600}
+button:disabled{opacity:.55;cursor:default}
+.stats{display:flex;flex-wrap:wrap;gap:0;border:1px solid #1a2028;border-radius:10px;overflow:hidden;margin-bottom:18px}
+.stats>div{flex:1 1 120px;padding:12px 16px;border-left:1px solid #1a2028}
+.stats>div:first-child{border-left:0}
+.stats b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.stats span{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6f7b89}
+table{width:100%;border-collapse:collapse;background:#0e131a;border:1px solid #1a2028;border-radius:10px;overflow:hidden}
+th{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#6f7b89;
+ padding:10px 12px;background:#0c1116;border-bottom:1px solid #1a2028;font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid #151c24;font-size:13px}
+tr:last-child td{border-bottom:0}
+tr:hover td{background:#111820}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:#8b9aab}
+.pill{display:inline-block;font-family:ui-monospace,Menlo,monospace;font-size:10.5px;
+ letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:4px;background:#161e27;color:#8b9cad}
+.lat{font-family:ui-monospace,Menlo,monospace;font-size:12px;padding:2px 7px;border-radius:4px}
+.lat.good{background:#12241b;color:#79d3a0}
+.lat.warn{background:#2a2415;color:#dcbe78}
+.lat.slow{background:#2a1a1a;color:#e0918c}
+.lat.bad{background:#2a1414;color:#f08a8a}
+.lat.wait{background:#161e27;color:#7c8894}
+.tiny{padding:6px 11px;border-radius:7px;border:1px solid #212b36;background:#131a22;color:#93a1b2;font-size:12px}
+.tiny:hover{border-color:#3a5270;color:#fff}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,12px);opacity:0;
+ background:#14201a;border:1px solid #2b6a52;color:#b9f5d8;padding:9px 16px;border-radius:8px;
+ font-size:13px;transition:.2s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+footer{margin-top:26px;color:#5f6a76;font-size:12px}
+
+.bar-wrap{margin:6px 0 16px}
+.bar-bg{height:8px;border-radius:99px;background:#141c25;overflow:hidden}
+.bar-fill{height:100%;width:0;background:linear-gradient(90deg,#2bb98a,#4de0a8);transition:width .4s}
+.bar-text{margin-top:6px;font-size:12px;color:#7c8894;font-family:ui-monospace,Menlo,monospace}
+</style></head><body><div class="wrap">
+<div class="top">
+  <div>
+    <div class="crumb"><a href="/">← 返回订阅列表</a> / 单源自检</div>
+    <h1>mh6z1.no-mad-sub.one · 2026-12-08 · 46 节点</h1>
+    <div class="meta">https://mh6z1.no-mad-sub.one/link/GSWERgnLje2zJITm?clash=3&amp;extend=1</div>
+  </div>
+  <div class="meta">2026-12-08</div>
+</div>
+
+<div class="stats">
+  <div><b id="s-total">46</b><span>节点</span></div>
+  <div><b id="s-alive">—</b><span>可连</span></div>
+  <div><b id="s-dead">—</b><span>超时</span></div>
+  <div><b id="s-avg">—</b><span>平均延迟</span></div>
+</div>
+
+<div class="bar">
+  <button class="primary" style="display:none" id="btn-probe" onclick="probeAll()">测全部延迟</button>
+  <button class="primary" style="display:none" id="btn-batch" onclick="batchAll()">测全部速度</button>
+  <button onclick="location.reload()">刷新页面</button>
+  <span class="meta" id="probe-note">这是镜像页，只展示最近一次的探测结果；测速请回主站</span>
+  <span class="meta" id="batch-note"></span>
+</div>
+
+<div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" id="bar-fill"></div></div></div>
+<table>
+  <thead><tr>
+    <th style="width:74px">协议</th><th>节点名称</th><th style="width:200px">地址</th>
+    <th style="width:84px">延迟</th><th style="width:96px">速度</th><th style="width:96px">单测</th>
+  </tr></thead>
+  <tbody>
+  <tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港Y01</td><td class='mono'>s.e.o.p.i.p.h.9.6.hk01-ae5.entry.v51124-3a.qpon:19273</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='c83152d36a6b'>—</td><td><button class='tiny' data-nid='c83152d36a6b' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y01 | IEPL</td><td class='mono'>1.t.o.a.6.x.0.9.6.jp01-ae5.entry.v51124-3a.qpon:474</td><td><span class='lat warn'>368 ms</span></td><td class='mono' data-speed='a9514baa9526'>—</td><td><button class='tiny' data-nid='a9514baa9526' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港Y02 | IEPL</td><td class='mono'>n.t.w.p.l.4.0.9.6.hk02-ae5.entry.v51124-3a.qpon:14561</td><td><span class='lat warn'>500 ms</span></td><td class='mono' data-speed='09238777d276'>—</td><td><button class='tiny' data-nid='09238777d276' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y02 | IEPL</td><td class='mono'>1.e.o.a.i.p.h.9.6.jp02-ae5.entry.v51124-3a.qpon:484</td><td><span class='lat warn'>280 ms</span></td><td class='mono' data-speed='0ecbabb7544f'>—</td><td><button class='tiny' data-nid='0ecbabb7544f' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港Y03 | IEPL</td><td class='mono'>n.m.h.a.l.4.0.9.6.hk03-ae5.entry.v51124-3a.qpon:761</td><td><span class='lat warn'>497 ms</span></td><td class='mono' data-speed='496ba05ada22'>—</td><td><button class='tiny' data-nid='496ba05ada22' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y03 | IEPL</td><td class='mono'>s.m.w.a.j.p.h.9.6.jp03-ae5.entry.v51124-3a.qpon:489</td><td><span class='lat warn'>420 ms</span></td><td class='mono' data-speed='7fd997cbf61d'>—</td><td><button class='tiny' data-nid='7fd997cbf61d' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港Y04 | IEPL</td><td class='mono'>7.t.w.a.j.p.0.9.6.hk04-ae5.entry.v51124-3a.qpon:805</td><td><span class='lat warn'>407 ms</span></td><td class='mono' data-speed='5b47fb4405d0'>—</td><td><button class='tiny' data-nid='5b47fb4405d0' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y04 | IEPL</td><td class='mono'>1.t.w.g.l.4.3.9.6.jp04-ae5.entry.v51124-3a.qpon:494</td><td><span class='lat warn'>296 ms</span></td><td class='mono' data-speed='f5bf142746ae'>—</td><td><button class='tiny' data-nid='f5bf142746ae' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港Y05 | IEPL</td><td class='mono'>1.e.w.a.j.4.0.9.6.hk05-ae5.entry.v51124-3a.qpon:1813</td><td><span class='lat slow'>688 ms</span></td><td class='mono' data-speed='374a1bf49e51'>—</td><td><button class='tiny' data-nid='374a1bf49e51' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 日本Y05 | 下载专用 | x0.01</td><td class='mono'>7mwpip3.g03.jp05-vm5.entry.rtysjur.quest:64656</td><td><span class='lat good'>134 ms</span></td><td class='mono' data-speed='79de54afa481'>—</td><td><button class='tiny' data-nid='79de54afa481' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港Y06 | x0.8</td><td class='mono'>7.8.o.g.6.4.h.9.6.hk06-ae5.entry.v51124-3a.qpon:1414</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='a0bf560c435f'>—</td><td><button class='tiny' data-nid='a0bf560c435f' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 日本Y06 | 下载专用 | x0.01</td><td class='mono'>s8oalp3.g03.jp06-vm5.entry.rtysjur.quest:664</td><td><span class='lat good'>135 ms</span></td><td class='mono' data-speed='df3548e57ac9'>—</td><td><button class='tiny' data-nid='df3548e57ac9' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港Y07 | x0.8</td><td class='mono'>7.t.o.p.i.x.h.9.6.hk07-ae5.entry.v51124-3a.qpon:1421</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='f0d145d238c1'>—</td><td><button class='tiny' data-nid='f0d145d238c1' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y07 | IEPL</td><td class='mono'>s.8.h.g.l.4.3.9.6.jp07-ae5.entry.v51124-3a.qpon:14006</td><td><span class='lat warn'>301 ms</span></td><td class='mono' data-speed='c9bbe1d60515'>—</td><td><button class='tiny' data-nid='c9bbe1d60515' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇭🇰 香港Y08 | x0.8</td><td class='mono'>s.t.h.a.6.x.0.9.6.hk08-ae5.entry.v51124-3a.qpon:18644</td><td><span class='lat bad'>超时</span></td><td class='mono' data-speed='e46970a231c2'>—</td><td><button class='tiny' data-nid='e46970a231c2' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y08 | IEPL</td><td class='mono'>s.8.h.a.6.p.0.9.6.jp08-ae5.entry.v51124-3a.qpon:12544</td><td><span class='lat slow'>708 ms</span></td><td class='mono' data-speed='67e5159f4435'>—</td><td><button class='tiny' data-nid='67e5159f4435' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇭🇰 香港Y09 | IEPL</td><td class='mono'>n.e.w.a.l.4.0.9.6.hk09-vm5.entry.v51124-3a.qpon:15266</td><td><span class='lat warn'>280 ms</span></td><td class='mono' data-speed='391093498e3c'>—</td><td><button class='tiny' data-nid='391093498e3c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y09 | IEPL</td><td class='mono'>n.t.h.p.j.p.h.9.6.jp09-ae5.entry.v51124-3a.qpon:11159</td><td><span class='lat warn'>312 ms</span></td><td class='mono' data-speed='93f67e495581'>—</td><td><button class='tiny' data-nid='93f67e495581' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇭🇰 香港Y10 | IEPL</td><td class='mono'>7.8.w.g.l.4.v.9.6.hk10-vm5.entry.v51124-3a.qpon:13484</td><td><span class='lat warn'>380 ms</span></td><td class='mono' data-speed='5a288e39d6c6'>—</td><td><button class='tiny' data-nid='5a288e39d6c6' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y10 | IEPL</td><td class='mono'>1.e.h.g.l.4.v.9.6.jp10-ae5.entry.v51124-3a.qpon:16525</td><td><span class='lat warn'>452 ms</span></td><td class='mono' data-speed='1bc99a632ff4'>—</td><td><button class='tiny' data-nid='1bc99a632ff4' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇭🇰 香港Y11 | IEPL</td><td class='mono'>1.8.o.p.i.4.0.9.6.hk11-vm5.entry.v51124-3a.qpon:576</td><td><span class='lat warn'>461 ms</span></td><td class='mono' data-speed='8ca0d66f2969'>—</td><td><button class='tiny' data-nid='8ca0d66f2969' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇯🇵 日本Y11 | IEPL</td><td class='mono'>7.m.h.p.l.p.v.9.6.jp11-ae5.entry.v51124-3a.qpon:17742</td><td><span class='lat warn'>291 ms</span></td><td class='mono' data-speed='af223d5d2f15'>—</td><td><button class='tiny' data-nid='af223d5d2f15' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇸🇬 新加坡Y01 | IEPL | x2</td><td class='mono'>s.m.h.g.l.p.h.9.6.sg01-ae5.entry.v51124-3a.qpon:20001</td><td><span class='lat slow'>613 ms</span></td><td class='mono' data-speed='4badea4521ce'>—</td><td><button class='tiny' data-nid='4badea4521ce' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇸🇬 新加坡Y02 | IEPL | x2</td><td class='mono'>1.8.h.a.l.p.0.9.6.sg02-ae5.entry.v51124-3a.qpon:20076</td><td><span class='lat warn'>295 ms</span></td><td class='mono' data-speed='a1b9a7347c8f'>—</td><td><button class='tiny' data-nid='a1b9a7347c8f' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇸🇬 新加坡Y03 | IEPL | x2</td><td class='mono'>s.e.h.p.l.4.h.9.6.sg03-ae5.entry.v51124-3a.qpon:20081</td><td><span class='lat warn'>438 ms</span></td><td class='mono' data-speed='4d45625f54f6'>—</td><td><button class='tiny' data-nid='4d45625f54f6' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇨🇳 台湾Y01 | IEPL | x2</td><td class='mono'>7.t.w.p.i.x.0.9.6.tw01-ae5.entry.v51124-3a.qpon:20006</td><td><span class='lat warn'>449 ms</span></td><td class='mono' data-speed='c56935368745'>—</td><td><button class='tiny' data-nid='c56935368745' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇺🇲 美国Y01 | IEPL | x1.5</td><td class='mono'>1.m.w.a.l.x.3.9.6.us01-ae5.entry.v51124-3a.qpon:20011</td><td><span class='lat warn'>381 ms</span></td><td class='mono' data-speed='0aadca834348'>—</td><td><button class='tiny' data-nid='0aadca834348' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇺🇲 美国Y02 | IEPL | x1.5</td><td class='mono'>s.e.o.a.6.x.v.9.6.us02-ae5.entry.v51124-3a.qpon:20016</td><td><span class='lat warn'>285 ms</span></td><td class='mono' data-speed='1b697a8a9506'>—</td><td><button class='tiny' data-nid='1b697a8a9506' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇬🇧 英国Y01</td><td class='mono'>7.t.h.g.i.4.0.9.6.gb01-ae5.entry.v51124-3a.qpon:20021</td><td><span class='lat warn'>458 ms</span></td><td class='mono' data-speed='6eee822798a8'>—</td><td><button class='tiny' data-nid='6eee822798a8' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇦🇷 阿根廷Y01</td><td class='mono'>s.8.o.a.l.x.3.9.6.ar01-ae5.entry.v51124-3a.qpon:20026</td><td><span class='lat warn'>508 ms</span></td><td class='mono' data-speed='aa1ac6ca5c3a'>—</td><td><button class='tiny' data-nid='aa1ac6ca5c3a' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇷🇺 俄罗斯Y01</td><td class='mono'>s.8.o.g.j.p.h.9.6.ru01-ae5.entry.v51124-3a.qpon:20031</td><td><span class='lat warn'>434 ms</span></td><td class='mono' data-speed='ee3bbc17936c'>—</td><td><button class='tiny' data-nid='ee3bbc17936c' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇹🇷 土耳其Y01</td><td class='mono'>s.8.h.g.6.4.h.9.6.tr01-ae5.entry.v51124-3a.qpon:20036</td><td><span class='lat warn'>273 ms</span></td><td class='mono' data-speed='a2439c2ce5fe'>—</td><td><button class='tiny' data-nid='a2439c2ce5fe' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇰🇷 韩国Y01</td><td class='mono'>s.e.h.p.l.x.h.9.6.kr01-ae5.entry.v51124-3a.qpon:20041</td><td><span class='lat warn'>340 ms</span></td><td class='mono' data-speed='ab1510adf8e7'>—</td><td><button class='tiny' data-nid='ab1510adf8e7' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇮🇳 印度Y01</td><td class='mono'>s.m.o.a.j.x.3.9.6.in01-ae5.entry.v51124-3a.qpon:20046</td><td><span class='lat warn'>279 ms</span></td><td class='mono' data-speed='06ea8e6284f3'>—</td><td><button class='tiny' data-nid='06ea8e6284f3' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇩🇪 德国Y01</td><td class='mono'>7.e.o.a.j.p.v.9.6.de01-ae5.entry.v51124-3a.qpon:20051</td><td><span class='lat warn'>545 ms</span></td><td class='mono' data-speed='e1a7998eefdd'>—</td><td><button class='tiny' data-nid='e1a7998eefdd' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇨🇦 加拿大Y01</td><td class='mono'>n.8.h.a.j.x.0.9.6.ca01-ae5.entry.v51124-3a.qpon:20056</td><td><span class='lat warn'>496 ms</span></td><td class='mono' data-speed='f2b6351ff8eb'>—</td><td><button class='tiny' data-nid='f2b6351ff8eb' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇦🇺 澳大利亚Y01</td><td class='mono'>s.e.w.p.j.4.h.9.6.au01-ae5.entry.v51124-3a.qpon:20061</td><td><span class='lat warn'>491 ms</span></td><td class='mono' data-speed='627abc104568'>—</td><td><button class='tiny' data-nid='627abc104568' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇫🇷 法国Y01</td><td class='mono'>n.t.w.g.6.4.3.9.6.fr01-ae5.entry.v51124-3a.qpon:20066</td><td><span class='lat slow'>605 ms</span></td><td class='mono' data-speed='ee70d5a5bd18'>—</td><td><button class='tiny' data-nid='ee70d5a5bd18' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>ss</span></td><td>🇺🇦 乌克兰Y01</td><td class='mono'>s.e.w.a.j.p.v.9.6.ua01-ae5.entry.v51124-3a.qpon:20071</td><td><span class='lat warn'>398 ms</span></td><td class='mono' data-speed='e69d9c309077'>—</td><td><button class='tiny' data-nid='e69d9c309077' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 免费-日本1-Ver.7</td><td class='mono'>smwpjxv-g03.jp01-nn-vm0.entry.fr0528.art:21583</td><td><span class='lat good'>116 ms</span></td><td class='mono' data-speed='21bb29fc3e33'>—</td><td><button class='tiny' data-nid='21bb29fc3e33' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 免费-日本2-Ver.8</td><td class='mono'>7ewpj43-g03.jp02-e3-vm0.entry.fr0528.art:11775</td><td><span class='lat good'>133 ms</span></td><td class='mono' data-speed='2b76609cc452'>—</td><td><button class='tiny' data-nid='2b76609cc452' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 免费-日本3-Ver.7</td><td class='mono'>18oai4v-g03.jp03-j7-vm0.entry.fr0528.art:21583</td><td><span class='lat good'>141 ms</span></td><td class='mono' data-speed='964bc5f88956'>—</td><td><button class='tiny' data-nid='964bc5f88956' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 免费-日本4-Ver.8</td><td class='mono'>1ewgjxh-g03.jp04-1d-vm0.entry.fr0528.art:446</td><td><span class='lat good'>162 ms</span></td><td class='mono' data-speed='92ab03bc95a2'>—</td><td><button class='tiny' data-nid='92ab03bc95a2' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 免费-日本5-Ver.9</td><td class='mono'>78hg6pv-g03.jp05-h6-vm0.entry.fr0528.art:46484</td><td><span class='lat good'>117 ms</span></td><td class='mono' data-speed='41d4f91970db'>—</td><td><button class='tiny' data-nid='41d4f91970db' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 免费-日本6-Ver.8</td><td class='mono'>nthajx0-g03.jp06-jz-vm0.entry.fr0528.art:28785</td><td><span class='lat good'>147 ms</span></td><td class='mono' data-speed='31907e6e7a27'>—</td><td><button class='tiny' data-nid='31907e6e7a27' onclick='testSpeed(this)'>测速</button></td></tr>
+<tr><td><span class='pill'>vmess</span></td><td>🇯🇵 免费-日本7-Ver.2</td><td class='mono'>1mha643-g03.jp07-sh-vm0.entry.fr0528.art:28785</td><td><span class='lat good'>115 ms</span></td><td class='mono' data-speed='0fad1d799c26'>—</td><td><button class='tiny' data-nid='0fad1d799c26' onclick='testSpeed(this)'>测速</button></td></tr>
+  </tbody>
+</table>
+<footer>延迟数据每 10 分钟自动刷新一次；本页的「测全部」只测这一个来源的节点。</footer>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+var SRC = "c0e718b7";
+function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('on');
+  clearTimeout(window._t);window._t=setTimeout(function(){t.classList.remove('on')},1600);}
+function probeAll(){
+  var b=document.getElementById('btn-probe');
+  b.disabled=true;b.textContent='测试中…';
+  document.getElementById('probe-note').textContent='正在逐个握手，节点多时要十几秒…';
+  fetch('/api/probe-source?src='+encodeURIComponent(SRC))
+    .then(function(r){return r.json()})
+    .then(function(d){
+      if(!d.ok){toast(d.error||'失败');return;}
+      document.getElementById('s-alive').textContent=d.alive;
+      document.getElementById('s-dead').textContent=d.total-d.alive;
+      document.getElementById('s-avg').textContent=d.avg_ms?d.avg_ms+' ms':'—';
+      location.reload();
+    })
+    .catch(function(){toast('请求失败')})
+    .finally(function(){b.disabled=false;b.textContent='测全部延迟';});
+}
+
+var BATCH = {job:null, timer:null};
+function setSpeedCell(nid, text){
+  var cell = document.querySelector("[data-speed='" + nid + "']");
+  if (cell) cell.textContent = text;
+}
+function batchAll(){
+  var b = document.getElementById('btn-batch');
+  b.disabled = true;
+  document.getElementById('batch-note').textContent = '提交任务…';
+  fetch('/api/batch-speed?src=' + encodeURIComponent(SRC))
+    .then(function(r){return r.json()})
+    .then(function(d){
+      if(!d.ok){throw new Error(d.error||'提交失败');}
+      BATCH.job = d.job;
+      document.getElementById('batch-note').textContent =
+        '开始测速：共 ' + d.total + ' 个节点，2 条并发，请稍候';
+      pollBatch();
+    })
+    .catch(function(e){
+      document.getElementById('batch-note').textContent = e.message;
+      b.disabled = false;
+    });
+}
+function pollBatch(){
+  if(!BATCH.job) return;
+  fetch('/api/batch-progress?job=' + BATCH.job)
+    .then(function(r){return r.json()})
+    .then(function(d){
+      if(!d.ok) return;
+      var sm = d.summary;
+      var pct = sm.total ? Math.round(sm.done * 100 / sm.total) : 0;
+      var bar = document.getElementById('bar-fill');
+      if(bar) bar.style.width = pct + '%';
+      document.getElementById('batch-note').textContent =
+        '进度 ' + sm.done + '/' + sm.total + ' · 可用 ' + sm.ok +
+        ' · 最快 ' + (sm.fastest ? sm.fastest + ' Mbps' : '—') +
+        ' · 中位 ' + (sm.median ? sm.median + ' Mbps' : '—');
+      d.results.forEach(function(r){
+        if(r.mbps) setSpeedCell(r.nid, r.mbps + ' Mbps');
+        else if(r.error) setSpeedCell(r.nid, '失败');
+      });
+      if(d.status === 'done' || d.status === 'failed'){
+        document.getElementById('btn-batch').disabled = false;
+        if(d.status === 'failed'){
+          document.getElementById('batch-note').textContent = '任务失败：' + (d.error||'');
+        }
+        return;
+      }
+      BATCH.timer = setTimeout(pollBatch, 1500);
+    })
+    .catch(function(){ BATCH.timer = setTimeout(pollBatch, 3000); });
+}
+if (location.search.indexOf("auto=1") >= 0) { setTimeout(batchAll, 400); }
+function testSpeed(el){
+  var nid=el.getAttribute('data-nid');
+  el.disabled=true; el.textContent='测速中…';
+  fetch('/api/speed?id='+encodeURIComponent(nid))
+    .then(function(r){return r.json()})
+    .then(function(d){ el.textContent = d.ok ? (d.mbps+' Mbps') : (d.error||'失败'); el.title=d.ok?(d.bytes+' 字节 / '+d.seconds+'s'):''; })
+    .catch(function(){ el.textContent='失败'; })
+    .finally(function(){ setTimeout(function(){el.disabled=false;},300); });
+}
+</script>
+</body></html>

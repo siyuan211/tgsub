@@ -8,7 +8,7 @@ ipv6: false
 proxies:
   - name: "剩余流量：0"
     type: "trojan"
-    server: "54.95.128.78"
+    server: "13.196.169.80"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -16,7 +16,7 @@ proxies:
     skip-cert-verify: true
   - name: "距离下次重置剩余：14 天"
     type: "trojan"
-    server: "54.95.128.78"
+    server: "13.196.169.80"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -24,7 +24,7 @@ proxies:
     skip-cert-verify: true
   - name: "套餐到期：2027-01-23"
     type: "trojan"
-    server: "54.95.128.78"
+    server: "13.196.169.80"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -32,7 +32,7 @@ proxies:
     skip-cert-verify: true
   - name: "建议：感到卡顿请切换到专线节点"
     type: "trojan"
-    server: "54.95.128.78"
+    server: "13.196.169.80"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -40,7 +40,7 @@ proxies:
     skip-cert-verify: true
   - name: "放丢失官网:https://love3.p6m6.com"
     type: "trojan"
-    server: "54.95.128.78"
+    server: "13.196.169.80"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -48,7 +48,7 @@ proxies:
     skip-cert-verify: true
   - name: "放丢失官网2:https://web4.52pokemon.cc"
     type: "trojan"
-    server: "54.95.128.78"
+    server: "13.196.169.80"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -96,7 +96,7 @@ proxies:
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
-    server: "54.255.153.17"
+    server: "54.251.139.86"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -129,7 +129,7 @@ proxies:
     servername: "www.bing.com"
   - name: "🇯🇵【亚洲】日本02丨直连"
     type: "trojan"
-    server: "54.95.128.78"
+    server: "13.196.169.80"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -137,7 +137,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇰🇷【亚洲】韩国01三网优化 2x"
     type: "trojan"
-    server: "43.203.148.54"
+    server: "16.184.45.22"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

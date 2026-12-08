@@ -6,7 +6,7 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: "剩余流量：261.95 GB"
+  - name: "剩余流量：253.06 GB"
     type: "vless"
     server: "free.fugui.lol"
     port: 47396
@@ -21,7 +21,7 @@ proxies:
       public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
       short-id: "fa514b83"
       support-x25519mlkem768: "true"
-  - name: "距离下次重置剩余：29 天"
+  - name: "距离下次重置剩余：28 天"
     type: "vless"
     server: "free.fugui.lol"
     port: 47396
@@ -177,8 +177,8 @@ proxy-groups:
     type: select
     proxies:
       - DIRECT
-      - "剩余流量：261.95 GB"
-      - "距离下次重置剩余：29 天"
+      - "剩余流量：253.06 GB"
+      - "距离下次重置剩余：28 天"
       - "套餐到期：2027-01-06"
       - "永久官网:富贵.lol"
       - "香港1 免费线路 1x"

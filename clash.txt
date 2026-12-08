@@ -1430,6 +1430,17 @@ proxies:
     network: "grpc"
     grpc-opts:
       grpc-service-name: "mobile.api.Event"
+  - name: "德国专线"
+    type: "vless"
+    server: "151.241.173.174"
+    port: 443
+    uuid: "188d6799-e350-489d-929a-9a598fdf187f"
+    network: "tcp"
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
   - name: "🇩🇪 德国 | DEU #10"
     type: "vless"
     server: "92.243.74.21"
@@ -5036,6 +5047,17 @@ proxies:
       headers:
         Host: "itunes.apple.com"
     skip-cert-verify: true
+  - name: "日本极速"
+    type: "vless"
+    server: "23.175.24.62"
+    port: 443
+    uuid: "f0c9d84f-f740-4652-9ebb-d9dcca00c69f"
+    network: "tcp"
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
   - name: "🇯🇵[www.v2nodes.com] vless-JP-1..."
     type: "vless"
     server: "www.visa.com.hk"
@@ -7558,6 +7580,17 @@ proxies:
       short-id: "d05a120d3506d2cc"
     client-fingerprint: "edge"
     flow: "xtls-rprx-vision"
+  - name: "新加坡极速"
+    type: "vless"
+    server: "142.249.63.51"
+    port: 443
+    uuid: "e627a516-1933-4eb0-aab9-8bc5083ddc7c"
+    network: "tcp"
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
     server: "54.255.153.17"
@@ -7571,7 +7604,7 @@ proxies:
     servername: "www.shopify.com"
   - name: "🇸🇬 【亚洲】新加坡02丨Vless"
     type: "vless"
-    server: "3.0.78.117"
+    server: "54.169.99.132"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -9098,6 +9131,17 @@ proxies:
       headers:
         Host: "itunes.apple.com"
     skip-cert-verify: true
+  - name: "美国专线"
+    type: "vless"
+    server: "82.148.230.249"
+    port: 443
+    uuid: "308e77f3-497c-44e9-bdd7-fef91bde53ac"
+    network: "tcp"
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
   - name: "🇺🇸 美国 | USA #2"
     type: "vless"
     server: "us-tube-01.kolhoz.fuck-rkn.xyz"
@@ -10607,6 +10651,17 @@ proxies:
       path: "/WEbSOCKLET"
       headers:
         Host: "gery.dimoby.ir"
+  - name: "AI专线"
+    type: "vless"
+    server: "163.128.99.186"
+    port: 443
+    uuid: "08e8f802-15b1-4874-8ed5-724a869a359e"
+    network: "tcp"
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
   - name: "vps-vless-ws-cf"
     type: "vless"
     server: "3x-sub.linzhonghong.com"
@@ -10617,6 +10672,39 @@ proxies:
     network: "ws"
     ws-opts:
       path: "/ws7f3k9x2q8m"
+  - name: "三网优化低带宽"
+    type: "vless"
+    server: "203.227.191.97"
+    port: 443
+    uuid: "a816c16c-e49c-4504-b57c-8b984ba79c65"
+    network: "tcp"
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
+  - name: "自动选择"
+    type: "vless"
+    server: "66.90.116.135"
+    port: 443
+    uuid: "6b9aec02-7ea9-4760-bbfa-738341571e01"
+    network: "tcp"
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
+  - name: "视频专线"
+    type: "vless"
+    server: "163.128.98.245"
+    port: 443
+    uuid: "999ccd5a-7f5d-4cd2-8686-176bb0dc507b"
+    network: "tcp"
+    tls: true
+    udp: true
+    flow: "xtls-rprx-vision"
+    servername: "www.apple.com"
+    client-fingerprint: "safari"
   - name: "🏳[www.v2nodes.com] vless- #1"
     type: "vless"
     server: "kozel.cc.cd"
@@ -10819,7 +10907,7 @@ proxies:
     udp: true
     tls: true
     servername: "swdist.apple.com"
-  - name: "剩余流量：343.89 GB"
+  - name: "剩余流量：341.29 GB"
     type: "vless"
     server: "free.fugui.lol"
     port: 47396
@@ -11190,6 +11278,7 @@ proxy-groups:
       - "zhuhai.uk 🇩🇪德国 05 #4"
       - "zhuhai.uk 🇩🇪德国 08 #3"
       - "zhuhai.uk 🇩🇪德国 09 #3"
+      - "德国专线"
       - "🇩🇪 德国 | DEU #10"
       - "🇩🇪 德国 | DEU #11"
       - "🇩🇪 德国 | DEU #4 #3"
@@ -11607,6 +11696,7 @@ proxy-groups:
       - "日本2|@ripaojiedian"
       - "日本3|@ripaojiedian"
       - "日本4|@ripaojiedian"
+      - "日本极速"
       - "🇯🇵[www.v2nodes.com] vless-JP-1..."
       - "🇯🇵[www.v2nodes.com] vless-JP-1... #1"
       - "🇯🇵【亚洲】日本01丨Vless"
@@ -11630,8 +11720,6 @@ proxy-groups:
       - "🇰🇷 韩国 DACOM-PUBNETPLUS 02"
       - "🇰🇷 韩国 DACOM-PUBNETPLUS 03"
       - "🇰🇷 韩国 | KOR #2"
-      - "🇰🇷 韩国 | KOR #3"
-      - "🇰🇷 韩国 | KOR #2 #2"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

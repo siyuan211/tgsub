@@ -165,6 +165,7 @@
         "zhuhai.uk 🇩🇪德国 05 #4",
         "zhuhai.uk 🇩🇪德国 08 #3",
         "zhuhai.uk 🇩🇪德国 09 #3",
+        "德国专线",
         "🇩🇪 德国 | DEU #10",
         "🇩🇪 德国 | DEU #11",
         "🇩🇪 德国 | DEU #4 #3",
@@ -582,6 +583,7 @@
         "日本2|@ripaojiedian",
         "日本3|@ripaojiedian",
         "日本4|@ripaojiedian",
+        "日本极速",
         "🇯🇵[www.v2nodes.com] vless-JP-1...",
         "🇯🇵[www.v2nodes.com] vless-JP-1... #1",
         "🇯🇵【亚洲】日本01丨Vless",
@@ -867,6 +869,7 @@
         "zhuhai.uk 🇸🇬新加坡 05 #3",
         "zhuhai.uk 🇸🇬新加坡 07 #3",
         "zhuhai.uk 🇸🇬新加坡 08 #2",
+        "新加坡极速",
         "🇸🇬 【亚洲】新加坡01丨Vless",
         "🇸🇬 【亚洲】新加坡02丨Vless",
         "🇸🇬 新加坡 | SGP #2",
@@ -1034,6 +1037,7 @@
         "zhuhai.uk 🇺🇸美国 26 #2",
         "美国1|@ripaojiedian",
         "美国3|@ripaojiedian",
+        "美国专线",
         "🇺🇸 美国 | USA #2",
         "🇺🇸 美国 | USA #3",
         "🇺🇸 美国 | USA #4",
@@ -1204,7 +1208,11 @@
         "🏳[www.v2nodes.com] trojan-",
         "🏳[www.v2nodes.com] trojan- #2",
         "🏳[www.v2nodes.com] vless- #3",
+        "AI专线",
         "vps-vless-ws-cf",
+        "三网优化低带宽",
+        "自动选择",
+        "视频专线",
         "🏳[www.v2nodes.com] vless- #1",
         "🏳[www.v2nodes.com] vless- #11",
         "🏳[www.v2nodes.com] vless- #2",
@@ -1224,7 +1232,7 @@
         "🏳[www.v2nodes.com] vless- #9 #2",
         "🏳[www.v2nodes.com] vless-",
         "TW_speednode_0026",
-        "剩余流量：343.89 GB",
+        "剩余流量：341.29 GB",
         "🏳[www.v2nodes.com] vless- #4 #2",
         "更新于:02-07 04:00 -by BuLink.xyz- 以下节点不计流量",
         "防范境外势力渗透",
@@ -3220,6 +3228,19 @@
         "enabled": true,
         "insecure": false
       }
+    },
+    {
+      "tag": "德国专线",
+      "type": "vless",
+      "server": "151.241.173.174",
+      "server_port": 443,
+      "uuid": "188d6799-e350-489d-929a-9a598fdf187f",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "🇩🇪 德国 | DEU #10",
@@ -8115,6 +8136,19 @@
       }
     },
     {
+      "tag": "日本极速",
+      "type": "vless",
+      "server": "23.175.24.62",
+      "server_port": 443,
+      "uuid": "f0c9d84f-f740-4652-9ebb-d9dcca00c69f",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "🇯🇵[www.v2nodes.com] vless-JP-1...",
       "type": "vless",
       "server": "www.visa.com.hk",
@@ -11646,6 +11680,19 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "tag": "新加坡极速",
+      "type": "vless",
+      "server": "142.249.63.51",
+      "server_port": 443,
+      "uuid": "e627a516-1933-4eb0-aab9-8bc5083ddc7c",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "🇸🇬 【亚洲】新加坡01丨Vless",
       "type": "vless",
       "server": "54.255.153.17",
@@ -11661,7 +11708,7 @@
     {
       "tag": "🇸🇬 【亚洲】新加坡02丨Vless",
       "type": "vless",
-      "server": "3.0.78.117",
+      "server": "54.169.99.132",
       "server_port": 443,
       "uuid": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -13879,6 +13926,19 @@
       }
     },
     {
+      "tag": "美国专线",
+      "type": "vless",
+      "server": "82.148.230.249",
+      "server_port": 443,
+      "uuid": "308e77f3-497c-44e9-bdd7-fef91bde53ac",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "🇺🇸 美国 | USA #2",
       "type": "vless",
       "server": "us-tube-01.kolhoz.fuck-rkn.xyz",
@@ -16055,6 +16115,19 @@
       }
     },
     {
+      "tag": "AI专线",
+      "type": "vless",
+      "server": "163.128.99.186",
+      "server_port": 443,
+      "uuid": "08e8f802-15b1-4874-8ed5-724a869a359e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "vps-vless-ws-cf",
       "type": "vless",
       "server": "3x-sub.linzhonghong.com",
@@ -16068,6 +16141,45 @@
         "type": "ws",
         "path": "/ws7f3k9x2q8m"
       }
+    },
+    {
+      "tag": "三网优化低带宽",
+      "type": "vless",
+      "server": "203.227.191.97",
+      "server_port": 443,
+      "uuid": "a816c16c-e49c-4504-b57c-8b984ba79c65",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "自动选择",
+      "type": "vless",
+      "server": "66.90.116.135",
+      "server_port": 443,
+      "uuid": "6b9aec02-7ea9-4760-bbfa-738341571e01",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "视频专线",
+      "type": "vless",
+      "server": "163.128.98.245",
+      "server_port": 443,
+      "uuid": "999ccd5a-7f5d-4cd2-8686-176bb0dc507b",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com"
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "🏳[www.v2nodes.com] vless- #1",
@@ -16345,7 +16457,7 @@
       "flow": "xtls-rprx-vision-udp443"
     },
     {
-      "tag": "剩余流量：343.89 GB",
+      "tag": "剩余流量：341.29 GB",
       "type": "vless",
       "server": "free.fugui.lol",
       "server_port": 47396,

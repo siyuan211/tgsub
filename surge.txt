@@ -11,6 +11,8 @@ zhuhai.uk 🇦🇱阿尔巴尼亚 = trojan, 89.125.139.115, 443, password=bfc876
 zhuhai.uk 🇦🇱阿尔巴尼亚 = trojan, 89.125.139.115, 443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=server39.9966338.xyz, skip-cert-verify=true
 🇦🇹[www.v2nodes.com] ss-AT-1614... = ss, 152.53.1.57, 8388, encrypt-method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx
 🇦🇹[www.v2nodes.com] ss-AT-1614... = ss, 152.53.1.57, 8388, encrypt-method=chacha20-ietf-poly1305, password=AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+🇦🇹[www.v2nodes.com] ss-AT-1595... = ss, 82.110.60.9, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇦🇹[www.v2nodes.com] ss-AT-1595... = ss, 82.110.60.9, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇦🇹奥地利 = trojan, 92.112.48.149, 443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=server41.9966338.xyz, skip-cert-verify=true
 zhuhai.uk 🇦🇹奥地利 = trojan, 92.112.48.149, 443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=server41.9966338.xyz, skip-cert-verify=true
 zhuhai.uk 🇦🇺澳大利亚 = trojan, sclass-01.catcat321.com, 20127, password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9, sni=hk.catxstar.com
@@ -65,6 +67,7 @@ zhuhai.uk 🇩🇪德国 06 = ss, 47.254.170.95, 443, encrypt-method=2022-blake3
 🇩🇪 德国 | DEU #9 = ss, 15.236.39.0, 443, encrypt-method=2022-blake3-chacha20-poly1305, password=+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 🇩🇪[www.v2nodes.com] ss-DE-1622... = ss, 47.254.149.88, 443, encrypt-method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 🇩🇪[www.v2nodes.com] ss-DE-1624... = ss, 107.151.141.97, 443, encrypt-method=2022-blake3-chacha20-poly1305, password=hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+🇩🇪[www.v2nodes.com] ss-DE-4959... = ss, 47.254.128.109, 443, encrypt-method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 🇩🇪[www.v2nodes.com] ss-DE-1247... = ss, 213.202.208.199, 7001, encrypt-method=aes-256-gcm, password=RexnBgU7EV5ADxG
 🇩🇪[www.v2nodes.com] ss-DE-1247... = ss, 213.202.208.199, 7001, encrypt-method=aes-256-gcm, password=RexnBgU7EV5ADxG
 🇩🇪 德国 Oracle 02 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 22084, encrypt-method=aes-256-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
@@ -153,11 +156,18 @@ zhuhai.uk 🇫🇷法国 03 = socks5, 144.56.22.78, 42000, L8wP3kQx, Zn5mR7vA
 🇫🇷[www.v2nodes.com] ss-FR-1615... = ss, 38.109.228.110, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇫🇷[www.v2nodes.com] ss-FR-1615... #1 = ss, 167.17.64.27, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇫🇷[www.v2nodes.com] ss-FR-1615... #1 = ss, 167.17.64.27, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇫🇷[www.v2nodes.com] ss-FR-1615... #2 = ss, 172.99.189.142, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇫🇷[www.v2nodes.com] ss-FR-1615... #2 = ss, 172.99.189.142, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇫🇷[www.v2nodes.com] ss-FR-1615... #2 = ss, 167.17.64.175, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇫🇷[www.v2nodes.com] ss-FR-1615... #2 = ss, 167.17.64.175, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇫🇷[www.v2nodes.com] ss-FR-1615... #3 = ss, 167.17.64.175, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇫🇷[www.v2nodes.com] ss-FR-1615... #3 = ss, 167.17.64.175, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇫🇷[www.v2nodes.com] ss-FR-1615... #4 = ss, 167.17.64.22, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇫🇷[www.v2nodes.com] ss-FR-1615... #4 = ss, 167.17.64.22, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇫🇷[www.v2nodes.com] ss-FR-1616... = ss, 23.162.152.22, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇫🇷[www.v2nodes.com] ss-FR-1616... = ss, 23.162.152.22, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇫🇷 法国 Oracle 02 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 21191, encrypt-method=aes-256-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
+🇫🇷 法国 | FRA #1 = trojan, starlink-fr1.251313.xyz, 443, password=jdKAsg6qEbypIQ7JZv6QAGXZ, sni=www.cloudflare.com, skip-cert-verify=true
+🇫🇷 法国 | FRA #1 = trojan, starlink-fr1.251313.xyz, 443, password=jdKAsg6qEbypIQ7JZv6QAGXZ, sni=www.cloudflare.com, skip-cert-verify=true
 zhuhai.uk 🇫🇷法国 01 = trojan, 37.59.114.37, 8443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=nat3.xxai.dpdns.org
 zhuhai.uk 🇫🇷法国 01 = trojan, 37.59.114.37, 8443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=nat3.xxai.dpdns.org
 zhuhai.uk 🇫🇷法国 02 = trojan, 153.56.171.97, 8443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=nat11.9966338.xyz, skip-cert-verify=true
@@ -188,8 +198,11 @@ zhuhai.uk 🇬🇧英国 06 = socks5, 94.194.165.32, 62000, QyVdo5ks, lcFa8dTH
 🇬🇧[www.v2nodes.com] ss-GB-1615... = ss, 142.202.51.22, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇬🇧[www.v2nodes.com] ss-GB-1615... #1 = ss, 38.114.120.221, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇬🇧[www.v2nodes.com] ss-GB-1615... #1 = ss, 38.114.120.221, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇬🇧[www.v2nodes.com] ss-GB-1616... = ss, 198.244.201.129, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇬🇧[www.v2nodes.com] ss-GB-1616... = ss, 198.244.201.129, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇬🇧[www.v2nodes.com] ss-GB-1616... = ss, 198.244.202.215, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇬🇧[www.v2nodes.com] ss-GB-1616... = ss, 198.244.202.215, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇬🇧[www.v2nodes.com] ss-GB-1616... #1 = ss, 198.244.202.215, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇬🇧[www.v2nodes.com] ss-GB-1616... #1 = ss, 198.244.202.215, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇬🇧 英国 Oracle 05 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 21193, encrypt-method=aes-256-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
 zhuhai.uk 🇬🇧英国 02 = trojan, 209.97.191.125, 443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=server41.9966338.xyz, skip-cert-verify=true
 zhuhai.uk 🇬🇧英国 02 = trojan, 209.97.191.125, 443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=server41.9966338.xyz, skip-cert-verify=true
@@ -233,12 +246,13 @@ zhuhai.uk 🇭🇰香港 01 = trojan, sclass-01.catcat321.com, 20101, password=8
 zhuhai.uk 🇭🇰香港 03 = trojan, sclass-01.catcat321.com, 20101, password=2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8, sni=hk.catxstar.com
 zhuhai.uk 🇭🇰香港 07 = trojan, sclass-01.catcat321.com, 20101, password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957, sni=hk.catxstar.com
 zhuhai.uk 🇭🇰香港 05 = trojan, sclass-01.catcat321.com, 20134, password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9, sni=hk.catxstar.com
+香港|@ripaojiedian = trojan, hkff.fzvip1.com, 27110, password=9ec9f3de-cb43-418e-9377-22e5e404c784, sni=www.biliimg.com, skip-cert-verify=true
+香港|@ripaojiedian = trojan, hkff.fzvip1.com, 27110, password=9ec9f3de-cb43-418e-9377-22e5e404c784, sni=www.biliimg.com, skip-cert-verify=true
 🇭🇰【亚洲】香港01丨V6【1x】 = trojan, ptxlv601.131497.xyz, 54357, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.lamer.com.hk, skip-cert-verify=true
 🇭🇰【亚洲】香港02丨V6【1x】 = trojan, ptxlv602.131497.xyz, 54357, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.lamer.com.hk, skip-cert-verify=true
 zhuhai.uk 🇭🇰香港 01 = vmess, hk2.998998.best, 443, username=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, ws=true, ws-path=/asivewritten, ws-headers=Host:server15.9966338.xyz, tls=true, sni=server15.9966338.xyz
 zhuhai.uk 🇭🇰香港 01 = vmess, hk2.998998.best, 443, username=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, ws=true, ws-path=/, tls=true, sni=server15.9966338.xyz
 🇭🇰HK_1|3.4MB/s = vmess, 0:0:0:0:0:ffff:8d0b:9561, 666, username=rootface, ws=true, ws-path=/tg@rootface
-🇭🇰HK_1|3.4MB/s = vmess, 0:0:0:0:0:ffff:8d0b:9561, 666, username=88888888-8888-8888-8888-888888888888, ws=true, ws-path=/, tls=true
 zhuhai.uk 🇭🇰香港 02 = vmess, 38.55.96.246, 2082, username=e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8, ws=true, ws-path=/vmess
 zhuhai.uk 🇭🇰香港 05 = vmess, r5g9m.xiaoyan.io, 16622, username=40c97604-fae8-42cb-9c65-032432047f87, ws=true, ws-path=/, ws-headers=Host:52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
 zhuhai.uk 🇭🇰香港 06 = vmess, b3z1a.xiaoyan.io, 16622, username=40c97604-fae8-42cb-9c65-032432047f87, ws=true, ws-path=/, ws-headers=Host:52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
@@ -272,6 +286,7 @@ zhuhai.uk 🇮🇹意大利 02 = ss, 202.50.253.99, 19999, encrypt-method=aes-25
 zhuhai.uk 🇮🇹意大利 03 = ss, 202.50.253.45, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 03 = ss, 202.50.253.99, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 04 = ss, 202.50.253.18, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+zhuhai.uk 🇮🇹意大利 04 = ss, 202.50.253.18, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 04 = ss, 202.50.253.90, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 05 = ss, 202.50.253.63, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 06 = ss, 202.50.253.27, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -298,17 +313,25 @@ zhuhai.uk 🇮🇹意大利 12 = ss, 202.50.253.18, 19999, encrypt-method=aes-25
 🇮🇹 意大利 | ITA #3 = ss, 202.50.253.81, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇮🇹 意大利 | ITA #3 = ss, 202.50.253.81, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇮🇹 意大利 | ITA #4 = ss, 202.50.253.27, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇮🇹 意大利 | ITA #4 = ss, 202.50.253.27, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇮🇹 意大利 | ITA #5 = ss, 202.50.253.63, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇮🇹 意大利 | ITA #5 = ss, 202.50.253.63, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇮🇹 意大利 | ITA #6 = ss, 202.50.253.18, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇮🇹 意大利 | ITA #6 = ss, 202.50.253.18, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇮🇹 意大利 | ITA #7 = ss, 202.50.253.45, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇮🇹 意大利 | ITA #7 = ss, 202.50.253.45, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇮🇹IT_3|1.7MB/s = ss, 202.50.253.54, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹IT_1|1.5MB/s = ss, 202.50.253.99, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹IT_1|1.5MB/s = ss, 202.50.253.99, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇮🇹IT_3|1.7MB/s = ss, 202.50.253.54, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇮🇹IT_4|3.5MB/s = ss, 202.50.253.99, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇮🇹IT_4|3.5MB/s = ss, 202.50.253.99, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1597... = ss, 185.164.175.81, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1597... = ss, 185.164.175.81, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... = ss, 202.50.253.72, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... = ss, 202.50.253.72, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... #3 = ss, 202.50.253.63, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... #3 = ss, 202.50.253.63, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... #6 = ss, 202.50.253.45, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... #6 = ss, 202.50.253.45, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... #7 = ss, 202.50.253.27, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... #7 = ss, 202.50.253.27, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... #8 = ss, 202.50.253.54, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇮🇹[www.v2nodes.com] ss-IT-1619... #8 = ss, 202.50.253.54, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 05 = trojan, sclass-01.catcat321.com, 20117, password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9, sni=hk.catxstar.com
 zhuhai.uk 🇮🇹意大利 01 = trojan, sclass-01.catcat321.com, 20217, password=2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8, sni=hk.catxstar.com
 zhuhai.uk 🇮🇹意大利 02 = trojan, sclass-01.catcat321.com, 20217, password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957, sni=hk.catxstar.com
@@ -321,10 +344,14 @@ zhuhai.uk 🇯🇵日本 09 = socks5, 103.248.150.66, 42000, paZFN3JA, EGJDy5Kg
 🇯🇵[www.v2nodes.com] ss-JP-1544... = ss, 84.247.155.196, 80, encrypt-method=aes-256-gcm, password=3eOFeNssde7PYYMv
 zhuhai.uk 🇯🇵日本 03 = ss, 47.245.32.129, 5555, encrypt-method=aes-256-gcm, password=123456
 zhuhai.uk 🇯🇵日本 04 = ss, 8.216.9.217, 5555, encrypt-method=aes-256-gcm, password=123456
+🇯🇵[www.v2nodes.com] ss-JP-1624... = ss, 47.245.40.193, 5555, encrypt-method=aes-256-gcm, password=123456
+🇯🇵[www.v2nodes.com] ss-JP-1624... = ss, 47.245.40.193, 5555, encrypt-method=aes-256-gcm, password=123456
 🇯🇵 日本 Black 03 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 22044, encrypt-method=aes-256-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
 🇯🇵 日本 Black 04 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 22069, encrypt-method=aes-256-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
 zhuhai.uk 🇯🇵日本 01 = trojan, jp3.998998.best, 443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=nat11.9966338.xyz, skip-cert-verify=true
 zhuhai.uk 🇯🇵日本 01 = trojan, jp3.998998.best, 443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=nat11.9966338.xyz, skip-cert-verify=true
+🇯🇵 日本 | JPN #1 = trojan, starlink-jp1.1card.cc, 443, password=jdKAsg6qEbypIQ7JZv6QAGXZ, sni=www.cloudflare.com, skip-cert-verify=true
+🇯🇵 日本 | JPN #1 = trojan, starlink-jp1.1card.cc, 443, password=jdKAsg6qEbypIQ7JZv6QAGXZ, sni=www.cloudflare.com, skip-cert-verify=true
 zhuhai.uk 🇯🇵日本 02 = trojan, 84.247.157.78, 8443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=nat11.9966338.xyz, skip-cert-verify=true
 zhuhai.uk 🇯🇵日本 02 = trojan, 84.247.157.78, 8443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=nat11.9966338.xyz, skip-cert-verify=true
 zhuhai.uk 🇯🇵日本 08 = trojan, sclass-01.catcat321.com, 20004, password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957, sni=hk.catxstar.com, skip-cert-verify=true
@@ -332,18 +359,20 @@ zhuhai.uk 🇯🇵日本 04 = trojan, sclass-01.catcat321.com, 20058, password=b
 🇯🇵【亚洲】日本01丨V6【1x】 = trojan, ptxlv601.131497.xyz, 54261, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 🇯🇵【亚洲】日本02丨V6【1x】 = trojan, ptxlv602.131497.xyz, 54261, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇯🇵日本 01 = vmess, JP032004.ssgreen.org, 443, username=9485f579-e702-4e0c-aefe-ba0ee92942cb, ws=true, ws-path=/wes, tls=true
-🇯🇵 免费-日本4-Ver.8 = vmess, 7ehpipv-g03.jp04-1d-vm0.entry.fr0528.art, 446, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本2-Ver.8 = vmess, newajx0-g03.jp02-e3-vm0.entry.fr0528.art, 11775, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本1-Ver.7 = vmess, smhgj43-g03.jp01-nn-vm0.entry.fr0528.art, 21583, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本3-Ver.7 = vmess, 7thal43-g03.jp03-j7-vm0.entry.fr0528.art, 21583, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本6-Ver.8 = vmess, stopi4v-g03.jp06-jz-vm0.entry.fr0528.art, 28785, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本7-Ver.2 = vmess, stwa64v-g03.jp07-sh-vm0.entry.fr0528.art, 28785, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本5-Ver.9 = vmess, 7mwpjpv-g03.jp05-h6-vm0.entry.fr0528.art, 46484, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本4-Ver.8 = vmess, smopip0-g03.jp04-1d-vm0.entry.fr0528.art, 446, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本2-Ver.8 = vmess, 7mwpl4v-g03.jp02-e3-vm0.entry.fr0528.art, 11775, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本1-Ver.7 = vmess, stwgl4v-g03.jp01-nn-vm0.entry.fr0528.art, 21583, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本3-Ver.7 = vmess, 7ewpj4v-g03.jp03-j7-vm0.entry.fr0528.art, 21583, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本6-Ver.8 = vmess, 78opipv-g03.jp06-jz-vm0.entry.fr0528.art, 28785, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本7-Ver.2 = vmess, smop6x3-g03.jp07-sh-vm0.entry.fr0528.art, 28785, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本5-Ver.9 = vmess, 7mhaj40-g03.jp05-h6-vm0.entry.fr0528.art, 46484, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
 🇰🇷 韩国 | KOR #1 = hysteria2, 3.36.109.24, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇰🇷韩国 01 = socks5, 218.52.200.62, 1080
 🇰🇷 韩国 LG = ss, 211.233.33.228, 8388, encrypt-method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure
 🇰🇷[www.v2nodes.com] ss-KR-1624... = ss, 211.233.33.228, 8388, encrypt-method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure
 🇰🇷[www.v2nodes.com] ss-KR-1624... = ss, 211.233.33.228, 8388, encrypt-method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure
+🇰🇷[www.v2nodes.com] ss-KR-1126... = ss, 115.161.136.145, 10099, encrypt-method=chacha20-ietf-poly1305, password=12242
+🇰🇷[www.v2nodes.com] ss-KR-1126... = ss, 115.161.136.145, 10099, encrypt-method=chacha20-ietf-poly1305, password=12242
 🇰🇷 韩国 G-Core 07 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 40027, encrypt-method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
 🇰🇷【亚洲】韩国01三网优化 2x = trojan, 43.202.109.232, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=m.sinsangmarket.kr, skip-cert-verify=true
 zhuhai.uk 🇰🇷韩国 02 = trojan, sclass-01.catcat321.com, 20001, password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9, sni=hk.catxstar.com
@@ -376,24 +405,34 @@ zhuhai.uk 🇳🇬尼日利亚 04 = trojan, sclass-a1.catcat321.com, 20051, pass
 🇳🇬 尼日利亚 Melbikomas 11 = trojan, sclass-c2.catcat321.com, 20051, password=40a8a71b-91d3-4b63-9907-5e12ad2259c1, sni=hk.catxstar.com, skip-cert-verify=true
 zhuhai.uk 🇳🇬尼日利亚 01 = trojan, sclass-01.catcat321.com, 20103, password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9, sni=hk.catxstar.com, skip-cert-verify=true
 🇳🇬 尼日利亚 Melbikomas 04 = trojan, sclass-01.catcat321.com, 20103, password=82a1c880-a864-4966-9cdd-d606ef82a83b, sni=hk.catxstar.com, skip-cert-verify=true
+🇳🇱 荷兰 | NLD #3 = hysteria2, big2.cf-data-sync.ru, 443, password=a4b069f8-c87a-424a-a196-46743963f06c, sni=big2.cf-data-sync.ru, skip-cert-verify=true
+🇳🇱 荷兰 | NLD #5 = hysteria2, nl.angelinavpn.com, 14443, password=7ce0ea0c-34d8-4e4b-b4ed-cac22487e158, sni=top8hs.online, skip-cert-verify=true
 zhuhai.uk 🇳🇱荷兰 05 = socks5, 82.47.152.44, 42000, userLjVB, Ks4Iab43
 zhuhai.uk 🇳🇱荷兰 04 = socks5, 109.66.136.35, 62000, r3ZzP8WW, zdnivBaI
+🇳🇱[www.v2nodes.com] ss-NL-1510... = ss, 82.38.31.162, 443, encrypt-method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A
+🇳🇱[www.v2nodes.com] ss-NL-1510... = ss, 82.38.31.162, 443, encrypt-method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A
 🇳🇱[www.v2nodes.com] ss-NL-1625... = ss, 213.176.16.147, 1080, encrypt-method=chacha20-ietf-poly1305, password=h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
 🇳🇱[www.v2nodes.com] ss-NL-1625... = ss, 213.176.16.147, 1080, encrypt-method=chacha20-ietf-poly1305, password=h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
 🇳🇱[www.v2nodes.com] ss-NL-1400... = ss, 178.83.185.156, 8080, encrypt-method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A
-🇳🇱[www.v2nodes.com] ss-NL-1400... = ss, 178.83.185.156, 8080, encrypt-method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A
 🇳🇱[www.v2nodes.com] ss-NL-1451... = ss, 82.38.31.178, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
 🇳🇱[www.v2nodes.com] ss-NL-1451... = ss, 82.38.31.178, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... = ss, 82.38.31.181, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... = ss, 82.38.31.181, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
 🇳🇱[www.v2nodes.com] ss-NL-1452... = ss, 82.38.31.216, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
-🇳🇱[www.v2nodes.com] ss-NL-1452... = ss, 82.38.31.216, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #1 = ss, 82.38.31.216, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #1 = ss, 82.38.31.216, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
 🇳🇱[www.v2nodes.com] ss-NL-1452... #1 = ss, 82.38.31.207, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
-🇳🇱[www.v2nodes.com] ss-NL-1452... #1 = ss, 82.38.31.207, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #2 = ss, 82.38.31.207, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #2 = ss, 82.38.31.207, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
 🇳🇱[www.v2nodes.com] ss-NL-1452... #2 = ss, 82.38.31.203, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
-🇳🇱[www.v2nodes.com] ss-NL-1452... #2 = ss, 82.38.31.203, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #3 = ss, 82.38.31.203, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #3 = ss, 82.38.31.203, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
 🇳🇱[www.v2nodes.com] ss-NL-1452... #3 = ss, 193.29.139.198, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
-🇳🇱[www.v2nodes.com] ss-NL-1452... #3 = ss, 193.29.139.198, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #4 = ss, 193.29.139.198, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #4 = ss, 193.29.139.198, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
 🇳🇱[www.v2nodes.com] ss-NL-1452... #4 = ss, 82.38.31.213, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
-🇳🇱[www.v2nodes.com] ss-NL-1452... #4 = ss, 82.38.31.213, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #5 = ss, 82.38.31.213, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
+🇳🇱[www.v2nodes.com] ss-NL-1452... #5 = ss, 82.38.31.213, 8080, encrypt-method=chacha20-ietf-poly1305, password=k1dBOmOB4oqi7Ump37a1bQ
 🇳🇱[www.v2nodes.com] ss-NL-1564... = ss, 82.38.31.46, 8080, encrypt-method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A
 🇳🇱[www.v2nodes.com] ss-NL-1564... = ss, 82.38.31.46, 8080, encrypt-method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A
 zhuhai.uk 🇳🇱荷兰 03 = ss, 202.50.253.27, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -429,6 +468,7 @@ zhuhai.uk 🇷🇺俄罗斯 = socks5, 95.64.184.238, 1080
 github.com/freefq - 俄罗斯  1 = ss, 185.242.86.156, 54170, encrypt-method=chacha20-ietf-poly1305, password=36ZCHeabUSfKjfQEvJ4HDV
 🇸🇪[www.v2nodes.com] ss-SE-1615... = ss, 138.199.55.243, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇸🇪[www.v2nodes.com] ss-SE-1615... = ss, 138.199.55.243, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+🇸🇬 新加坡 | SGP #6 = hysteria2, 175.41.153.236, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
 🇸🇬【亚洲】新加坡01丨直连 = hysteria2, 172.104.167.78, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 🇸🇬【亚洲】新加坡02丨直连 = hysteria2, 139.162.48.52, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇸🇬新加坡 02 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a
@@ -487,6 +527,8 @@ zhuhai.uk 🇹🇭泰国 11 = socks5, 109.66.135.179, 62000, BKE6uict, iPCfwOuw
 zhuhai.uk 🇹🇭泰国 01 = trojan, sclass-01.catcat321.com, 20006, password=82a1c880-a864-4966-9cdd-d606ef82a83b, sni=hk.catxstar.com
 zhuhai.uk 🇹🇭泰国 02 = trojan, sclass-01.catcat321.com, 20006, password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957, sni=hk.catxstar.com
 zhuhai.uk 🇹🇭泰国 09 = trojan, sclass-01.catcat321.com, 20006, password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9, sni=hk.catxstar.com
+🇹🇷240383 | ⚡️Telegram = t.me/S... = hysteria2, tr.trapxan.ir, 2098, password=pogcxhkpvspxtkkk, sni=tr.trapxan.ir
+🇹🇷240403 | ⚡️Telegram = t.me/S... = hysteria2, tr.trapxan.ir, 2098, password=2gwalu0gd9ohznsz, sni=tr.trapxan.ir
 zhuhai.uk 🇹🇷土耳其 01 = trojan, sclass-01.catcat321.com, 20018, password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9, sni=hk.catxstar.com, skip-cert-verify=true
 zhuhai.uk 🇹🇷土耳其 04 = trojan, sclass-01.catcat321.com, 20018, password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957, sni=hk.catxstar.com, skip-cert-verify=true
 台湾1|@ripaojiedian = trojan, zhilegelian444.bpca2026.top, 443, password=918cca0d-641f-4160-b3d2-1e48c15d1dd0, sni=zhilegelian444.bpca2026.top, skip-cert-verify=true
@@ -507,7 +549,9 @@ zhuhai.uk 🇺🇸美国 04 = hysteria2, 176.122.147.114, 443, password=bwh-hy2-
 🇺🇸139909 | ⚡️Telegram = t.me/S... = hysteria2, 54.213.89.22, 443, password=qQe1z5kU8kN6SlKnDt9Ru3Qp, sni=vk.com, skip-cert-verify=true
 🇺🇸 美国 | USA = hysteria2, 179.254.186.152, 8443, password=2c11e026-9a44-47f4-9232-712c7a5288ce, sni=portal-702s5.tokmods.top, skip-cert-verify=true
 🇺🇸 美国 | USA #4 = hysteria2, 179.254.186.152, 8443, password=2c11e026-9a44-47f4-9232-712c7a5288ce, sni=portal-702s5.tokmods.top, skip-cert-verify=true
+🇺🇸 美国 | USA #6 = hysteria2, 179.254.186.152, 8443, password=2c11e026-9a44-47f4-9232-712c7a5288ce, sni=portal-702s5.tokmods.top, skip-cert-verify=true
 🇺🇸 美国 | USA 4 = hysteria2, 179.254.186.152, 8443, password=2c11e026-9a44-47f4-9232-712c7a5288ce, sni=portal-702s5.tokmods.top, skip-cert-verify=true
+🇺🇸 美国 | USA 6 = hysteria2, 179.254.186.152, 8443, password=2c11e026-9a44-47f4-9232-712c7a5288ce, sni=portal-702s5.tokmods.top, skip-cert-verify=true
 🇺🇸【北美洲】美国01原生丨直连【2x】 = hysteria2, 172.235.36.105, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=bing.com, skip-cert-verify=true
 🇺🇸【北美洲】美国02原生丨直连【2x】 = hysteria2, 172.233.154.246, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇺🇸美国 10 = hysteria2, asb.arlozhang.qzz.io, 34473, password=d088405a-7e24-48c7-851d-5a4b48aa9e2e, sni=asb.arlozhang.qzz.io
@@ -523,16 +567,15 @@ zhuhai.uk 🇺🇸美国 23 = socks5, 23.230.200.176, 62000, u1f0cijj, ppyefe3k
 zhuhai.uk 🇺🇸美国 24 = socks5, 216.132.114.27, 62000, JzufiJ62, 75bPoRcB
 zhuhai.uk 🇺🇸美国 29 = socks5, 216.132.114.27, 62000, JzufiJ62, 75bPoRcB
 🇺🇸[www.v2nodes.com] ss-US-1615... = ss, 137.184.89.151, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇺🇸[www.v2nodes.com] ss-US-1615... = ss, 137.184.89.151, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇺🇸[www.v2nodes.com] ss-US-1615... #1 = ss, 38.128.66.32, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇺🇸[www.v2nodes.com] ss-US-1615... #1 = ss, 38.128.66.32, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇺🇸[www.v2nodes.com] ss-US-1616... = ss, 149.40.57.134, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇺🇸[www.v2nodes.com] ss-US-1616... = ss, 149.40.57.134, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🇺🇸[www.v2nodes.com] ss-US-1616... #1 = ss, 38.91.107.188, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇺🇸[www.v2nodes.com] ss-US-1616... #1 = ss, 38.91.107.188, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇺🇸 美国 ReliableSite.Net 19 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 40030, encrypt-method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
 🇺🇸 美国 ReliableSite.Net 20 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 40031, encrypt-method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
 🇺🇸 美国 ReliableSite.Net 03 = ss, 038b7750485a79a0.lebufflonfermegroup.us, 40032, encrypt-method=aes-128-gcm, password=d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
+🇺🇸[www.v2nodes.com] ss-US-1620... = ss, 23.230.52.119, 42878, encrypt-method=chacha20-ietf-poly1305, password=ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+🇺🇸[www.v2nodes.com] ss-US-1620... = ss, 23.230.52.119, 42878, encrypt-method=chacha20-ietf-poly1305, password=ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
 zhuhai.uk 🇺🇸美国 08 = ss, 129.146.200.42, 50356, encrypt-method=2022-blake3-chacha20-poly1305, password=1KRWYoNOBU1OXV+dLChiRageSP9uIRY2wsJPieRC7kY=
 zhuhai.uk 🇺🇸美国 08 = ss, 129.146.200.42, 50356, encrypt-method=2022-blake3-chacha20-poly1305, password=1KRWYoNOBU1OXV+dLChiRageSP9uIRY2wsJPieRC7kY=
 zhuhai.uk 🇺🇸美国 01 = trojan, us3-2.998998.best, 443, password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb, sni=nat3.xxai.dpdns.org
@@ -581,7 +624,6 @@ zhuhai.uk 🇺🇸美国 15 = vmess, US032020.ssgreen.org, 443, username=25e53ac
 zhuhai.uk 🇺🇸美国 15 = vmess, US032010.westmgreen.com, 443, username=9fbdc725-5523-457c-a6f6-923073237162, ws=true, ws-path=/wes, ws-headers=Host:US032010.westmgreen.com, tls=true, sni=US032010.westmgreen.com
 🇺🇸 美国 | USA = vmess, 172.236.252.162, 443, username=a7e26545-0fb8-4d50-94bc-3740d57a33e8
 🇺🇸US_3|3.1MB/s = vmess, 172.236.252.162, 443, username=a7e26545-0fb8-4d50-94bc-3740d57a33e8
-🇺🇸US_3|3.1MB/s = vmess, 172.236.252.162, 443, username=a7e26545-0fb8-4d50-94bc-3740d57a33e8, tls=true
 github.com/freefq - 美国CloudFlare公司CDN节点  = vmess, www.darkroom.lol, 8080, username=22826b44-5c1a-4b4b-dbaa-83a2e8bd95f0, ws=true, ws-path=/, ws-headers=Host:www.darkroom.lol
 github.com/freefq - 美国CloudFlare公司CDN节点  = vmess, server31.beheshtbaneh.com, 8880, username=4154143c-bbba-47a4-9f79-c2ed087cbcc9, ws=true, ws-path=/, ws-headers=Host:server31.beheshtbaneh.com
 github.com/freefq - 美国CloudFlare公司CDN节点  = vmess, 104.21.82.183, 8880, username=5a7021e0-26b4-45d6-b175-fe551601ca97, ws=true, ws-path=/, ws-headers=Host:server26.beheshtbaneh.com
@@ -590,7 +632,8 @@ zhuhai.uk 🇺🇸美国 12 = vmess, r5g9m.xiaoyan.io, 16648, username=40c97604-
 zhuhai.uk 🇺🇸美国 13 = vmess, b3z1a.xiaoyan.io, 16648, username=40c97604-fae8-42cb-9c65-032432047f87, ws=true, ws-path=/, ws-headers=Host:52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
 🇺🇸 美国 | USA = vmess, 172.245.106.236, 23567, username=94b804fa-f7f0-4105-9544-ec667c876bee
 🇺🇸 美国 | USA #23 = vmess, 172.245.106.236, 23567, username=94b804fa-f7f0-4105-9544-ec667c876bee
-🇺🇸 美国 | USA #23 = vmess, 172.245.106.236, 23567, username=94b804fa-f7f0-4105-9544-ec667c876bee, tls=true
+🇺🇸 美国 | USA #3 = vmess, 172.245.106.236, 23567, username=94b804fa-f7f0-4105-9544-ec667c876bee
+🇺🇸 美国 | USA #3 = vmess, 172.245.106.236, 23567, username=94b804fa-f7f0-4105-9544-ec667c876bee, tls=true
 🇺🇸 美国 | USA = vmess, 172.245.106.236, 52080, username=069b590d-895b-4707-bf71-7c204c3f6e77
 zhuhai.uk 🇻🇳越南 = socks5, 103.184.113.190, 62000, qT46DZLv, jHsK2gqs
 zhuhai.uk 🇻🇳越南 02 = socks5, 103.184.113.84, 62000, qT46DZLv, jHsK2gqs
@@ -603,6 +646,8 @@ zhuhai.uk 🇻🇳越南 01 = trojan, sclass-01.catcat321.com, 20081, password=7
 @OutlineReleasedKey #5 = hysteria2, pl.alderfield.apruxdomain.xyz, 443, password=96c05d38-f509-4968-8970-4a11918983ec, sni=pl.alderfield.apruxdomain.xyz
 @OutlineReleasedKey #6 = hysteria2, se-reserv.alderfield.apruxdomain.xyz, 443, password=96c05d38-f509-4968-8970-4a11918983ec, sni=se-reserv.alderfield.apruxdomain.xyz
 @OutlineReleasedKey #7 = hysteria2, 48.102.130.17, 443, password=PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4, sni=de2.substituteme.space
+@VPsave = hysteria2, 72.5.43.195, 443, password=9f1c560b-441f-40a4-a5fd-14b81b53838e, sni=buch-3.turbo-tunnel.com
+@VPsave #1 = hysteria2, dc1.evilnet.lat, 443, password=cf4bb54a-7b88-4edf-962b-8068c7ecfffa, sni=dc1.evilnet.lat
 @VPsave #2 = hysteria2, dc1.evilnet.lat, 443, password=cf4bb54a-7b88-4edf-962b-8068c7ecfffa, sni=dc1.evilnet.lat
 @appsooner کانال تلگرام 🕊️ = hysteria2, 216.73.157.142, 443, password=74bec046f0004aa5bc280ecc4ab50465, sni=216.73.157.142
 @confiig_hub #1 = hysteria2, 130.49.161.70, 443, password=p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR, sni=hy2.aspidnet.xyz
@@ -638,6 +683,7 @@ https://alvin9999.com #1 = hysteria2, 2001:bc8:32d7:17b::11, 22000, password=don
 https://alvin9999.com #2 = hysteria2, 2001:bc8:32d7:17b::13, 22000, password=dongtaiwang.com, sni=www.microsoft.com, skip-cert-verify=true
 🪔74@oneclickvpnkeys = hysteria2, hy2.u-xo.ru, 25443, password=BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA, sni=hy2.u-xo.ru
 Channel : @Daily_Configs = hysteria2, mahan.drag0n.ir, 29571, password=mcfnc10qzs0jt5g5, sni=mahan.drag0n.ir, skip-cert-verify=true
+@EXPRESSVPN_420 = hysteria2, 128.140.7.223, 30000, password=71rv8razg7dylovi, sni=dash.mahdighofran.xyz
 @v2ray_phoenix = hysteria2, 128.140.7.223, 30000, password=71rv8razg7dylovi, sni=dash.mahdighofran.xyz
 @MigMigVPNSHOP = hysteria2, itxa1poj.zibayeman.com, 31229, password=ai8f50xzr51p6qwn, sni=itxa1poj.zibayeman.com
 @KAFING_2 = hysteria2, 181.214.99.162, 35000, password=b4bd0613-ff7c-4f2f-954d-185915e6ddad, sni=api.kermanshahi.org, skip-cert-verify=true
@@ -657,33 +703,26 @@ Telegram@vpnjey #9 = hysteria2, 179.61.138.145, 36264, password=vPNJEy, sni=de2.
 @OutlineReleasedKey #1 = hysteria2, 91.211.27.231, 42848, password=04920673-035c-410d-94e4-5b1469d3fb6f, sni=91.211.27.231
 @VPsave = hysteria2, 192.9.179.140, 51000, password=8b1faf91-b14b-49fb-8b48-5e836d1969ce, sni=cn.cremedelamer.com, skip-cert-verify=true
 Channel : @Daily_Configs #1 = hysteria2, mahan.drag0n.ir, 52819, password=mcfnc10qzs0jt5g5, sni=mahan.drag0n.ir, skip-cert-verify=true
-🏳[www.v2nodes.com] ss- #11 = ss, 82.38.31.162, 443, encrypt-method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A
+🏳[www.v2nodes.com] ss- #1 = ss, 47.254.149.216, 443, encrypt-method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 🏳[www.v2nodes.com] ss- #11 = ss, 82.38.31.162, 443, encrypt-method=chacha20-ietf-poly1305, password=oZIoA69Q8yhcQV8ka3Pa3A
 🏳[www.v2nodes.com] ss- #2 = ss, 47.254.149.216, 443, encrypt-method=2022-blake3-chacha20-poly1305, password=8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-🏳[www.v2nodes.com] ss- #1 = ss, 51.222.12.127, 445, encrypt-method=aes-256-gcm, password=zDNVedRFPQexG9v
+🏳[www.v2nodes.com] ss- = ss, 51.222.12.127, 445, encrypt-method=aes-256-gcm, password=zDNVedRFPQexG9v
+🏳[www.v2nodes.com] ss- = ss, 51.222.12.127, 445, encrypt-method=aes-256-gcm, password=zDNVedRFPQexG9v
 🏳[www.v2nodes.com] ss- #1 = ss, 51.222.12.127, 445, encrypt-method=aes-256-gcm, password=zDNVedRFPQexG9v
 🏳[www.v2nodes.com] ss- #10 = ss, 47.245.40.193, 5555, encrypt-method=aes-256-gcm, password=123456
-🏳[www.v2nodes.com] ss- #10 = ss, 47.245.40.193, 5555, encrypt-method=aes-256-gcm, password=123456
-🏳[www.v2nodes.com] ss- #3 = ss, 57.129.113.16, 8388, encrypt-method=chacha20-ietf-poly1305, password=NcAXc0UZI6yQJE1p8QmOv8
+🏳[www.v2nodes.com] ss- #2 = ss, 57.129.113.16, 8388, encrypt-method=chacha20-ietf-poly1305, password=NcAXc0UZI6yQJE1p8QmOv8
+🏳[www.v2nodes.com] ss- #2 = ss, 57.129.113.16, 8388, encrypt-method=chacha20-ietf-poly1305, password=NcAXc0UZI6yQJE1p8QmOv8
 🏳[www.v2nodes.com] ss- #3 = ss, 57.129.113.16, 8388, encrypt-method=chacha20-ietf-poly1305, password=NcAXc0UZI6yQJE1p8QmOv8
 🏳[www.v2nodes.com] ss- = ss, 82.110.60.9, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🏳[www.v2nodes.com] ss- = ss, 82.110.60.9, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🏳[www.v2nodes.com] ss- #13 = ss, 23.150.152.38, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🏳[www.v2nodes.com] ss- #13 = ss, 23.150.152.38, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🏳[www.v2nodes.com] ss- #4 = ss, 172.99.189.142, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🏳[www.v2nodes.com] ss- #4 = ss, 172.99.189.142, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🏳[www.v2nodes.com] ss- #5 = ss, 167.17.64.22, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🏳[www.v2nodes.com] ss- #5 = ss, 167.17.64.22, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🏳[www.v2nodes.com] ss- #6 = ss, 198.244.201.129, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🏳[www.v2nodes.com] ss- #6 = ss, 198.244.201.129, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🏳[www.v2nodes.com] ss- #7 = ss, 202.50.253.72, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🏳[www.v2nodes.com] ss- #7 = ss, 202.50.253.72, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-🏳[www.v2nodes.com] ss- #9 = ss, 185.164.175.81, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🏳[www.v2nodes.com] ss- #9 = ss, 185.164.175.81, 19999, encrypt-method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 github.com/freefq - 广东省江门市移动 8 = ss, service.ouluyun9803.com, 20003, encrypt-method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2
 github.com/freefq - 广东省江门市移动 12 = ss, service.ouluyun9803.com, 20005, encrypt-method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2
 github.com/freefq - 广东省江门市移动 11 = ss, service.ouluyun9803.com, 26667, encrypt-method=chacha20-ietf-poly1305, password=d6105bbd-be0d-45b2-82ad-31fd1071c1d2
-🏳[www.v2nodes.com] ss- #12 = ss, 23.230.52.119, 42878, encrypt-method=chacha20-ietf-poly1305, password=ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
 🏳[www.v2nodes.com] ss- #12 = ss, 23.230.52.119, 42878, encrypt-method=chacha20-ietf-poly1305, password=ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
 vps-trojan-ws-cf = trojan, 3x-sub.linzhonghong.com, 443, password=c48qMRRfLJ3kwD4P_XpgfIq6
 剩余流量：0 = trojan, 13.196.200.56, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true

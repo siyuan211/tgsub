@@ -6,7 +6,7 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: "剩余流量：159.46 GB"
+  - name: "剩余流量：158.91 GB"
     type: "vless"
     server: "free.fugui.pics"
     port: 47396
@@ -162,7 +162,7 @@ proxy-groups:
     type: select
     proxies:
       - DIRECT
-      - "剩余流量：159.46 GB"
+      - "剩余流量：158.91 GB"
       - "距离下次重置剩余：28 天"
       - "套餐到期：2027-01-06"
       - "永久官网:富贵.lol"

@@ -146,7 +146,7 @@ proxies:
     sni: "server39.9966338.xyz"
     skip-cert-verify: true
   - name: "🇦🇷 阿根廷Y01"
-    server: "1.8.h.a.i.p.3.9.6.ar01-ae5.entry.v51124-3a.qpon"
+    server: "s.m.w.g.i.4.3.9.6.ar01-ae5.entry.v51124-3a.qpon"
     port: 20026
     type: "ss"
     cipher: "aes-256-gcm"
@@ -207,7 +207,7 @@ proxies:
       headers:
         Host: "speed.dulacloud.store"
   - name: "🇦🇺 澳大利亚Y01"
-    server: "1.t.w.a.i.x.v.9.6.au01-ae5.entry.v51124-3a.qpon"
+    server: "s.t.o.a.i.4.0.9.6.au01-ae5.entry.v51124-3a.qpon"
     port: 20061
     type: "ss"
     cipher: "aes-256-gcm"
@@ -441,7 +441,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇨🇦 加拿大Y01"
-    server: "s.m.w.a.l.p.h.9.6.ca01-ae5.entry.v51124-3a.qpon"
+    server: "s.m.w.p.i.p.v.9.6.ca01-ae5.entry.v51124-3a.qpon"
     port: 20056
     type: "ss"
     cipher: "aes-256-gcm"
@@ -821,7 +821,7 @@ proxies:
     tls: true
     servername: "db66aft.ch1.h1clayd.click"
   - name: "🇨🇳 台湾Y01 | IEPL | x2"
-    server: "7.m.w.g.i.p.0.9.6.tw01-ae5.entry.v51124-3a.qpon"
+    server: "s.e.o.g.l.4.v.9.6.tw01-ae5.entry.v51124-3a.qpon"
     port: 20006
     type: "ss"
     cipher: "aes-256-gcm"
@@ -941,7 +941,7 @@ proxies:
     password: "NcAXc0UZI6yQJE1p8QmOv8"
     udp: true
   - name: "🇩🇪 德国Y01"
-    server: "n.m.h.g.l.4.h.9.6.de01-ae5.entry.v51124-3a.qpon"
+    server: "7.m.w.a.i.p.3.9.6.de01-ae5.entry.v51124-3a.qpon"
     port: 20051
     type: "ss"
     cipher: "aes-256-gcm"
@@ -1672,7 +1672,7 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "德国1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 19482
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -2460,7 +2460,7 @@ proxies:
     server: "23.162.152.22"
     type: "ss"
   - name: "🇫🇷 法国Y01"
-    server: "n.m.o.a.j.p.v.9.6.fr01-ae5.entry.v51124-3a.qpon"
+    server: "7.m.h.g.j.x.h.9.6.fr01-ae5.entry.v51124-3a.qpon"
     port: 20066
     type: "ss"
     cipher: "aes-256-gcm"
@@ -2843,7 +2843,7 @@ proxies:
     password: "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     udp: true
   - name: "🇬🇧 英国Y01"
-    server: "1.8.h.a.i.p.3.9.6.gb01-ae5.entry.v51124-3a.qpon"
+    server: "s.8.o.g.l.4.v.9.6.gb01-ae5.entry.v51124-3a.qpon"
     port: 20021
     type: "ss"
     cipher: "aes-256-gcm"
@@ -2989,7 +2989,7 @@ proxies:
     servername: "node-uk.connectsuite.org"
   - name: "英国1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 62015
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -3159,7 +3159,7 @@ proxies:
     username: "r3ZzP8WW"
     password: "zdnivBaI"
   - name: "🇭🇰 香港Y03 | IEPL"
-    server: "7.t.h.p.l.4.h.9.6.hk03-ae5.entry.v51124-3a.qpon"
+    server: "1.e.h.a.i.x.0.9.6.hk03-ae5.entry.v51124-3a.qpon"
     port: 761
     type: "ss"
     cipher: "aes-256-gcm"
@@ -3180,7 +3180,7 @@ proxies:
     password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
     udp: true
   - name: "🇭🇰 香港Y04 | IEPL"
-    server: "1.t.w.g.6.x.h.9.6.hk04-ae5.entry.v51124-3a.qpon"
+    server: "n.e.w.p.l.4.0.9.6.hk04-ae5.entry.v51124-3a.qpon"
     port: 805
     type: "ss"
     cipher: "aes-256-gcm"
@@ -3215,28 +3215,28 @@ proxies:
     password: "ea1bd78b-84bb-3a3b-87c1-516320ce9ddc"
     udp: true
   - name: "🇭🇰 香港Y06 | x0.8"
-    server: "7.e.w.g.i.x.v.9.6.hk06-ae5.entry.v51124-3a.qpon"
+    server: "1.e.o.p.j.p.h.9.6.hk06-ae5.entry.v51124-3a.qpon"
     port: 1414
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇭🇰 香港Y07 | x0.8"
-    server: "s.t.h.g.i.4.0.9.6.hk07-ae5.entry.v51124-3a.qpon"
+    server: "n.m.o.g.6.p.v.9.6.hk07-ae5.entry.v51124-3a.qpon"
     port: 1421
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇭🇰 香港Y05 | IEPL"
-    server: "n.t.w.p.l.p.v.9.6.hk05-ae5.entry.v51124-3a.qpon"
+    server: "s.m.w.a.i.x.0.9.6.hk05-ae5.entry.v51124-3a.qpon"
     port: 1813
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇭🇰 香港Y02 | IEPL"
-    server: "1.8.h.g.i.p.h.9.6.hk02-ae5.entry.v51124-3a.qpon"
+    server: "7.t.o.g.l.p.v.9.6.hk02-ae5.entry.v51124-3a.qpon"
     port: 14561
     type: "ss"
     cipher: "aes-256-gcm"
@@ -3257,7 +3257,7 @@ proxies:
     password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
     udp: true
   - name: "🇭🇰 香港Y08 | x0.8"
-    server: "n.t.o.g.l.x.3.9.6.hk08-ae5.entry.v51124-3a.qpon"
+    server: "s.t.w.p.l.x.3.9.6.hk08-ae5.entry.v51124-3a.qpon"
     port: 18644
     type: "ss"
     cipher: "aes-256-gcm"
@@ -3278,7 +3278,7 @@ proxies:
     password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
     udp: true
   - name: "🇭🇰 香港Y01"
-    server: "7.8.w.g.l.4.3.9.6.hk01-ae5.entry.v51124-3a.qpon"
+    server: "n.8.w.g.j.x.h.9.6.hk01-ae5.entry.v51124-3a.qpon"
     port: 19273
     type: "ss"
     cipher: "aes-256-gcm"
@@ -3610,21 +3610,6 @@ proxies:
     udp: true
     tls: true
     servername: "swdist.apple.com"
-  - name: "香港2 免费线路 1x"
-    type: "vless"
-    server: "free.fugui.lol"
-    port: 54075
-    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    skip-cert-verify: false
-    client-fingerprint: "ios"
-    servername: "swdist.apple.com"
-    reality-opts:
-      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
-      short-id: "fa514b83"
-      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇭🇰香港 01 #4"
     type: "vmess"
     server: "hk2.998998.best"
@@ -3653,7 +3638,7 @@ proxies:
     ws-opts:
       path: "/"
   - name: "🇭🇰 香港Y11 | IEPL"
-    server: "s.t.w.a.i.p.3.9.6.hk11-vm5.entry.v51124-3a.qpon"
+    server: "s.t.w.a.l.x.3.9.6.hk11-vm5.entry.v51124-3a.qpon"
     port: 576
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -3701,7 +3686,7 @@ proxies:
     ws-opts:
       path: "/vmess"
   - name: "🇭🇰 香港Y10 | IEPL"
-    server: "1.m.h.g.l.4.0.9.6.hk10-vm5.entry.v51124-3a.qpon"
+    server: "s.8.o.p.6.p.v.9.6.hk10-vm5.entry.v51124-3a.qpon"
     port: 13484
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -3716,7 +3701,7 @@ proxies:
         Host: "speedtest-bgp-01-10.entry-0.chinasnow.net"
     udp: true
   - name: "🇭🇰 香港Y09 | IEPL"
-    server: "7.e.o.g.6.x.0.9.6.hk09-vm5.entry.v51124-3a.qpon"
+    server: "1.e.w.g.j.p.v.9.6.hk09-vm5.entry.v51124-3a.qpon"
     port: 15266
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -4006,7 +3991,7 @@ proxies:
     username: "rnt2L4XO"
     password: "KT5hiU8o"
   - name: "🇮🇳 印度Y01"
-    server: "s.t.o.a.l.x.3.9.6.in01-ae5.entry.v51124-3a.qpon"
+    server: "n.m.o.a.i.x.3.9.6.in01-ae5.entry.v51124-3a.qpon"
     port: 20046
     type: "ss"
     cipher: "aes-256-gcm"
@@ -4622,28 +4607,28 @@ proxies:
     server: "84.247.155.196"
     type: "ss"
   - name: "🇯🇵 日本Y01 | IEPL"
-    server: "s.t.o.a.i.4.0.9.6.jp01-ae5.entry.v51124-3a.qpon"
+    server: "7.m.h.p.6.p.v.9.6.jp01-ae5.entry.v51124-3a.qpon"
     port: 474
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇯🇵 日本Y02 | IEPL"
-    server: "7.m.w.g.6.x.v.9.6.jp02-ae5.entry.v51124-3a.qpon"
+    server: "7.t.o.g.i.x.h.9.6.jp02-ae5.entry.v51124-3a.qpon"
     port: 484
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇯🇵 日本Y03 | IEPL"
-    server: "1.m.o.g.j.x.v.9.6.jp03-ae5.entry.v51124-3a.qpon"
+    server: "1.8.h.g.6.x.3.9.6.jp03-ae5.entry.v51124-3a.qpon"
     port: 489
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇯🇵 日本Y04 | IEPL"
-    server: "7.t.w.a.j.p.0.9.6.jp04-ae5.entry.v51124-3a.qpon"
+    server: "1.t.w.g.6.4.3.9.6.jp04-ae5.entry.v51124-3a.qpon"
     port: 494
     type: "ss"
     cipher: "aes-256-gcm"
@@ -4671,35 +4656,35 @@ proxies:
     password: "123456"
     udp: true
   - name: "🇯🇵 日本Y09 | IEPL"
-    server: "7.m.o.a.6.4.h.9.6.jp09-ae5.entry.v51124-3a.qpon"
+    server: "1.8.w.p.6.p.3.9.6.jp09-ae5.entry.v51124-3a.qpon"
     port: 11159
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇯🇵 日本Y08 | IEPL"
-    server: "1.t.o.g.l.x.3.9.6.jp08-ae5.entry.v51124-3a.qpon"
+    server: "s.m.h.a.i.p.v.9.6.jp08-ae5.entry.v51124-3a.qpon"
     port: 12544
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇯🇵 日本Y07 | IEPL"
-    server: "n.8.w.g.j.4.v.9.6.jp07-ae5.entry.v51124-3a.qpon"
+    server: "1.m.w.p.j.p.v.9.6.jp07-ae5.entry.v51124-3a.qpon"
     port: 14006
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇯🇵 日本Y10 | IEPL"
-    server: "s.e.o.a.l.4.3.9.6.jp10-ae5.entry.v51124-3a.qpon"
+    server: "7.m.h.g.j.4.3.9.6.jp10-ae5.entry.v51124-3a.qpon"
     port: 16525
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇯🇵 日本Y11 | IEPL"
-    server: "7.e.o.g.l.x.3.9.6.jp11-ae5.entry.v51124-3a.qpon"
+    server: "s.t.o.g.i.p.3.9.6.jp11-ae5.entry.v51124-3a.qpon"
     port: 17742
     type: "ss"
     cipher: "aes-256-gcm"
@@ -5236,7 +5221,7 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "日本1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 24519
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -5261,7 +5246,7 @@ proxies:
       path: "/wes"
     tls: true
   - name: "🇯🇵 免费-日本4-Ver.8"
-    server: "n8wajp0-g03.jp04-1d-vm0.entry.fr0528.art"
+    server: "ntwai40-g03.jp04-1d-vm0.entry.fr0528.art"
     port: 446
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5271,7 +5256,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 日本Y06 | 下载专用 | x0.01"
-    server: "sehgl4v.g03.jp06-vm5.entry.rtysjur.quest"
+    server: "1eoa64h.g03.jp06-vm5.entry.rtysjur.quest"
     port: 664
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5281,7 +5266,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本2-Ver.8"
-    server: "7ewalph-g03.jp02-e3-vm0.entry.fr0528.art"
+    server: "78hgl4h-g03.jp02-e3-vm0.entry.fr0528.art"
     port: 11775
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5291,7 +5276,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本1-Ver.7"
-    server: "7thajxh-g03.jp01-nn-vm0.entry.fr0528.art"
+    server: "n8opixv-g03.jp01-nn-vm0.entry.fr0528.art"
     port: 21583
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5301,7 +5286,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本3-Ver.7"
-    server: "n8wajph-g03.jp03-j7-vm0.entry.fr0528.art"
+    server: "n8oa6p0-g03.jp03-j7-vm0.entry.fr0528.art"
     port: 21583
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5311,7 +5296,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本6-Ver.8"
-    server: "7twaip0-g03.jp06-jz-vm0.entry.fr0528.art"
+    server: "stopjx0-g03.jp06-jz-vm0.entry.fr0528.art"
     port: 28785
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5321,7 +5306,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本7-Ver.2"
-    server: "1ehalp0-g03.jp07-sh-vm0.entry.fr0528.art"
+    server: "nmhaixh-g03.jp07-sh-vm0.entry.fr0528.art"
     port: 28785
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5331,7 +5316,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本5-Ver.9"
-    server: "s8wg6x0-g03.jp05-h6-vm0.entry.fr0528.art"
+    server: "seogj43-g03.jp05-h6-vm0.entry.fr0528.art"
     port: 46484
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5341,7 +5326,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 日本Y05 | 下载专用 | x0.01"
-    server: "nehalxv.g03.jp05-vm5.entry.rtysjur.quest"
+    server: "1eoplpv.g03.jp05-vm5.entry.rtysjur.quest"
     port: 64656
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -5389,7 +5374,7 @@ proxies:
     password: "12242"
     udp: true
   - name: "🇰🇷 韩国Y01"
-    server: "n.8.o.p.j.p.3.9.6.kr01-ae5.entry.v51124-3a.qpon"
+    server: "s.t.h.p.6.x.v.9.6.kr01-ae5.entry.v51124-3a.qpon"
     port: 20041
     type: "ss"
     cipher: "aes-256-gcm"
@@ -6747,7 +6732,7 @@ proxies:
     server: "90.156.203.62"
     type: "ss"
   - name: "🇷🇺 俄罗斯Y01"
-    server: "n.e.h.a.j.p.0.9.6.ru01-ae5.entry.v51124-3a.qpon"
+    server: "s.e.w.a.i.4.h.9.6.ru01-ae5.entry.v51124-3a.qpon"
     port: 20031
     type: "ss"
     cipher: "aes-256-gcm"
@@ -7224,14 +7209,14 @@ proxies:
     server: "149.88.107.47"
     type: "ss"
   - name: "🇸🇬 新加坡Y01 | IEPL | x2"
-    server: "s.m.w.p.j.p.h.9.6.sg01-ae5.entry.v51124-3a.qpon"
+    server: "1.t.h.p.l.p.0.9.6.sg01-ae5.entry.v51124-3a.qpon"
     port: 20001
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇸🇬 新加坡Y02 | IEPL | x2"
-    server: "n.t.h.a.6.p.3.9.6.sg02-ae5.entry.v51124-3a.qpon"
+    server: "7.m.o.a.l.p.3.9.6.sg02-ae5.entry.v51124-3a.qpon"
     port: 20076
     type: "ss"
     cipher: "aes-256-gcm"
@@ -7252,7 +7237,7 @@ proxies:
     password: "7c197754-399d-3233-b0ad-7a2c96bb9d4e"
     udp: true
   - name: "🇸🇬 新加坡Y03 | IEPL | x2"
-    server: "7.t.h.g.l.x.v.9.6.sg03-ae5.entry.v51124-3a.qpon"
+    server: "1.m.w.g.l.x.v.9.6.sg03-ae5.entry.v51124-3a.qpon"
     port: 20081
     type: "ss"
     cipher: "aes-256-gcm"
@@ -7945,7 +7930,7 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "新加坡1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 51283
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -8145,7 +8130,7 @@ proxies:
     udp: true
     sni: "hk.catxstar.com"
   - name: "🇹🇷 土耳其Y01"
-    server: "1.8.h.p.6.p.h.9.6.tr01-ae5.entry.v51124-3a.qpon"
+    server: "n.t.h.p.j.4.h.9.6.tr01-ae5.entry.v51124-3a.qpon"
     port: 20036
     type: "ss"
     cipher: "aes-256-gcm"
@@ -8389,7 +8374,7 @@ proxies:
       headers:
         Host: "52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com"
   - name: "🇺🇦 乌克兰Y01"
-    server: "n.m.o.a.l.4.3.9.6.ua01-ae5.entry.v51124-3a.qpon"
+    server: "n.m.o.a.j.p.v.9.6.ua01-ae5.entry.v51124-3a.qpon"
     port: 20071
     type: "ss"
     cipher: "aes-256-gcm"
@@ -8403,14 +8388,14 @@ proxies:
     udp: true
     sni: "hk.catxstar.com"
   - name: "🇺🇲 美国Y01 | IEPL | x1.5"
-    server: "7.t.o.g.6.x.v.9.6.us01-ae5.entry.v51124-3a.qpon"
+    server: "1.8.w.a.6.x.v.9.6.us01-ae5.entry.v51124-3a.qpon"
     port: 20011
     type: "ss"
     cipher: "aes-256-gcm"
     password: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
     udp: true
   - name: "🇺🇲 美国Y02 | IEPL | x1.5"
-    server: "s.m.w.p.j.4.v.9.6.us02-ae5.entry.v51124-3a.qpon"
+    server: "n.t.w.a.6.p.v.9.6.us02-ae5.entry.v51124-3a.qpon"
     port: 20016
     type: "ss"
     cipher: "aes-256-gcm"
@@ -10090,7 +10075,7 @@ proxies:
     client-fingerprint: "firefox"
   - name: "美国1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 38741
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -11462,9 +11447,9 @@ proxies:
     udp: true
     tls: true
     servername: "swdist.apple.com"
-  - name: "剩余流量：192.17 GB"
+  - name: "剩余流量：190.89 GB"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 47396
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -12059,7 +12044,6 @@ proxy-groups:
       - "香港|@ripaojiedian"
       - "🇭🇰 香港 | HKG #1 #2"
       - "🇭🇰HK_2|1.7MB/s"
-      - "香港2 免费线路 1x"
       - "zhuhai.uk 🇭🇰香港 01 #4"
       - "zhuhai.uk 🇭🇰香港 01 #5"
       - "🇭🇰 香港Y11 | IEPL"
@@ -12255,6 +12239,7 @@ proxy-groups:
       - "zhuhai.uk 🇰🇷韩国 01"
       - "🇰🇷 韩国 LG"
       - "🇰🇷[www.v2nodes.com] ss-KR-1624..."
+      - "🇰🇷[www.v2nodes.com] ss-KR-1624... #2"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

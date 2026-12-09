@@ -6,9 +6,9 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: "剩余流量：192.17 GB"
+  - name: "剩余流量：190.89 GB"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 47396
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -23,7 +23,7 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "距离下次重置剩余：28 天"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 47396
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -38,7 +38,7 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "套餐到期：2027-01-06"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 47396
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -53,7 +53,7 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "永久官网:富贵.lol"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 47396
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -68,23 +68,8 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "香港1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 47396
-    uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
-    udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
-    skip-cert-verify: false
-    client-fingerprint: "ios"
-    servername: "swdist.apple.com"
-    reality-opts:
-      public-key: "IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ"
-      short-id: "fa514b83"
-      support-x25519mlkem768: "true"
-  - name: "香港2 免费线路 1x"
-    type: "vless"
-    server: "free.fugui.lol"
-    port: 54075
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
     flow: "xtls-rprx-vision"
@@ -98,7 +83,7 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "日本1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 24519
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -113,7 +98,7 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "新加坡1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 51283
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -128,7 +113,7 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "美国1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 38741
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -143,7 +128,7 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "英国1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 62015
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -158,7 +143,7 @@ proxies:
       support-x25519mlkem768: "true"
   - name: "德国1 免费线路 1x"
     type: "vless"
-    server: "free.fugui.lol"
+    server: "free.fugui.pics"
     port: 19482
     uuid: "e9506a45-7e61-4a60-8a58-24023180b6fd"
     udp: true
@@ -177,12 +162,11 @@ proxy-groups:
     type: select
     proxies:
       - DIRECT
-      - "剩余流量：192.17 GB"
+      - "剩余流量：190.89 GB"
       - "距离下次重置剩余：28 天"
       - "套餐到期：2027-01-06"
       - "永久官网:富贵.lol"
       - "香港1 免费线路 1x"
-      - "香港2 免费线路 1x"
       - "日本1 免费线路 1x"
       - "新加坡1 免费线路 1x"
       - "美国1 免费线路 1x"

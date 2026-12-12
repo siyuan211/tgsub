@@ -1170,6 +1170,7 @@
         "github.com/freefq - 广东省江门市移动 11",
         "vps-trojan-ws-cf",
         "剩余流量：0",
+        "🚧 Subscription limited",
         "vps-vless-ws-cf",
         "🏳[www.v2nodes.com] vless- #4",
         "🏳[www.v2nodes.com] vless- #3",
@@ -8047,7 +8048,7 @@
     {
       "tag": "🇯🇵 免费-日本4-Ver.8",
       "type": "vmess",
-      "server": "1mogl4v-g03.jp04-1d-vm0.entry.fr0528.art",
+      "server": "s8hpj43-g03.jp04-1d-vm0.entry.fr0528.art",
       "server_port": 446,
       "uuid": "6fca235b-21ff-31c4-a7af-c97ccefcd79f",
       "security": "auto",
@@ -8056,7 +8057,7 @@
     {
       "tag": "🇯🇵 免费-日本2-Ver.8",
       "type": "vmess",
-      "server": "1thpip0-g03.jp02-e3-vm0.entry.fr0528.art",
+      "server": "7mwp6p0-g03.jp02-e3-vm0.entry.fr0528.art",
       "server_port": 11775,
       "uuid": "6fca235b-21ff-31c4-a7af-c97ccefcd79f",
       "security": "auto",
@@ -8065,7 +8066,7 @@
     {
       "tag": "🇯🇵 免费-日本1-Ver.7",
       "type": "vmess",
-      "server": "seop64h-g03.jp01-nn-vm0.entry.fr0528.art",
+      "server": "1mogipv-g03.jp01-nn-vm0.entry.fr0528.art",
       "server_port": 21583,
       "uuid": "6fca235b-21ff-31c4-a7af-c97ccefcd79f",
       "security": "auto",
@@ -8077,7 +8078,7 @@
     {
       "tag": "🇯🇵 免费-日本3-Ver.7",
       "type": "vmess",
-      "server": "neogiph-g03.jp03-j7-vm0.entry.fr0528.art",
+      "server": "n8oai43-g03.jp03-j7-vm0.entry.fr0528.art",
       "server_port": 21583,
       "uuid": "6fca235b-21ff-31c4-a7af-c97ccefcd79f",
       "security": "auto",
@@ -8089,7 +8090,7 @@
     {
       "tag": "🇯🇵 免费-日本6-Ver.8",
       "type": "vmess",
-      "server": "ntogipv-g03.jp06-jz-vm0.entry.fr0528.art",
+      "server": "1eoajph-g03.jp06-jz-vm0.entry.fr0528.art",
       "server_port": 28785,
       "uuid": "6fca235b-21ff-31c4-a7af-c97ccefcd79f",
       "security": "auto",
@@ -8101,7 +8102,7 @@
     {
       "tag": "🇯🇵 免费-日本7-Ver.2",
       "type": "vmess",
-      "server": "7mwglxv-g03.jp07-sh-vm0.entry.fr0528.art",
+      "server": "1mhgjp0-g03.jp07-sh-vm0.entry.fr0528.art",
       "server_port": 28785,
       "uuid": "6fca235b-21ff-31c4-a7af-c97ccefcd79f",
       "security": "auto",
@@ -8110,7 +8111,7 @@
     {
       "tag": "🇯🇵 免费-日本5-Ver.9",
       "type": "vmess",
-      "server": "nmoglp0-g03.jp05-h6-vm0.entry.fr0528.art",
+      "server": "78hai4h-g03.jp05-h6-vm0.entry.fr0528.art",
       "server_port": 46484,
       "uuid": "6fca235b-21ff-31c4-a7af-c97ccefcd79f",
       "security": "auto",
@@ -15166,6 +15167,13 @@
         "insecure": true,
         "server_name": "www.bing.com"
       }
+    },
+    {
+      "tag": "🚧 Subscription limited",
+      "type": "vless",
+      "server": "0.0.0.0",
+      "server_port": 1,
+      "uuid": "00000000-0000-0000-0000-000000000000"
     },
     {
       "tag": "vps-vless-ws-cf",

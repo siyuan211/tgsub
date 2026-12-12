@@ -4917,7 +4917,7 @@ proxies:
       path: "/wes"
     tls: true
   - name: "🇯🇵 免费-日本4-Ver.8"
-    server: "s8wpi4v-g03.jp04-1d-vm0.entry.fr0528.art"
+    server: "18hajph-g03.jp04-1d-vm0.entry.fr0528.art"
     port: 446
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -4927,7 +4927,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本2-Ver.8"
-    server: "s8hgi40-g03.jp02-e3-vm0.entry.fr0528.art"
+    server: "1eogj4v-g03.jp02-e3-vm0.entry.fr0528.art"
     port: 11775
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -4937,7 +4937,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本1-Ver.7"
-    server: "neoalx0-g03.jp01-nn-vm0.entry.fr0528.art"
+    server: "1mhpjx0-g03.jp01-nn-vm0.entry.fr0528.art"
     port: 21583
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -4947,7 +4947,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本3-Ver.7"
-    server: "18opi4v-g03.jp03-j7-vm0.entry.fr0528.art"
+    server: "7mwplph-g03.jp03-j7-vm0.entry.fr0528.art"
     port: 21583
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -4957,7 +4957,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本6-Ver.8"
-    server: "7mwglxv-g03.jp06-jz-vm0.entry.fr0528.art"
+    server: "sthplph-g03.jp06-jz-vm0.entry.fr0528.art"
     port: 28785
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -4967,7 +4967,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本7-Ver.2"
-    server: "18walpv-g03.jp07-sh-vm0.entry.fr0528.art"
+    server: "n8hp6x3-g03.jp07-sh-vm0.entry.fr0528.art"
     port: 28785
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -4977,7 +4977,7 @@ proxies:
     skip-cert-verify: false
     udp: true
   - name: "🇯🇵 免费-日本5-Ver.9"
-    server: "7twglxv-g03.jp05-h6-vm0.entry.fr0528.art"
+    server: "1eoaj43-g03.jp05-h6-vm0.entry.fr0528.art"
     port: 46484
     type: "vmess"
     uuid: "6fca235b-21ff-31c4-a7af-c97ccefcd79f"
@@ -10170,32 +10170,15 @@ proxies:
     port: 443
     password: "5931134d1cde66bf83a54acdfebe7ab2"
     udp: true
-  - name: "Kansas City via CDN 1"
+  - name: "🚧 Subscription limited"
     type: "vless"
-    server: "guessable-turnpikes.cdn-content.com"
-    port: 443
-    network: "ws"
+    server: "0.0.0.0"
+    port: 1
+    network: "tcp"
     udp: true
-    uuid: "bd9c2c01-1de3-4e6d-af48-aabcb0e15b02"
+    uuid: "00000000-0000-0000-0000-000000000000"
     packet-encoding: "xudp"
-    tls: true
-    servername: "guessable-turnpikes.cdn-content.com"
     client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-  - name: "Kansas City via CDN 2"
-    type: "vless"
-    server: "anecdotal-part.video-streams.org"
-    port: 443
-    network: "ws"
-    udp: true
-    uuid: "bd9c2c01-1de3-4e6d-af48-aabcb0e15b02"
-    packet-encoding: "xudp"
-    tls: true
-    servername: "anecdotal-part.video-streams.org"
-    client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
   - name: "vps-vless-ws-cf"
     type: "vless"
     server: "3x-sub.linzhonghong.com"

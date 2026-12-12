@@ -1,2 +1,2 @@
-vless://bd9c2c01-1de3-4e6d-af48-aabcb0e15b02@guessable-turnpikes.cdn-content.com:443?encryption=none&security=tls&sni=guessable-turnpikes.cdn-content.com&type=ws&fp=chrome#Kansas%20City%20via%20CDN%201
-vless://bd9c2c01-1de3-4e6d-af48-aabcb0e15b02@anecdotal-part.video-streams.org:443?encryption=none&security=tls&sni=anecdotal-part.video-streams.org&type=ws&fp=chrome#Kansas%20City%20via%20CDN%202
+vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&type=tcp&fp=chrome#%F0%9F%9A%A7%20Subscription%20limited
+vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&type=tcp&fp=chrome#Contact%20support

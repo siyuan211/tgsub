@@ -397,13 +397,13 @@ zhuhai.uk 🇯🇵日本 04 = trojan, sclass-01.catcat321.com, 20058, password=b
 🇯🇵【亚洲】日本01丨V6【1x】 = trojan, ptxlv601.131497.xyz, 54261, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 🇯🇵【亚洲】日本02丨V6【1x】 = trojan, ptxlv602.131497.xyz, 54261, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇯🇵日本 01 = vmess, JP032004.ssgreen.org, 443, username=9485f579-e702-4e0c-aefe-ba0ee92942cb, ws=true, ws-path=/wes, tls=true
-🇯🇵 免费-日本4-Ver.8 = vmess, s8wpi4v-g03.jp04-1d-vm0.entry.fr0528.art, 446, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本2-Ver.8 = vmess, s8hgi40-g03.jp02-e3-vm0.entry.fr0528.art, 11775, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本1-Ver.7 = vmess, neoalx0-g03.jp01-nn-vm0.entry.fr0528.art, 21583, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本3-Ver.7 = vmess, 18opi4v-g03.jp03-j7-vm0.entry.fr0528.art, 21583, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本6-Ver.8 = vmess, 7mwglxv-g03.jp06-jz-vm0.entry.fr0528.art, 28785, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本7-Ver.2 = vmess, 18walpv-g03.jp07-sh-vm0.entry.fr0528.art, 28785, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
-🇯🇵 免费-日本5-Ver.9 = vmess, 7twglxv-g03.jp05-h6-vm0.entry.fr0528.art, 46484, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本4-Ver.8 = vmess, 18hajph-g03.jp04-1d-vm0.entry.fr0528.art, 446, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本2-Ver.8 = vmess, 1eogj4v-g03.jp02-e3-vm0.entry.fr0528.art, 11775, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本1-Ver.7 = vmess, 1mhpjx0-g03.jp01-nn-vm0.entry.fr0528.art, 21583, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本3-Ver.7 = vmess, 7mwplph-g03.jp03-j7-vm0.entry.fr0528.art, 21583, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本6-Ver.8 = vmess, sthplph-g03.jp06-jz-vm0.entry.fr0528.art, 28785, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本7-Ver.2 = vmess, n8hp6x3-g03.jp07-sh-vm0.entry.fr0528.art, 28785, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
+🇯🇵 免费-日本5-Ver.9 = vmess, 1eoaj43-g03.jp05-h6-vm0.entry.fr0528.art, 46484, username=6fca235b-21ff-31c4-a7af-c97ccefcd79f, tls=true
 🇰🇷 韩国 | KOR = hysteria2, 43.203.250.2, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
 🇰🇷KR-🚀@VPNine1 = hysteria2, 54.180.202.251, 443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇰🇷韩国 01 = socks5, 218.52.200.62, 1080

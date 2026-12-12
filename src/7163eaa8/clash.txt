@@ -8,15 +8,15 @@ ipv6: false
 proxies:
   - name: "剩余流量：0"
     type: "trojan"
-    server: "13.196.200.56"
+    server: "aws-jp02v4.52pokemon66.cc"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
-  - name: "距离下次重置剩余：14 天"
+  - name: "距离下次重置剩余：11 天"
     type: "trojan"
-    server: "13.196.200.56"
+    server: "aws-jp02v4.52pokemon66.cc"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -24,7 +24,7 @@ proxies:
     skip-cert-verify: true
   - name: "套餐到期：2027-01-23"
     type: "trojan"
-    server: "13.196.200.56"
+    server: "aws-jp02v4.52pokemon66.cc"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -32,7 +32,7 @@ proxies:
     skip-cert-verify: true
   - name: "建议：感到卡顿请切换到专线节点"
     type: "trojan"
-    server: "13.196.200.56"
+    server: "aws-jp02v4.52pokemon66.cc"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -40,7 +40,7 @@ proxies:
     skip-cert-verify: true
   - name: "放丢失官网:https://love3.p6m6.com"
     type: "trojan"
-    server: "13.196.200.56"
+    server: "aws-jp02v4.52pokemon66.cc"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -48,7 +48,7 @@ proxies:
     skip-cert-verify: true
   - name: "放丢失官网2:https://web4.52pokemon.cc"
     type: "trojan"
-    server: "13.196.200.56"
+    server: "aws-jp02v4.52pokemon66.cc"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -71,7 +71,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "42.200.172.132"
+    server: "209.9.200.119"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -79,7 +79,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡01丨直连"
-    server: "172.104.167.78"
+    server: "139.162.62.57"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -96,7 +96,7 @@ proxies:
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
-    server: "13.215.177.91"
+    server: "13.229.222.3"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -107,7 +107,7 @@ proxies:
     servername: "www.shopify.com"
   - name: "🇸🇬 【亚洲】新加坡02丨Vless"
     type: "vless"
-    server: "54.169.99.132"
+    server: "54.169.13.180"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -118,18 +118,18 @@ proxies:
     servername: "www.shopify.com"
   - name: "🇯🇵【亚洲】日本01丨Vless"
     type: "vless"
-    server: "52.195.164.215"
+    server: "13.158.70.112"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     flow: "xtls-rprx-vision"
     tls: true
     skip-cert-verify: true
-    client-fingerprint: "ios"
+    client-fingerprint: "chrome"
     servername: "www.bing.com"
   - name: "🇯🇵【亚洲】日本02丨直连"
     type: "trojan"
-    server: "13.196.200.56"
+    server: "aws-jp02v4.52pokemon66.cc"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -137,7 +137,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇰🇷【亚洲】韩国01三网优化 2x"
     type: "trojan"
-    server: "43.202.109.232"
+    server: "aws-kr01v4.52pokemon66.cc"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -230,7 +230,7 @@ proxy-groups:
     proxies:
       - DIRECT
       - "剩余流量：0"
-      - "距离下次重置剩余：14 天"
+      - "距离下次重置剩余：11 天"
       - "套餐到期：2027-01-23"
       - "建议：感到卡顿请切换到专线节点"
       - "放丢失官网:https://love3.p6m6.com"

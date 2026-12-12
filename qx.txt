@@ -388,13 +388,13 @@ trojan=sclass-01.catcat321.com:20058,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20
 trojan=ptxlv601.131497.xyz:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本01丨V6【1x】
 trojan=ptxlv602.131497.xyz:54261,password=e45c8289-54d3-431f-9510-4bc14636862e,over-tls=true,tls-host=www.bing.com,skip-cert-verify=true,tag=🇯🇵【亚洲】日本02丨V6【1x】
 vmess=JP032004.ssgreen.org:443,method=none,password=9485f579-e702-4e0c-aefe-ba0ee92942cb,obfs=ws,obfs-uri=/wes,tls-verification=true,fast-open=false,udp-relay=false,tag=zhuhai.uk 🇯🇵日本 01
-vmess=nmhglx3-g03.jp04-1d-vm0.entry.fr0528.art:446,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本4-Ver.8
-vmess=1togjxh-g03.jp02-e3-vm0.entry.fr0528.art:11775,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本2-Ver.8
-vmess=nmoglph-g03.jp01-nn-vm0.entry.fr0528.art:21583,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本1-Ver.7
-vmess=smwplx3-g03.jp03-j7-vm0.entry.fr0528.art:21583,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本3-Ver.7
-vmess=18op6ph-g03.jp06-jz-vm0.entry.fr0528.art:28785,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本6-Ver.8
-vmess=1eog6x3-g03.jp07-sh-vm0.entry.fr0528.art:28785,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本7-Ver.2
-vmess=smhplxv-g03.jp05-h6-vm0.entry.fr0528.art:46484,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本5-Ver.9
+vmess=nmhplph-g03.jp04-1d-vm0.entry.fr0528.art:446,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本4-Ver.8
+vmess=nehaixh-g03.jp02-e3-vm0.entry.fr0528.art:11775,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本2-Ver.8
+vmess=7thgjp3-g03.jp01-nn-vm0.entry.fr0528.art:21583,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本1-Ver.7
+vmess=7eop6p3-g03.jp03-j7-vm0.entry.fr0528.art:21583,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本3-Ver.7
+vmess=n8hp64v-g03.jp06-jz-vm0.entry.fr0528.art:28785,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本6-Ver.8
+vmess=1moa6x3-g03.jp07-sh-vm0.entry.fr0528.art:28785,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本7-Ver.2
+vmess=smhgj43-g03.jp05-h6-vm0.entry.fr0528.art:46484,method=none,password=6fca235b-21ff-31c4-a7af-c97ccefcd79f,tls-verification=false,fast-open=false,udp-relay=false,tag=🇯🇵 免费-日本5-Ver.9
 socks5=218.52.200.62:1080, , , tag=zhuhai.uk 🇰🇷韩国 01
 shadowsocks=211.233.33.228:8388, method=aes-256-gcm, password=qpowi_vip_tunnel_2026_secure, tag=🇰🇷 韩国 LG
 shadowsocks=115.161.136.145:10099, method=chacha20-ietf-poly1305, password=12242, tag=🇰🇷[www.v2nodes.com] ss-KR-1126...

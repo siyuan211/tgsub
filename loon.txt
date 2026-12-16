@@ -58,6 +58,9 @@ zhuhai.uk 🇨🇦加拿大 11,trojan,104.17.145.43,443,password=bfc876fe-ecbc-4
 zhuhai.uk 🇨🇦加拿大 11,trojan,104.17.145.43,443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,tls-name=server39.9966338.xyz,skip-cert-verify=true
 🇨🇦[www.v2nodes.com] trojan-CA-...,trojan,f01.fzvip1.com,27300,password=13ad57a3-0db2-417d-9da3-85c6842c2534,tls-name=www.biliimg.com,skip-cert-verify=true
 🇨🇦[www.v2nodes.com] trojan-CA-...,trojan,f01.fzvip1.com,27300,password=13ad57a3-0db2-417d-9da3-85c6842c2534,tls-name=www.biliimg.com,skip-cert-verify=true
+zhuhai.uk 🇨🇦加拿大 03,vmess,178.93.212.80,1270,method=none,password=5c040f1d-45db-43bd-8d46-e4950e433735,over-tls=true,tls-name=xmfhlpy.com
+zhuhai.uk 🇨🇦加拿大 04,vmess,178.93.212.233,1270,method=none,password=5c040f1d-45db-43bd-8d46-e4950e433735,over-tls=true,tls-name=xmfhlpy.com
+zhuhai.uk 🇨🇦加拿大 05,vmess,178.93.212.78,11371,method=none,password=5c040f1d-45db-43bd-8d46-e4950e433735,over-tls=true,tls-name=xmfhlpy.com
 🇨🇭[www.v2nodes.com] ss-CH-1615...,shadowsocks,79.127.184.104,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇨🇭[www.v2nodes.com] ss-CH-1615...,shadowsocks,79.127.184.104,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇨🇭[www.v2nodes.com] ss-CH-1616...,shadowsocks,23.166.88.127,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -132,14 +135,18 @@ zhuhai.uk 🇪🇪爱沙尼亚 01,vmess,eu3.998998.best,443,method=none,password
 🇪🇸[www.v2nodes.com] ss-ES-1443...,shadowsocks,108.181.121.170,443,chacha20-ietf-poly1305,qItG8SueYQcP
 zhuhai.uk 🇪🇸西班牙 01,shadowsocks,202.50.253.90,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 01,shadowsocks,202.50.253.36,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+zhuhai.uk 🇪🇸西班牙 01,shadowsocks,202.50.253.63,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 02,shadowsocks,202.50.253.99,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 02,shadowsocks,202.50.253.18,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 02,shadowsocks,202.50.253.63,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+zhuhai.uk 🇪🇸西班牙 02,shadowsocks,202.50.253.36,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 03,shadowsocks,202.50.253.63,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 03,shadowsocks,202.50.253.72,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 03,shadowsocks,202.50.253.99,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+zhuhai.uk 🇪🇸西班牙 03,shadowsocks,202.50.253.54,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 04,shadowsocks,202.50.253.81,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 04,shadowsocks,202.50.253.45,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+zhuhai.uk 🇪🇸西班牙 04,shadowsocks,202.50.253.54,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 05,shadowsocks,202.50.253.27,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 05,shadowsocks,202.50.253.45,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇪🇸西班牙 05,shadowsocks,202.50.253.54,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -174,6 +181,7 @@ zhuhai.uk 🇪🇸西班牙 04,trojan,sclass-c2.catcat321.com,20003,password=ca7
 🇫🇮[www.v2nodes.com] ss-FI-1621...,shadowsocks,213.176.92.148,40647,aes-256-gcm,DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 zhuhai.uk 🇫🇮芬兰,trojan,2.27.51.233,443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,tls-name=server39.9966338.xyz,skip-cert-verify=true
 zhuhai.uk 🇫🇮芬兰,trojan,2.27.51.233,443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,tls-name=server39.9966338.xyz,skip-cert-verify=true
+zhuhai.uk 🇫🇷法国 02,socks5,183.106.215.208,1080,,
 zhuhai.uk 🇫🇷法国 03,socks5,144.56.22.78,42000,L8wP3kQx,Zn5mR7vA
 zhuhai.uk 🇫🇷法国,shadowsocks,13.38.64.168,443,2022-blake3-chacha20-poly1305,+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
 🇫🇷[www.v2nodes.com] ss-FR-1615...,shadowsocks,38.109.228.110,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -249,6 +257,7 @@ zhuhai.uk 🇬🇷希腊 01,hysteria2,128.254.186.190,13337,password=900c8c92-19
 🇭🇰 香港 | HKG #1,hysteria2,gcmmyo11e.hk-node.552213.xyz,30000,password=604e63be-a4bc-45da-a6c0-d7910f304f2f,tls-name=hk-ssl.552213.xyz
 zhuhai.uk 🇭🇰香港 04,socks5,61.142.113.42,6666,,
 zhuhai.uk 🇭🇰香港 05,socks5,183.60.148.6,20000,,
+zhuhai.uk 🇭🇰香港 07,socks5,2.26.204.46,31003,socks,pLBgZ2mOWDopvTI6CUWu5ZkI
 zhuhai.uk 🇭🇰香港 09,socks5,109.66.136.35,62000,r3ZzP8WW,zdnivBaI
 zhuhai.uk 🇭🇰香港 03,shadowsocks,c.6.x.4.1.o.a.d.1.hk03-ae5.entry.v51124-6.qpon,764,aes-256-gcm,7c197754-399d-3233-b0ad-7a2c96bb9d4e
 zhuhai.uk 🇭🇰香港 03,shadowsocks,c.6.x.4.1.o.a.d.1.hk03-ae5.entry.v51124-6.qpon,764,aes-256-gcm,7c197754-399d-3233-b0ad-7a2c96bb9d4e
@@ -298,6 +307,7 @@ zhuhai.uk 🇭🇰香港 03,vmess,b3z1a.xiaoyan.io,16632,method=none,password=40
 🇭🇷[www.v2nodes.com] ss-HR-1625...,shadowsocks,82.47.142.9,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇩印度尼西亚,socks5,203.84.138.59,62000,9tcjLp2W,RRWtX6XP
 zhuhai.uk 🇮🇩印度尼西亚 01,socks5,202.155.99.212,62000,gebHTLF6,APJ7RmY9
+zhuhai.uk 🇮🇩印度尼西亚 01,socks5,202.155.99.222,62000,gebHTLF6,APJ7RmY9
 zhuhai.uk 🇮🇩印度尼西亚 02,socks5,202.155.99.222,62000,gebHTLF6,APJ7RmY9
 zhuhai.uk 🇮🇩印度尼西亚 03,socks5,202.155.99.32,62000,gebHTLF6,APJ7RmY9
 zhuhai.uk 🇮🇩印度尼西亚 03,socks5,198.87.102.86,62000,Q7rN4d2S,KzL82W3E
@@ -318,6 +328,7 @@ zhuhai.uk 🇮🇱以色列 02,socks5,109.66.136.194,62000,r3ZzP8WW,zdnivBaI
 zhuhai.uk 🇮🇱以色列 02,socks5,109.66.136.242,62000,r3ZzP8WW,zdnivBaI
 zhuhai.uk 🇮🇱以色列 03,socks5,109.66.135.179,62000,BKE6uict,iPCfwOuw
 zhuhai.uk 🇮🇳印度,socks5,104.234.70.121,42000,rnt2L4XO,KT5hiU8o
+zhuhai.uk 🇮🇳印度,socks5,82.47.152.174,42000,userLjVB,Ks4Iab43
 🇮🇳 印度 Melbikomas 03,trojan,sclass-c2.catcat321.com,20034,password=40a8a71b-91d3-4b63-9907-5e12ad2259c1,tls-name=hk.catxstar.com
 zhuhai.uk 🇮🇳印度 02,trojan,sclass-01.catcat321.com,20171,password=b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9,tls-name=hk.catxstar.com
 github.com/freefq - 印度  2,vmess,202.78.162.5,443,method=none,password=2ff97c6d-8557-42a4-b43f-19c77c5959ea,transport=ws,path=/@forwardv2ray,host=irsoft.sytes.net,over-tls=true
@@ -327,6 +338,7 @@ zhuhai.uk 🇮🇹意大利 06,hysteria2,genshin-v4-italy.damaoooo.com,40000,pas
 🇮🇹[www.v2nodes.com] ss-IT-1623...,shadowsocks,57.131.27.21,8388,aes-256-gcm,itzvpn@321
 🇮🇹[www.v2nodes.com] ss-IT-1623...,shadowsocks,57.131.27.21,8388,aes-256-gcm,itzvpn@321
 zhuhai.uk 🇮🇹意大利,shadowsocks,202.50.253.54,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+zhuhai.uk 🇮🇹意大利,shadowsocks,202.50.253.18,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 01,shadowsocks,202.50.253.72,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 02,shadowsocks,202.50.253.99,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇮🇹意大利 03,shadowsocks,202.50.253.45,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -498,6 +510,7 @@ zhuhai.uk 🇲🇽墨西哥 01,socks5,144.225.47.82,42000,Tek2x6av,DJy1T0dt
 zhuhai.uk 🇲🇽墨西哥 02,socks5,144.225.47.82,42000,Tek2x6av,DJy1T0dt
 zhuhai.uk 🇲🇽墨西哥 02,socks5,144.225.47.106,42000,DJy1T0dt,sZnD8GTz
 zhuhai.uk 🇲🇽墨西哥 02,socks5,144.225.47.161,42000,Tek2x6av,DJy1T0dt
+zhuhai.uk 🇲🇽墨西哥 02,socks5,144.225.47.158,42000,DJy1T0dt,sZnD8GTz
 zhuhai.uk 🇲🇽墨西哥 04,socks5,144.225.47.106,42000,DJy1T0dt,sZnD8GTz
 zhuhai.uk 🇲🇽墨西哥 05,socks5,144.225.47.68,42000,DJy1T0dt,sZnD8GTz
 zhuhai.uk 🇲🇽墨西哥 06,socks5,144.225.47.68,42000,DJy1T0dt,sZnD8GTz
@@ -586,6 +599,7 @@ zhuhai.uk 🇵🇱波兰 01,trojan,94.103.0.67,443,password=bfc876fe-ecbc-4c13-a
 zhuhai.uk 🇵🇱波兰 01,trojan,94.103.0.67,443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,tls-name=nat3.xxai.dpdns.org
 zhuhai.uk 🇵🇱波兰 02,trojan,81.27.103.181,443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,tls-name=server39.9966338.xyz,skip-cert-verify=true
 zhuhai.uk 🇵🇱波兰 02,trojan,81.27.103.181,443,password=bfc876fe-ecbc-4c13-a969-4b757e9e76fb,tls-name=server39.9966338.xyz,skip-cert-verify=true
+zhuhai.uk 🇵🇱波兰 02,vmess,172.236.252.162,443,method=none,password=a7e26545-0fb8-4d50-94bc-3740d57a33e8
 zhuhai.uk 🇷🇴罗马尼亚 02,shadowsocks,202.50.253.54,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇷🇴 罗马尼亚 Lumadock 02,shadowsocks,038b7750485a79a0.lebufflonfermegroup.us,35038,aes-128-gcm,d98d7ec5-24d7-4ed8-8329-728b2c7ad1c5
 🇷🇺12@exclavevpn,hysteria2,81.177.219.9,443,password=95317ccf-0184-0001-a6c9-2157338f3f94
@@ -646,6 +660,7 @@ zhuhai.uk 🇹🇭泰国 02,socks5,192.204.15.138,42000,X3s3JteD,mpbK00Pl
 zhuhai.uk 🇹🇭泰国 02,socks5,103.14.164.30,42000,route164JIa2CBPxfy,VAwyJQX0iKMJiyCw5UVK9wGH
 zhuhai.uk 🇹🇭泰国 03,socks5,103.14.164.30,42000,route164JIa2CBPxfy,VAwyJQX0iKMJiyCw5UVK9wGH
 zhuhai.uk 🇹🇭泰国 03,socks5,104.234.70.82,42000,rnt2L4XO,KT5hiU8o
+zhuhai.uk 🇹🇭泰国 03,socks5,102.129.139.97,42000,6ymFhLgB,wJEDdr08
 zhuhai.uk 🇹🇭泰国 04,socks5,103.14.164.202,42000,route164JIa2CBPxfy,VAwyJQX0iKMJiyCw5UVK9wGH
 zhuhai.uk 🇹🇭泰国 04,socks5,192.204.15.192,42000,X3s3JteD,mpbK00Pl
 zhuhai.uk 🇹🇭泰国 04,socks5,82.47.152.174,42000,userLjVB,Ks4Iab43
@@ -653,15 +668,25 @@ zhuhai.uk 🇹🇭泰国 05,socks5,192.204.15.138,42000,X3s3JteD,mpbK00Pl
 zhuhai.uk 🇹🇭泰国 05,socks5,168.222.8.4,42000,JPjarpW3,ao3W5ZML
 zhuhai.uk 🇹🇭泰国 06,socks5,82.47.152.151,42000,userLjVB,Ks4Iab43
 zhuhai.uk 🇹🇭泰国 06,socks5,87.81.70.159,42000,user2523,Ksnervw2
+zhuhai.uk 🇹🇭泰国 06,socks5,151.246.108.20,42000,h87527jJ,fAgE2jqK
+zhuhai.uk 🇹🇭泰国 09,socks5,102.129.139.224,42000,6ymFhLgB,wJEDdr08
 zhuhai.uk 🇹🇭泰国 10,socks5,151.246.90.253,42000,q0LB0jjF,zku3Z7LD
 zhuhai.uk 🇹🇭泰国 12,socks5,103.14.164.126,42000,route164JIa2CBPxfy,VAwyJQX0iKMJiyCw5UVK9wGH
+zhuhai.uk 🇹🇭泰国 01,socks5,109.66.136.242,62000,r3ZzP8WW,zdnivBaI
+zhuhai.uk 🇹🇭泰国 02,socks5,109.66.135.179,62000,BKE6uict,iPCfwOuw
 zhuhai.uk 🇹🇭泰国 03,socks5,109.66.136.194,62000,r3ZzP8WW,zdnivBaI
 zhuhai.uk 🇹🇭泰国 03,socks5,87.84.49.245,62000,ks878449260d,YlRoWvE0dL_cUqS94wPeKnA4
+zhuhai.uk 🇹🇭泰国 04,socks5,109.66.136.234,62000,r3ZzP8WW,zdnivBaI
+zhuhai.uk 🇹🇭泰国 05,socks5,109.66.136.234,62000,r3ZzP8WW,zdnivBaI
 zhuhai.uk 🇹🇭泰国 07,socks5,87.83.236.160,62000,ks8783236c597,-D3s0GRfhYcd9Z4vaBy04ina
 zhuhai.uk 🇹🇭泰国 07,socks5,87.84.49.245,62000,ks878449260d,YlRoWvE0dL_cUqS94wPeKnA4
+zhuhai.uk 🇹🇭泰国 07,socks5,131.143.142.68,62000,91X6zEp7,4bnDELxq
 zhuhai.uk 🇹🇭泰国 08,socks5,109.66.136.42,62000,r3ZzP8WW,zdnivBaI
 zhuhai.uk 🇹🇭泰国 08,socks5,87.84.49.206,62000,ks878449260d,YlRoWvE0dL_cUqS94wPeKnA4
+zhuhai.uk 🇹🇭泰国 08,socks5,87.83.236.228,62000,ks8783236c597,-D3s0GRfhYcd9Z4vaBy04ina
+zhuhai.uk 🇹🇭泰国 10,socks5,109.66.136.242,62000,r3ZzP8WW,zdnivBaI
 zhuhai.uk 🇹🇭泰国 11,socks5,109.66.135.179,62000,BKE6uict,iPCfwOuw
+zhuhai.uk 🇹🇭泰国 11,socks5,109.66.136.234,62000,r3ZzP8WW,zdnivBaI
 🇹🇭[www.v2nodes.com] ss-TH-1625...,shadowsocks,158.173.247.130,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 zhuhai.uk 🇹🇭泰国 01,trojan,sclass-01.catcat321.com,20006,password=82a1c880-a864-4966-9cdd-d606ef82a83b,tls-name=hk.catxstar.com
 zhuhai.uk 🇹🇭泰国 02,trojan,sclass-01.catcat321.com,20006,password=7ad79fc1-d708-45cb-8bfc-a3cbe1400957,tls-name=hk.catxstar.com
@@ -702,10 +727,12 @@ zhuhai.uk 🇺🇸美国 14,socks5,82.47.154.22,42000,userMGEj,KsySvCAP
 zhuhai.uk 🇺🇸美国 28,socks5,45.61.188.134,44499,,
 zhuhai.uk 🇺🇸美国 05,socks5,23.230.200.176,62000,u1f0cijj,ppyefe3k
 zhuhai.uk 🇺🇸美国 07,socks5,216.132.114.27,62000,JzufiJ62,75bPoRcB
+zhuhai.uk 🇺🇸美国 10,socks5,216.132.114.27,62000,JzufiJ62,75bPoRcB
 zhuhai.uk 🇺🇸美国 11,socks5,66.253.2.69,62000,u_rb1dba2,l1tlrdx52v
 zhuhai.uk 🇺🇸美国 23,socks5,23.230.200.176,62000,u1f0cijj,ppyefe3k
 zhuhai.uk 🇺🇸美国 24,socks5,216.132.114.27,62000,JzufiJ62,75bPoRcB
 zhuhai.uk 🇺🇸美国 29,socks5,216.132.114.27,62000,JzufiJ62,75bPoRcB
+zhuhai.uk 🇺🇸美国 06,shadowsocks,47.251.252.188,443,aes-256-cfb,amazonskr05
 🇺🇸[www.v2nodes.com] ss-US-1616...,shadowsocks,149.40.57.134,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇺🇸[www.v2nodes.com] ss-US-1625...,shadowsocks,185.116.172.18,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 🇺🇸[www.v2nodes.com] ss-US-1625... #1,shadowsocks,67.220.74.86,19999,aes-256-gcm,ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -775,6 +802,7 @@ zhuhai.uk 🇺🇸美国 13,vmess,b3z1a.xiaoyan.io,16648,method=none,password=40
 🇺🇸 美国 | USA,vmess,172.245.106.236,52080,method=none,password=069b590d-895b-4707-bf71-7c204c3f6e77
 🇺🇸 美国 | USA #15,vmess,172.245.106.236,52080,method=none,password=069b590d-895b-4707-bf71-7c204c3f6e77,over-tls=true
 zhuhai.uk 🇻🇳越南,socks5,103.184.113.190,62000,qT46DZLv,jHsK2gqs
+zhuhai.uk 🇻🇳越南,socks5,221.133.22.51,62000,KUs4xRXd,480w0Yy4
 zhuhai.uk 🇻🇳越南 01,socks5,103.184.113.190,62000,qT46DZLv,jHsK2gqs
 zhuhai.uk 🇻🇳越南 02,socks5,103.184.113.84,62000,qT46DZLv,jHsK2gqs
 zhuhai.uk 🇻🇳越南 02,socks5,103.184.113.190,62000,qT46DZLv,jHsK2gqs

@@ -14,7 +14,7 @@ proxies:
     udp: true
     sni: "www.bing.com"
     skip-cert-verify: true
-  - name: "距离下次重置剩余：10 天"
+  - name: "距离下次重置剩余：7 天"
     type: "trojan"
     server: "aws-jp02v4.52pokemon66.cc"
     port: 443
@@ -55,7 +55,7 @@ proxies:
     sni: "www.bing.com"
     skip-cert-verify: true
   - name: "🇭🇰【亚洲】香港01丨直连"
-    server: "42.200.173.250"
+    server: "42.200.231.41"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -63,7 +63,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港02丨直连"
-    server: "209.9.200.180"
+    server: "42.200.231.42"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -71,7 +71,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "209.9.200.119"
+    server: "42.200.177.178"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -79,7 +79,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡01丨直连"
-    server: "139.162.62.57"
+    server: "139.162.63.240"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -87,7 +87,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬【亚洲】新加坡02丨直连"
-    server: "139.162.48.52"
+    server: "139.162.31.100"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -96,7 +96,7 @@ proxies:
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
-    server: "13.229.134.59"
+    server: "18.140.59.237"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -105,20 +105,17 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: "chrome"
     servername: "www.shopify.com"
-  - name: "🇸🇬 【亚洲】新加坡02丨Vless"
-    type: "vless"
-    server: "54.169.13.180"
+  - name: "🇯🇵【亚洲】新加坡02丨直连"
+    type: "trojan"
+    server: "13.213.9.104"
     port: 443
-    uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
+    password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
-    flow: "xtls-rprx-vision"
-    tls: true
+    sni: "www.bing.com"
     skip-cert-verify: true
-    client-fingerprint: "ios"
-    servername: "www.shopify.com"
   - name: "🇯🇵【亚洲】日本01丨Vless"
     type: "vless"
-    server: "13.158.70.112"
+    server: "57.183.37.148"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -137,14 +134,14 @@ proxies:
     skip-cert-verify: true
   - name: "🇰🇷【亚洲】韩国01三网优化 2x"
     type: "trojan"
-    server: "aws-kr01v4.52pokemon66.cc"
+    server: "43.203.148.131"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
     sni: "m.sinsangmarket.kr"
     skip-cert-verify: true
   - name: "🇺🇸【北美洲】美国01原生丨直连【2x】"
-    server: "172.235.36.105"
+    server: "172.233.141.88"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -152,7 +149,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇺🇸【北美洲】美国02原生丨直连【2x】"
-    server: "172.233.154.246"
+    server: "172.233.131.218"
     port: 20000
     udp: true
     skip-cert-verify: true
@@ -230,7 +227,7 @@ proxy-groups:
     proxies:
       - DIRECT
       - "剩余流量：0"
-      - "距离下次重置剩余：10 天"
+      - "距离下次重置剩余：7 天"
       - "套餐到期：2027-01-23"
       - "建议：感到卡顿请切换到专线节点"
       - "放丢失官网:https://love3.p6m6.com"
@@ -241,7 +238,7 @@ proxy-groups:
       - "🇸🇬【亚洲】新加坡01丨直连"
       - "🇸🇬【亚洲】新加坡02丨直连"
       - "🇸🇬 【亚洲】新加坡01丨Vless"
-      - "🇸🇬 【亚洲】新加坡02丨Vless"
+      - "🇯🇵【亚洲】新加坡02丨直连"
       - "🇯🇵【亚洲】日本01丨Vless"
       - "🇯🇵【亚洲】日本02丨直连"
       - "🇰🇷【亚洲】韩国01三网优化 2x"

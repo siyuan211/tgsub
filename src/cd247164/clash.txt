@@ -89,70 +89,6 @@ proxies:
     cipher: "chacha20-ietf-poly1305"
     password: "d6105bbd-be0d-45b2-82ad-31fd1071c1d2"
     udp: true
-  - name: "github.com/freefq - 美国CloudFlare公司CDN节点 9"
-    type: "vmess"
-    server: "104.21.82.183"
-    port: 8880
-    uuid: "5a7021e0-26b4-45d6-b175-fe551601ca97"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "server26.beheshtbaneh.com"
-  - name: "github.com/freefq - 印度  10"
-    type: "vmess"
-    server: "202.78.162.5"
-    port: 443
-    uuid: "716eded6-2201-4dbd-9d63-1638c9e8e677"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/@forwardv2ray"
-      headers:
-        Host: "pendar.onthewifi.com"
-    tls: true
-  - name: "github.com/freefq - 广东省江门市移动 11"
-    type: "ss"
-    server: "service.ouluyun9803.com"
-    port: 26667
-    cipher: "chacha20-ietf-poly1305"
-    password: "d6105bbd-be0d-45b2-82ad-31fd1071c1d2"
-    udp: true
-  - name: "github.com/freefq - 广东省江门市移动 12"
-    type: "ss"
-    server: "service.ouluyun9803.com"
-    port: 20005
-    cipher: "chacha20-ietf-poly1305"
-    password: "d6105bbd-be0d-45b2-82ad-31fd1071c1d2"
-    udp: true
-  - name: "github.com/freefq - 美国Fastly全球Anycast节点 13"
-    type: "vmess"
-    server: "gov.uk"
-    port: 443
-    uuid: "77848824-93b7-4b89-ffd0-e91afff406ce"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/77848824"
-      headers:
-        Host: "zheshiscp.com"
-    tls: true
-  - name: "github.com/freefq - 美国CloudFlare节点 14"
-    type: "vmess"
-    server: "server32.beheshtbaneh.com"
-    port: 8880
-    uuid: "044ba8ed-7285-472a-bc14-fb91dc6be4c9"
-    alterId: 0
-    cipher: "auto"
-    network: "ws"
-    ws-opts:
-      path: "/"
-      headers:
-        Host: "server32.beheshtbaneh.com"
 
 proxy-groups:
   - name: PROXY
@@ -167,12 +103,6 @@ proxy-groups:
       - "github.com/freefq - 美国CloudFlare公司CDN节点 6"
       - "github.com/freefq - 广东省移动 7"
       - "github.com/freefq - 广东省江门市移动 8"
-      - "github.com/freefq - 美国CloudFlare公司CDN节点 9"
-      - "github.com/freefq - 印度  10"
-      - "github.com/freefq - 广东省江门市移动 11"
-      - "github.com/freefq - 广东省江门市移动 12"
-      - "github.com/freefq - 美国Fastly全球Anycast节点 13"
-      - "github.com/freefq - 美国CloudFlare节点 14"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

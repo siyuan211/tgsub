@@ -1,0 +1,2 @@
+vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&type=tcp&fp=chrome#%F0%9F%9A%A7%20Subscription%20limited
+vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&type=tcp&fp=chrome#Contact%20support

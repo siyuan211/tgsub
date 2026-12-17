@@ -229,6 +229,21 @@ proxies:
     password: "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9"
     udp: true
     sni: "hk.catxstar.com"
+  - name: "澳大利亚01[国际]"
+    type: "vless"
+    server: "au001.dw.sh-cloudflare.sbs"
+    port: 18802
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "X8MgdFenvIWke17CSZc0fT0lDdR9ysHHQEXtur5RmG4"
+      short-id: "fb3926a3"
+      support-x25519mlkem768: "true"
   - name: "🇧🇩 孟加拉 | BGD #1"
     type: "vless"
     server: "158.173.247.66"
@@ -2051,6 +2066,21 @@ proxies:
     port: 8443
     uuid: "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
     udp: true
+  - name: "德国01[国际]"
+    type: "vless"
+    server: "de001.dw.sh-cloudflare.sbs"
+    port: 16605
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "S81K2brr15LZjey6E3gdWZLXyMRZpdzOewXKOUFA8SQ"
+      short-id: "7218b1db"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇩🇪德国 02 #3"
     type: "vless"
     server: "free.fugui.lol"
@@ -3922,6 +3952,21 @@ proxies:
     udp: true
     tls: true
     servername: "node-uk.connectsuite.org"
+  - name: "英国01[国际]"
+    type: "vless"
+    server: "gb001.dw.sh-cloudflare.sbs"
+    port: 16608
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "7X9YGGEpqfBK_kKGu0JxCHf3OIWrSCh8DFZdMeS5oGg"
+      short-id: "737bc482"
+      support-x25519mlkem768: "true"
   - name: "🇬🇧 英国 | GBR"
     type: "vless"
     server: "176.126.194.7"
@@ -4526,6 +4571,36 @@ proxies:
       path: "/fp=chrome"
       headers:
         Host: "senflarelink-node-d0tqfk.pages.dev"
+  - name: "香港01[CloudFlare]0.1x"
+    type: "vless"
+    server: "hk01.cf.sh-cloudflare.sbs"
+    port: 2053
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "hk01.cdn00.top"
+    network: "ws"
+    ws-opts:
+      path: "/shanhai/hk01"
+      headers:
+        Host: "hk01.cdn00.top"
+  - name: "香港02[CloudFlare]0.1x"
+    type: "vless"
+    server: "hk02.cf.sh-cloudflare.sbs"
+    port: 2083
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "hk02.cdn00.top"
+    network: "ws"
+    ws-opts:
+      path: "/shanhai/hk02"
+      headers:
+        Host: "hk02.cdn00.top"
   - name: "🇭🇰[www.v2nodes.com] vless-HK"
     type: "vless"
     server: "104.251.231.205"
@@ -4539,6 +4614,36 @@ proxies:
       path: "/fp=chrome"
       headers:
         Host: "senflarelink-node-2nkx0c.pages.dev"
+  - name: "香港01[国际]"
+    type: "vless"
+    server: "hk001.dw.sh-cloudflare.sbs"
+    port: 16601
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "CZ6z3kTBbzB2-u1DyAQNXqLgXxgJPflECa395fsnyzE"
+      short-id: "04b00849"
+      support-x25519mlkem768: "true"
+  - name: "香港02[国际]"
+    type: "vless"
+    server: "hk002.dw.sh-cloudflare.sbs"
+    port: 26601
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "PF_4_9hld3qLUFTCFtRQNA4uCBya6R7_BYy82V_lLjU"
+      short-id: "8be64275"
+      support-x25519mlkem768: "true"
   - name: "🇭🇰HK_1|1.5MB/s"
     type: "vless"
     server: "free.fugui.lol"
@@ -6417,6 +6522,21 @@ proxies:
       short-id: "ae8011590fe847fa"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
+  - name: "日本01[国际]"
+    type: "vless"
+    server: "jp001.dw.sh-cloudflare.sbs"
+    port: 16603
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "ik62dE8CHOZdRh6b3MXqaZZpWVLrxFNJWDZ6c748-Us"
+      short-id: "608c41ac"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇯🇵日本 03 #5"
     type: "vless"
     server: "go.7777799999.shop"
@@ -6550,6 +6670,21 @@ proxies:
     tls: true
     servername: "w.fugui.us"
     flow: "xtls-rprx-vision"
+  - name: "韩国01[国际]"
+    type: "vless"
+    server: "kr001.dw.sh-cloudflare.sbs"
+    port: 16610
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "IK7IjEunkOSxs-_zLGoIM7yqLA3A323A1bH9J0NmB3M"
+      short-id: "74a74be9"
+      support-x25519mlkem768: "true"
   - name: "🇰🇷[www.v2nodes.com] vless-KR-1... #1"
     type: "vless"
     server: "152.69.226.63"
@@ -6932,6 +7067,21 @@ proxies:
     tls: true
     servername: "6fa6cf3c.m3u8.mdasuna.pay.cfcndns.pp.ua"
     flow: "xtls-rprx-vision"
+  - name: "马来西亚01[国际]"
+    type: "vless"
+    server: "my001.dw.sh-cloudflare.sbs"
+    port: 18801
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "9XRImNf-7SIGZXJjckt4rGguanU9znNokQrlHnsaG10"
+      short-id: "bfe244f6"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇳🇬尼日利亚 02"
     type: "trojan"
     server: "sclass-c2.catcat321.com"
@@ -7858,6 +8008,21 @@ proxies:
     port: 42000
     username: "upnti4lz"
     password: "1ivrel5u"
+  - name: "菲律宾01[国际]"
+    type: "vless"
+    server: "ph001.dw.sh-cloudflare.sbs"
+    port: 17702
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "oIaSTqnQXkoF_JmfW49wSw1_NA9lBOE5p2IlNeivjXY"
+      short-id: "4044a6e1"
+      support-x25519mlkem768: "true"
   - name: "🇵🇱 波兰 Global 01"
     type: "ss"
     server: "038b7750485a79a0.lebufflonfermegroup.us"
@@ -9215,6 +9380,21 @@ proxies:
       path: "/?ed=2560fp=chromesecurity=tls"
       headers:
         Host: "cffq.pages.dev"
+  - name: "新加坡01[CloudFlare]0.1x"
+    type: "vless"
+    server: "sg01.cf.sh-cloudflare.sbs"
+    port: 2096
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "sg01.cdn00.top"
+    network: "ws"
+    ws-opts:
+      path: "/shanhai/sg01"
+      headers:
+        Host: "sg01.cdn00.top"
   - name: "🇸🇬[www.v2nodes.com] vless-SG-4..."
     type: "vless"
     server: "www.gov.se"
@@ -9226,6 +9406,21 @@ proxies:
       path: "/"
       headers:
         Host: "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
+  - name: "新加坡01[国际]"
+    type: "vless"
+    server: "sg001.dw.sh-cloudflare.sbs"
+    port: 17701
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "g725VjR992YVGX9XONoHgA1FD5Axo_L6bfXqr8bk70Y"
+      short-id: "d9e5fd9d"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇸🇬新加坡 03 #4"
     type: "vless"
     server: "go.7777799999.shop"
@@ -9543,6 +9738,21 @@ proxies:
       path: "/put"
       headers:
         Host: "ds6fb3q8fg3nh.cloudfront.net"
+  - name: "泰国01[国际]"
+    type: "vless"
+    server: "th001.dw.sh-cloudflare.sbs"
+    port: 16609
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "Va-mLZT99TK4YqNOWM0aqoqz81EOMGqgWiV5U723dXw"
+      short-id: "4bfeb91e"
+      support-x25519mlkem768: "true"
   - name: "🇹🇭 泰国 | THA"
     type: "vmess"
     server: "158.173.247.130"
@@ -9878,6 +10088,21 @@ proxies:
       path: "/fp=chrome"
       headers:
         Host: "senflarelink-node-p46avr.pages.dev"
+  - name: "台湾01[国际]"
+    type: "vless"
+    server: "tw001.dw.sh-cloudflare.sbs"
+    port: 16602
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "uSrpIVpAchwhl1y41w1niq9ccu09inYdOXsCdcJ0QCQ"
+      short-id: "e9d38d41"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇹🇼台湾 06 #3"
     type: "vless"
     server: "free.fugui.lol"
@@ -9916,6 +10141,21 @@ proxies:
       public-key: "lqdXPtmlK9emOPzmvYD6XoWrT6laiRRXglFz0VMVCFc"
     client-fingerprint: "firefox"
     flow: "xtls-rprx-vision"
+  - name: "台湾02[国际]"
+    type: "vless"
+    server: "tw002.dw.sh-cloudflare.sbs"
+    port: 26602
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "zaLalXo2FGNcsZx-ggp8CzScjBnaHnFwxPEtqWORnyU"
+      short-id: "461daf28"
+      support-x25519mlkem768: "true"
   - name: "zhuhai.uk 🇹🇼台湾 01 #4"
     type: "vless"
     server: "free.fugui.lol"
@@ -11683,6 +11923,36 @@ proxies:
       public-key: "6vubZmkLVtaiFF8JyGFy7XSy2pc7ywN4P625QLKw8wc"
       short-id: "11979c0c9b2da371"
     client-fingerprint: "firefox"
+  - name: "美国01[国际]"
+    type: "vless"
+    server: "us001.dw.sh-cloudflare.sbs"
+    port: 16604
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "NpvEofc3RVwwIRo4HEmz--38d60KNIwarBK1M_vv_UI"
+      short-id: "e7fbaece"
+      support-x25519mlkem768: "true"
+  - name: "美国02[国际]"
+    type: "vless"
+    server: "us002.dw.sh-cloudflare.sbs"
+    port: 26604
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "SPIaiBpAxwGf0nLjs1p0bKfQ1QMVvRLbei6AeZWBxiw"
+      short-id: "7c05c8fa"
+      support-x25519mlkem768: "true"
   - name: "🇺🇸[www.v2nodes.com] vless-US-1... #5"
     type: "vless"
     server: "154.36.144.92"
@@ -12907,6 +13177,21 @@ proxies:
     port: 2086
     uuid: "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     udp: true
+  - name: "越南01[国际]"
+    type: "vless"
+    server: "vn001.dw.sh-cloudflare.sbs"
+    port: 16606
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "6H5qfbrWHDQ4ZwgQS-ukUAwtTdyxT_-V5JTdNS4cIlc"
+      short-id: "5f53011c"
+      support-x25519mlkem768: "true"
   - name: "🇻🇳[www.v2nodes.com] vless-VN-1..."
     type: "vless"
     server: "kir3.crackerbinam.org"
@@ -13833,6 +14118,21 @@ proxies:
       path: "/vless"
       headers:
         Host: "13.140.56.100"
+  - name: "澳门01[国际]"
+    type: "vless"
+    server: "mo001.dw.sh-cloudflare.sbs"
+    port: 16607
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "n-9ICY3eHfejTce069yLve4IC-7HHrr47kg7mMvdPh4"
+      short-id: "b98f6f3a"
+      support-x25519mlkem768: "true"
   - name: "TW_speednode_0026"
     type: "vless"
     server: "free.fugui.lol"
@@ -14062,6 +14362,7 @@ proxy-groups:
       - "🇦🇺[www.v2nodes.com] ss-AU-1625..."
       - "🇦🇺[www.v2nodes.com] ss-AU-1625... #2"
       - "zhuhai.uk 🇦🇺澳大利亚"
+      - "澳大利亚01[国际]"
       - "🇧🇩 孟加拉 | BGD #1"
       - "🇧🇪 比利时 | BEL"
       - "zhuhai.uk 🇧🇪比利时"
@@ -14260,6 +14561,7 @@ proxy-groups:
       - "zhuhai.uk 🇩🇪德国 10 #4"
       - "zhuhai.uk 🇩🇪德国 11 #4"
       - "🇩🇪[www.v2nodes.com] vless-DE-1... #3"
+      - "德国01[国际]"
       - "zhuhai.uk 🇩🇪德国 02 #3"
       - "zhuhai.uk 🇩🇪德国 02 #4"
       - "zhuhai.uk 🇩🇪德国 12 #3"
@@ -14485,6 +14787,7 @@ proxy-groups:
       - "zhuhai.uk 🇬🇧英国 07"
       - "🇬🇧[www.v2nodes.com] vless-GB-1... #3 #2"
       - "🇬🇧[www.v2nodes.com] vless-GB-1... #4 #2"
+      - "英国01[国际]"
       - "🇬🇧 英国 | GBR"
       - "🇬🇧 英国 | GBR #2"
       - "🇬🇧 英国 | GBR #3"
@@ -14558,7 +14861,11 @@ proxy-groups:
       - "zhuhai.uk 🇭🇰香港 08 #3"
       - "zhuhai.uk 🇭🇰香港 08 #4"
       - "🇭🇰[www.v2nodes.com] vless-HK #1"
+      - "香港01[CloudFlare]0.1x"
+      - "香港02[CloudFlare]0.1x"
       - "🇭🇰[www.v2nodes.com] vless-HK"
+      - "香港01[国际]"
+      - "香港02[国际]"
       - "🇭🇰HK_1|1.5MB/s"
       - "香港2|@ripaojiedian"
       - "zhuhai.uk 🇭🇰香港 01 #5"
@@ -14629,13 +14936,6 @@ proxy-groups:
       - "zhuhai.uk 🇮🇹意大利"
       - "zhuhai.uk 🇮🇹意大利 #2"
       - "zhuhai.uk 🇮🇹意大利 01"
-      - "zhuhai.uk 🇮🇹意大利 02 #2"
-      - "zhuhai.uk 🇮🇹意大利 03"
-      - "zhuhai.uk 🇮🇹意大利 03 #2"
-      - "zhuhai.uk 🇮🇹意大利 04"
-      - "zhuhai.uk 🇮🇹意大利 04 #2"
-      - "zhuhai.uk 🇮🇹意大利 04 #3"
-      - "zhuhai.uk 🇮🇹意大利 05"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

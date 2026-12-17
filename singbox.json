@@ -33,6 +33,7 @@
         "🇦🇺[www.v2nodes.com] ss-AU-1625...",
         "🇦🇺[www.v2nodes.com] ss-AU-1625... #2",
         "zhuhai.uk 🇦🇺澳大利亚",
+        "澳大利亚01[国际]",
         "🇧🇩 孟加拉 | BGD #1",
         "🇧🇪 比利时 | BEL",
         "zhuhai.uk 🇧🇪比利时",
@@ -231,6 +232,7 @@
         "zhuhai.uk 🇩🇪德国 10 #4",
         "zhuhai.uk 🇩🇪德国 11 #4",
         "🇩🇪[www.v2nodes.com] vless-DE-1... #3",
+        "德国01[国际]",
         "zhuhai.uk 🇩🇪德国 02 #3",
         "zhuhai.uk 🇩🇪德国 02 #4",
         "zhuhai.uk 🇩🇪德国 12 #3",
@@ -456,6 +458,7 @@
         "zhuhai.uk 🇬🇧英国 07",
         "🇬🇧[www.v2nodes.com] vless-GB-1... #3 #2",
         "🇬🇧[www.v2nodes.com] vless-GB-1... #4 #2",
+        "英国01[国际]",
         "🇬🇧 英国 | GBR",
         "🇬🇧 英国 | GBR #2",
         "🇬🇧 英国 | GBR #3",
@@ -530,7 +533,11 @@
         "zhuhai.uk 🇭🇰香港 08 #3",
         "zhuhai.uk 🇭🇰香港 08 #4",
         "🇭🇰[www.v2nodes.com] vless-HK #1",
+        "香港01[CloudFlare]0.1x",
+        "香港02[CloudFlare]0.1x",
         "🇭🇰[www.v2nodes.com] vless-HK",
+        "香港01[国际]",
+        "香港02[国际]",
         "🇭🇰HK_1|1.5MB/s",
         "香港2|@ripaojiedian",
         "zhuhai.uk 🇭🇰香港 01 #5",
@@ -760,6 +767,7 @@
         "🇯🇵【亚洲】日本01丨Vless",
         "zhuhai.uk 🇯🇵日本 11",
         "zhuhai.uk 🇯🇵日本 06 #4",
+        "日本01[国际]",
         "zhuhai.uk 🇯🇵日本 03 #5",
         "zhuhai.uk 🇯🇵日本 02 #6",
         "zhuhai.uk 🇯🇵日本 01 #6",
@@ -777,6 +785,7 @@
         "🇰🇷[www.v2nodes.com] trojan-KR-...",
         "🇰🇷[www.v2nodes.com] trojan-KR-... #2",
         "🇰🇷[www.v2nodes.com] vless-KR-1...",
+        "韩国01[国际]",
         "🇰🇷[www.v2nodes.com] vless-KR-1... #1",
         "zhuhai.uk 🇰🇷韩国",
         "zhuhai.uk 🇰🇷韩国 #2",
@@ -823,6 +832,7 @@
         "🇲🇾 马来西亚 GB 10",
         "🇲🇾 马来西亚 GB 11",
         "🇲🇾 马来西亚 | MYS #1",
+        "马来西亚01[国际]",
         "zhuhai.uk 🇳🇬尼日利亚 02",
         "zhuhai.uk 🇳🇬尼日利亚 03",
         "zhuhai.uk 🇳🇬尼日利亚 04",
@@ -929,6 +939,7 @@
         "zhuhai.uk 🇵🇭菲律宾 02",
         "zhuhai.uk 🇵🇭菲律宾 02 #2",
         "zhuhai.uk 🇵🇭菲律宾 03",
+        "菲律宾01[国际]",
         "🇵🇱 波兰 Global 01",
         "github.com/freefq - 波兰  5",
         "zhuhai.uk 🇵🇱波兰 01",
@@ -1067,7 +1078,9 @@
         "🇸🇬[www.v2nodes.com] vless-SG-8...",
         "🇸🇬[www.v2nodes.com] vless-SG-1... #4 #2",
         "🇸🇬[www.v2nodes.com] vless-SG-1... #5 #2",
+        "新加坡01[CloudFlare]0.1x",
         "🇸🇬[www.v2nodes.com] vless-SG-4...",
+        "新加坡01[国际]",
         "zhuhai.uk 🇸🇬新加坡 03 #4",
         "zhuhai.uk 🇸🇬新加坡 10",
         "🇸🇬[www.v2nodes.com] vless-SG-1... #1 #2",
@@ -1114,6 +1127,7 @@
         "zhuhai.uk 🇹🇭泰国 02 #4",
         "zhuhai.uk 🇹🇭泰国 09 #2",
         "🇹🇭[www.v2nodes.com] vless-TH-1...",
+        "泰国01[国际]",
         "🇹🇭 泰国 | THA",
         "🇹🇭 泰国 | THA #1",
         "🇹🇲 TM_1999",
@@ -1153,9 +1167,11 @@
         "zhuhai.uk 🇹🇼台湾 05 #2",
         "zhuhai.uk 🇹🇼台湾 01 #3",
         "🇹🇼[www.v2nodes.com] vless-TW-3...",
+        "台湾01[国际]",
         "zhuhai.uk 🇹🇼台湾 06 #3",
         "zhuhai.uk 🇹🇼台湾 11",
         "zhuhai.uk 🇹🇼台湾 08 #2",
+        "台湾02[国际]",
         "zhuhai.uk 🇹🇼台湾 01 #4",
         "zhuhai.uk 🇹🇼台湾 04 #3",
         "zhuhai.uk 🇹🇼台湾 05 #3",
@@ -1361,6 +1377,8 @@
         "🇺🇸[www.v2nodes.com] vless-US-1... #8 #2",
         "🇺🇸 美国 | USA #2 #2",
         "zhuhai.uk 🇺🇸美国 134",
+        "美国01[国际]",
+        "美国02[国际]",
         "🇺🇸[www.v2nodes.com] vless-US-1... #5",
         "zhuhai.uk 🇺🇸美国 01 #6",
         "🇺🇸 美国 | USA #25",
@@ -1492,6 +1510,7 @@
         "zhuhai.uk 🇻🇳越南 01 #2",
         "🇻🇳 越南 | VNM #1",
         "🇻🇳[www.v2nodes.com] vless-VN-1... #1",
+        "越南01[国际]",
         "🇻🇳[www.v2nodes.com] vless-VN-1...",
         "🇿🇦[www.v2nodes.com] ss-ZA-1336...",
         "🇿🇦[www.v2nodes.com] ss-ZA-1336... #2",
@@ -1613,6 +1632,7 @@
         "🏳[www.v2nodes.com] vless- #4 #2",
         "🏳[www.v2nodes.com] vless- #7",
         "🏳[www.v2nodes.com] vless- #3 #2",
+        "澳门01[国际]",
         "TW_speednode_0026",
         "更新于:02-07 04:00 -by BuLink.xyz- 以下节点不计流量",
         "防范境外势力渗透",
@@ -1947,6 +1967,24 @@
         "insecure": false,
         "server_name": "hk.catxstar.com"
       }
+    },
+    {
+      "tag": "澳大利亚01[国际]",
+      "type": "vless",
+      "server": "au001.dw.sh-cloudflare.sbs",
+      "server_port": 18802,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "X8MgdFenvIWke17CSZc0fT0lDdR9ysHHQEXtur5RmG4",
+          "short_id": "fb3926a3"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "🇧🇩 孟加拉 | BGD #1",
@@ -4437,6 +4475,24 @@
       "server": "153.52.85.142",
       "server_port": 8443,
       "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9"
+    },
+    {
+      "tag": "德国01[国际]",
+      "type": "vless",
+      "server": "de001.dw.sh-cloudflare.sbs",
+      "server_port": 16605,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "S81K2brr15LZjey6E3gdWZLXyMRZpdzOewXKOUFA8SQ",
+          "short_id": "7218b1db"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "zhuhai.uk 🇩🇪德国 02 #3",
@@ -6949,6 +7005,24 @@
       }
     },
     {
+      "tag": "英国01[国际]",
+      "type": "vless",
+      "server": "gb001.dw.sh-cloudflare.sbs",
+      "server_port": 16608,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "7X9YGGEpqfBK_kKGu0JxCHf3OIWrSCh8DFZdMeS5oGg",
+          "short_id": "737bc482"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "🇬🇧 英国 | GBR",
       "type": "vless",
       "server": "176.126.194.7",
@@ -7786,6 +7860,44 @@
       }
     },
     {
+      "tag": "香港01[CloudFlare]0.1x",
+      "type": "vless",
+      "server": "hk01.cf.sh-cloudflare.sbs",
+      "server_port": 2053,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "hk01.cdn00.top"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/shanhai/hk01",
+        "headers": {
+          "Host": "hk01.cdn00.top"
+        }
+      }
+    },
+    {
+      "tag": "香港02[CloudFlare]0.1x",
+      "type": "vless",
+      "server": "hk02.cf.sh-cloudflare.sbs",
+      "server_port": 2083,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "hk02.cdn00.top"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/shanhai/hk02",
+        "headers": {
+          "Host": "hk02.cdn00.top"
+        }
+      }
+    },
+    {
       "tag": "🇭🇰[www.v2nodes.com] vless-HK",
       "type": "vless",
       "server": "104.251.231.205",
@@ -7803,6 +7915,42 @@
           "Host": "senflarelink-node-2nkx0c.pages.dev"
         }
       }
+    },
+    {
+      "tag": "香港01[国际]",
+      "type": "vless",
+      "server": "hk001.dw.sh-cloudflare.sbs",
+      "server_port": 16601,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "CZ6z3kTBbzB2-u1DyAQNXqLgXxgJPflECa395fsnyzE",
+          "short_id": "04b00849"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "香港02[国际]",
+      "type": "vless",
+      "server": "hk002.dw.sh-cloudflare.sbs",
+      "server_port": 26601,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "PF_4_9hld3qLUFTCFtRQNA4uCBya6R7_BYy82V_lLjU",
+          "short_id": "8be64275"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "🇭🇰HK_1|1.5MB/s",
@@ -10307,6 +10455,24 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "tag": "日本01[国际]",
+      "type": "vless",
+      "server": "jp001.dw.sh-cloudflare.sbs",
+      "server_port": 16603,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "ik62dE8CHOZdRh6b3MXqaZZpWVLrxFNJWDZ6c748-Us",
+          "short_id": "608c41ac"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "zhuhai.uk 🇯🇵日本 03 #5",
       "type": "vless",
       "server": "go.7777799999.shop",
@@ -10499,6 +10665,24 @@
         "enabled": true,
         "insecure": false,
         "server_name": "w.fugui.us"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "韩国01[国际]",
+      "type": "vless",
+      "server": "kr001.dw.sh-cloudflare.sbs",
+      "server_port": 16610,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "IK7IjEunkOSxs-_zLGoIM7yqLA3A323A1bH9J0NmB3M",
+          "short_id": "74a74be9"
+        }
       },
       "flow": "xtls-rprx-vision"
     },
@@ -11051,6 +11235,24 @@
         "enabled": true,
         "insecure": false,
         "server_name": "6fa6cf3c.m3u8.mdasuna.pay.cfcndns.pp.ua"
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "马来西亚01[国际]",
+      "type": "vless",
+      "server": "my001.dw.sh-cloudflare.sbs",
+      "server_port": 18801,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "9XRImNf-7SIGZXJjckt4rGguanU9znNokQrlHnsaG10",
+          "short_id": "bfe244f6"
+        }
       },
       "flow": "xtls-rprx-vision"
     },
@@ -12304,6 +12506,24 @@
       "version": "5",
       "username": "upnti4lz",
       "password": "1ivrel5u"
+    },
+    {
+      "tag": "菲律宾01[国际]",
+      "type": "vless",
+      "server": "ph001.dw.sh-cloudflare.sbs",
+      "server_port": 17702,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "oIaSTqnQXkoF_JmfW49wSw1_NA9lBOE5p2IlNeivjXY",
+          "short_id": "4044a6e1"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "🇵🇱 波兰 Global 01",
@@ -14178,6 +14398,25 @@
       }
     },
     {
+      "tag": "新加坡01[CloudFlare]0.1x",
+      "type": "vless",
+      "server": "sg01.cf.sh-cloudflare.sbs",
+      "server_port": 2096,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "sg01.cdn00.top"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/shanhai/sg01",
+        "headers": {
+          "Host": "sg01.cdn00.top"
+        }
+      }
+    },
+    {
       "tag": "🇸🇬[www.v2nodes.com] vless-SG-4...",
       "type": "vless",
       "server": "www.gov.se",
@@ -14190,6 +14429,24 @@
           "Host": "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
         }
       }
+    },
+    {
+      "tag": "新加坡01[国际]",
+      "type": "vless",
+      "server": "sg001.dw.sh-cloudflare.sbs",
+      "server_port": 17701,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "g725VjR992YVGX9XONoHgA1FD5Axo_L6bfXqr8bk70Y",
+          "short_id": "d9e5fd9d"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "zhuhai.uk 🇸🇬新加坡 03 #4",
@@ -14654,6 +14911,24 @@
           "Host": "ds6fb3q8fg3nh.cloudfront.net"
         }
       }
+    },
+    {
+      "tag": "泰国01[国际]",
+      "type": "vless",
+      "server": "th001.dw.sh-cloudflare.sbs",
+      "server_port": 16609,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "Va-mLZT99TK4YqNOWM0aqoqz81EOMGqgWiV5U723dXw",
+          "short_id": "4bfeb91e"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "🇹🇭 泰国 | THA",
@@ -15134,6 +15409,24 @@
       }
     },
     {
+      "tag": "台湾01[国际]",
+      "type": "vless",
+      "server": "tw001.dw.sh-cloudflare.sbs",
+      "server_port": 16602,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "uSrpIVpAchwhl1y41w1niq9ccu09inYdOXsCdcJ0QCQ",
+          "short_id": "e9d38d41"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "zhuhai.uk 🇹🇼台湾 06 #3",
       "type": "vless",
       "server": "free.fugui.lol",
@@ -15183,6 +15476,24 @@
           "enabled": true,
           "public_key": "lqdXPtmlK9emOPzmvYD6XoWrT6laiRRXglFz0VMVCFc",
           "short_id": ""
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "台湾02[国际]",
+      "type": "vless",
+      "server": "tw002.dw.sh-cloudflare.sbs",
+      "server_port": 26602,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "zaLalXo2FGNcsZx-ggp8CzScjBnaHnFwxPEtqWORnyU",
+          "short_id": "461daf28"
         }
       },
       "flow": "xtls-rprx-vision"
@@ -17613,6 +17924,42 @@
       }
     },
     {
+      "tag": "美国01[国际]",
+      "type": "vless",
+      "server": "us001.dw.sh-cloudflare.sbs",
+      "server_port": 16604,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "NpvEofc3RVwwIRo4HEmz--38d60KNIwarBK1M_vv_UI",
+          "short_id": "e7fbaece"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "美国02[国际]",
+      "type": "vless",
+      "server": "us002.dw.sh-cloudflare.sbs",
+      "server_port": 26604,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "SPIaiBpAxwGf0nLjs1p0bKfQ1QMVvRLbei6AeZWBxiw",
+          "short_id": "7c05c8fa"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #5",
       "type": "vless",
       "server": "154.36.144.92",
@@ -19338,6 +19685,24 @@
       "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     },
     {
+      "tag": "越南01[国际]",
+      "type": "vless",
+      "server": "vn001.dw.sh-cloudflare.sbs",
+      "server_port": 16606,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "6H5qfbrWHDQ4ZwgQS-ukUAwtTdyxT_-V5JTdNS4cIlc",
+          "short_id": "5f53011c"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "tag": "🇻🇳[www.v2nodes.com] vless-VN-1...",
       "type": "vless",
       "server": "kir3.crackerbinam.org",
@@ -20619,6 +20984,24 @@
           "Host": "13.140.56.100"
         }
       }
+    },
+    {
+      "tag": "澳门01[国际]",
+      "type": "vless",
+      "server": "mo001.dw.sh-cloudflare.sbs",
+      "server_port": 16607,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cdn-dynmedia-1.microsoft.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "n-9ICY3eHfejTce069yLve4IC-7HHrr47kg7mMvdPh4",
+          "short_id": "b98f6f3a"
+        }
+      },
+      "flow": "xtls-rprx-vision"
     },
     {
       "tag": "TW_speednode_0026",

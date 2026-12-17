@@ -1,0 +1,339 @@
+# tgsub generated config
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "香港01[国际]"
+    type: "vless"
+    server: "hk001.dw.sh-cloudflare.sbs"
+    port: 16601
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "CZ6z3kTBbzB2-u1DyAQNXqLgXxgJPflECa395fsnyzE"
+      short-id: "04b00849"
+      support-x25519mlkem768: "true"
+  - name: "香港02[国际]"
+    type: "vless"
+    server: "hk002.dw.sh-cloudflare.sbs"
+    port: 26601
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "PF_4_9hld3qLUFTCFtRQNA4uCBya6R7_BYy82V_lLjU"
+      short-id: "8be64275"
+      support-x25519mlkem768: "true"
+  - name: "台湾01[国际]"
+    type: "vless"
+    server: "tw001.dw.sh-cloudflare.sbs"
+    port: 16602
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "uSrpIVpAchwhl1y41w1niq9ccu09inYdOXsCdcJ0QCQ"
+      short-id: "e9d38d41"
+      support-x25519mlkem768: "true"
+  - name: "台湾02[国际]"
+    type: "vless"
+    server: "tw002.dw.sh-cloudflare.sbs"
+    port: 26602
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "zaLalXo2FGNcsZx-ggp8CzScjBnaHnFwxPEtqWORnyU"
+      short-id: "461daf28"
+      support-x25519mlkem768: "true"
+  - name: "日本01[国际]"
+    type: "vless"
+    server: "jp001.dw.sh-cloudflare.sbs"
+    port: 16603
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "ik62dE8CHOZdRh6b3MXqaZZpWVLrxFNJWDZ6c748-Us"
+      short-id: "608c41ac"
+      support-x25519mlkem768: "true"
+  - name: "美国01[国际]"
+    type: "vless"
+    server: "us001.dw.sh-cloudflare.sbs"
+    port: 16604
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "NpvEofc3RVwwIRo4HEmz--38d60KNIwarBK1M_vv_UI"
+      short-id: "e7fbaece"
+      support-x25519mlkem768: "true"
+  - name: "美国02[国际]"
+    type: "vless"
+    server: "us002.dw.sh-cloudflare.sbs"
+    port: 26604
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "SPIaiBpAxwGf0nLjs1p0bKfQ1QMVvRLbei6AeZWBxiw"
+      short-id: "7c05c8fa"
+      support-x25519mlkem768: "true"
+  - name: "德国01[国际]"
+    type: "vless"
+    server: "de001.dw.sh-cloudflare.sbs"
+    port: 16605
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "S81K2brr15LZjey6E3gdWZLXyMRZpdzOewXKOUFA8SQ"
+      short-id: "7218b1db"
+      support-x25519mlkem768: "true"
+  - name: "越南01[国际]"
+    type: "vless"
+    server: "vn001.dw.sh-cloudflare.sbs"
+    port: 16606
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "6H5qfbrWHDQ4ZwgQS-ukUAwtTdyxT_-V5JTdNS4cIlc"
+      short-id: "5f53011c"
+      support-x25519mlkem768: "true"
+  - name: "澳门01[国际]"
+    type: "vless"
+    server: "mo001.dw.sh-cloudflare.sbs"
+    port: 16607
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "n-9ICY3eHfejTce069yLve4IC-7HHrr47kg7mMvdPh4"
+      short-id: "b98f6f3a"
+      support-x25519mlkem768: "true"
+  - name: "英国01[国际]"
+    type: "vless"
+    server: "gb001.dw.sh-cloudflare.sbs"
+    port: 16608
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "7X9YGGEpqfBK_kKGu0JxCHf3OIWrSCh8DFZdMeS5oGg"
+      short-id: "737bc482"
+      support-x25519mlkem768: "true"
+  - name: "泰国01[国际]"
+    type: "vless"
+    server: "th001.dw.sh-cloudflare.sbs"
+    port: 16609
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "Va-mLZT99TK4YqNOWM0aqoqz81EOMGqgWiV5U723dXw"
+      short-id: "4bfeb91e"
+      support-x25519mlkem768: "true"
+  - name: "韩国01[国际]"
+    type: "vless"
+    server: "kr001.dw.sh-cloudflare.sbs"
+    port: 16610
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "IK7IjEunkOSxs-_zLGoIM7yqLA3A323A1bH9J0NmB3M"
+      short-id: "74a74be9"
+      support-x25519mlkem768: "true"
+  - name: "新加坡01[国际]"
+    type: "vless"
+    server: "sg001.dw.sh-cloudflare.sbs"
+    port: 17701
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "g725VjR992YVGX9XONoHgA1FD5Axo_L6bfXqr8bk70Y"
+      short-id: "d9e5fd9d"
+      support-x25519mlkem768: "true"
+  - name: "菲律宾01[国际]"
+    type: "vless"
+    server: "ph001.dw.sh-cloudflare.sbs"
+    port: 17702
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "oIaSTqnQXkoF_JmfW49wSw1_NA9lBOE5p2IlNeivjXY"
+      short-id: "4044a6e1"
+      support-x25519mlkem768: "true"
+  - name: "马来西亚01[国际]"
+    type: "vless"
+    server: "my001.dw.sh-cloudflare.sbs"
+    port: 18801
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "9XRImNf-7SIGZXJjckt4rGguanU9znNokQrlHnsaG10"
+      short-id: "bfe244f6"
+      support-x25519mlkem768: "true"
+  - name: "澳大利亚01[国际]"
+    type: "vless"
+    server: "au001.dw.sh-cloudflare.sbs"
+    port: 18802
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "X8MgdFenvIWke17CSZc0fT0lDdR9ysHHQEXtur5RmG4"
+      short-id: "fb3926a3"
+      support-x25519mlkem768: "true"
+  - name: "香港01[CloudFlare]0.1x"
+    type: "vless"
+    server: "hk01.cf.sh-cloudflare.sbs"
+    port: 2053
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "hk01.cdn00.top"
+    network: "ws"
+    ws-opts:
+      path: "/shanhai/hk01"
+      headers:
+        Host: "hk01.cdn00.top"
+  - name: "香港02[CloudFlare]0.1x"
+    type: "vless"
+    server: "hk02.cf.sh-cloudflare.sbs"
+    port: 2083
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "hk02.cdn00.top"
+    network: "ws"
+    ws-opts:
+      path: "/shanhai/hk02"
+      headers:
+        Host: "hk02.cdn00.top"
+  - name: "新加坡01[CloudFlare]0.1x"
+    type: "vless"
+    server: "sg01.cf.sh-cloudflare.sbs"
+    port: 2096
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "sg01.cdn00.top"
+    network: "ws"
+    ws-opts:
+      path: "/shanhai/sg01"
+      headers:
+        Host: "sg01.cdn00.top"
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+      - "香港01[国际]"
+      - "香港02[国际]"
+      - "台湾01[国际]"
+      - "台湾02[国际]"
+      - "日本01[国际]"
+      - "美国01[国际]"
+      - "美国02[国际]"
+      - "德国01[国际]"
+      - "越南01[国际]"
+      - "澳门01[国际]"
+      - "英国01[国际]"
+      - "泰国01[国际]"
+      - "韩国01[国际]"
+      - "新加坡01[国际]"
+      - "菲律宾01[国际]"
+      - "马来西亚01[国际]"
+      - "澳大利亚01[国际]"
+      - "香港01[CloudFlare]0.1x"
+      - "香港02[CloudFlare]0.1x"
+      - "新加坡01[CloudFlare]0.1x"
+
+rules:
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

@@ -96,7 +96,7 @@ proxies:
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
-    server: "18.140.59.237"
+    server: "13.215.189.50"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -115,7 +115,7 @@ proxies:
     skip-cert-verify: true
   - name: "🇯🇵【亚洲】日本01丨Vless"
     type: "vless"
-    server: "57.183.37.148"
+    server: "43.206.116.108"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

@@ -1,0 +1,39 @@
+# tgsub generated config
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+
+proxies:
+  - name: "🚧 Subscription limited"
+    type: "vless"
+    server: "0.0.0.0"
+    port: 1
+    network: "tcp"
+    udp: true
+    uuid: "00000000-0000-0000-0000-000000000000"
+    packet-encoding: "xudp"
+    client-fingerprint: "chrome"
+  - name: "Contact support"
+    type: "vless"
+    server: "0.0.0.0"
+    port: 1
+    network: "tcp"
+    udp: true
+    uuid: "00000000-0000-0000-0000-000000000000"
+    packet-encoding: "xudp"
+    client-fingerprint: "chrome"
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - DIRECT
+      - "🚧 Subscription limited"
+      - "Contact support"
+
+rules:
+  - GEOIP,LAN,DIRECT,no-resolve
+  - GEOIP,CN,DIRECT
+  - MATCH,PROXY

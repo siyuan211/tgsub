@@ -216,6 +216,21 @@ proxies:
       public-key: "g725VjR992YVGX9XONoHgA1FD5Axo_L6bfXqr8bk70Y"
       short-id: "d9e5fd9d"
       support-x25519mlkem768: "true"
+  - name: "新加坡02[国际]"
+    type: "vless"
+    server: "sg002.dw.sh-cloudflare.sbs"
+    port: 27701
+    uuid: "b0651b2b-9e49-490e-9581-14d0ae09fe1e"
+    udp: true
+    flow: "xtls-rprx-vision"
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: "chrome"
+    servername: "cdn-dynmedia-1.microsoft.com"
+    reality-opts:
+      public-key: "TkOPsPd3bzmkxXUHJ1RoAQow1h6JCjGBt0tXfk2d1UQ"
+      short-id: "de3534c9"
+      support-x25519mlkem768: "true"
   - name: "菲律宾01[国际]"
     type: "vless"
     server: "ph001.dw.sh-cloudflare.sbs"
@@ -326,6 +341,7 @@ proxy-groups:
       - "泰国01[国际]"
       - "韩国01[国际]"
       - "新加坡01[国际]"
+      - "新加坡02[国际]"
       - "菲律宾01[国际]"
       - "马来西亚01[国际]"
       - "澳大利亚01[国际]"

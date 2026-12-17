@@ -105,9 +105,9 @@ proxies:
     skip-cert-verify: true
     client-fingerprint: "chrome"
     servername: "www.shopify.com"
-  - name: "🇯🇵【亚洲】新加坡02丨直连"
+  - name: "🇯🇵【亚洲】新加坡02丨Trojan"
     type: "trojan"
-    server: "13.213.9.104"
+    server: "13.250.3.212"
     port: 443
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -238,7 +238,7 @@ proxy-groups:
       - "🇸🇬【亚洲】新加坡01丨直连"
       - "🇸🇬【亚洲】新加坡02丨直连"
       - "🇸🇬 【亚洲】新加坡01丨Vless"
-      - "🇯🇵【亚洲】新加坡02丨直连"
+      - "🇯🇵【亚洲】新加坡02丨Trojan"
       - "🇯🇵【亚洲】日本01丨Vless"
       - "🇯🇵【亚洲】日本02丨直连"
       - "🇰🇷【亚洲】韩国01三网优化 2x"

@@ -752,7 +752,7 @@
         "🇯🇵 日本 Black 04",
         "zhuhai.uk 🇯🇵日本 01 #2",
         "zhuhai.uk 🇯🇵日本 01 #3",
-        "🇯🇵【亚洲】新加坡02丨直连",
+        "🇯🇵【亚洲】新加坡02丨Trojan",
         "zhuhai.uk 🇯🇵日本 02",
         "zhuhai.uk 🇯🇵日本 02 #2",
         "zhuhai.uk 🇯🇵日本 08",
@@ -1106,9 +1106,9 @@
         "新加坡01[CloudFlare]0.1x",
         "🇸🇬[www.v2nodes.com] vless-SG-2... #2",
         "🇸🇬[www.v2nodes.com] vless-SG-4...",
+        "新加坡02[CloudFlare]0.1x",
         "新加坡01[国际]",
         "zhuhai.uk 🇸🇬新加坡 03 #4",
-        "新加坡02[国际]",
         "zhuhai.uk 🇸🇬新加坡 10",
         "🇸🇬[www.v2nodes.com] vless-SG-1... #1",
         "zhuhai.uk 🇸🇬新加坡 01 #3",
@@ -10086,9 +10086,9 @@
       }
     },
     {
-      "tag": "🇯🇵【亚洲】新加坡02丨直连",
+      "tag": "🇯🇵【亚洲】新加坡02丨Trojan",
       "type": "trojan",
-      "server": "13.213.9.104",
+      "server": "13.250.3.212",
       "server_port": 443,
       "password": "e45c8289-54d3-431f-9510-4bc14636862e",
       "tls": {
@@ -14716,6 +14716,25 @@
       }
     },
     {
+      "tag": "新加坡02[CloudFlare]0.1x",
+      "type": "vless",
+      "server": "sg02.cf.sh-cloudflare.sbs",
+      "server_port": 8443,
+      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "sg02.cdn00.top"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/shanhai/sg02",
+        "headers": {
+          "Host": "sg02.cdn00.top"
+        }
+      }
+    },
+    {
       "tag": "新加坡01[国际]",
       "type": "vless",
       "server": "sg001.dw.sh-cloudflare.sbs",
@@ -14747,24 +14766,6 @@
           "enabled": true,
           "public_key": "lqdXPtmlK9emOPzmvYD6XoWrT6laiRRXglFz0VMVCFc",
           "short_id": ""
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
-      "tag": "新加坡02[国际]",
-      "type": "vless",
-      "server": "sg002.dw.sh-cloudflare.sbs",
-      "server_port": 27701,
-      "uuid": "b0651b2b-9e49-490e-9581-14d0ae09fe1e",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cdn-dynmedia-1.microsoft.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "TkOPsPd3bzmkxXUHJ1RoAQow1h6JCjGBt0tXfk2d1UQ",
-          "short_id": "de3534c9"
         }
       },
       "flow": "xtls-rprx-vision"

@@ -6638,7 +6638,7 @@ proxies:
     udp: true
   - name: "🇯🇵【亚洲】日本01丨Vless"
     type: "vless"
-    server: "43.206.116.108"
+    server: "13.114.47.211"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true

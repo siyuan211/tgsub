@@ -1998,6 +1998,8 @@ trojan://c48qMRRfLJ3kwD4P_XpgfIq6@3x-sub.linzhonghong.com:443?security=tls&type=
 trojan://e45c8289-54d3-431f-9510-4bc14636862e@aws-jp02v4.52pokemon66.cc:443?sni=www.bing.com&allowInsecure=1#%E5%89%A9%E4%BD%99%E6%B5%81%E9%87%8F%EF%BC%9A0
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?encryption=none&type=tcp&fp=chrome#%F0%9F%9A%A7%20Subscription%20limited
 vless://25f86cb1-2140-4085-abcb-c3a0ea7a4be0@ov-france1.09vpn.com:80?sni=ov-france1.09vpn.com&type=ws&host=ov-france1.09vpn.com&path=/vless/#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20vless-%20%234
+vless://bd9c2c01-1de3-4e6d-af48-aabcb0e15b02@guessable-turnpikes.cdn-content.com:443?encryption=none&security=tls&sni=guessable-turnpikes.cdn-content.com&type=ws&fp=chrome#Kansas%20City%20via%20CDN%201
+vless://bd9c2c01-1de3-4e6d-af48-aabcb0e15b02@anecdotal-part.video-streams.org:443?encryption=none&security=tls&sni=anecdotal-part.video-streams.org&type=ws&fp=chrome#Kansas%20City%20via%20CDN%202
 vless://0a4f1c90-a632-4c69-a8f1-9ebf9acaae71@3x-sub.linzhonghong.com:443?encryption=none&security=tls&type=ws&path=%2Fws7f3k9x2q8m#vps-vless-ws-cf
 vless://7335723e-8a3e-450e-a192-8c6164c10b97@187.55.160.179:443?sni=alder-fen.cdn.cachefleet.com&type=grpc&serviceName=lqf494l6wg00q71y&fp=qq&security=tls#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20vless-%20%231
 vless://7335723e-8a3e-450e-a192-8c6164c10b97@187.55.160.179:443?sni=alder-fen.cdn.cachefleet.com&type=grpc&serviceName=lqf494l6wg00q71y&fp=qq&security=tls#%F0%9F%8F%B3%5Bwww.v2nodes.com%5D%20vless-%20%233

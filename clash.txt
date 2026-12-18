@@ -17369,6 +17369,32 @@ proxies:
       path: "/vless/"
       headers:
         Host: "ov-france1.09vpn.com"
+  - name: "Kansas City via CDN 1"
+    type: "vless"
+    server: "guessable-turnpikes.cdn-content.com"
+    port: 443
+    network: "ws"
+    udp: true
+    uuid: "bd9c2c01-1de3-4e6d-af48-aabcb0e15b02"
+    packet-encoding: "xudp"
+    tls: true
+    servername: "guessable-turnpikes.cdn-content.com"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
+  - name: "Kansas City via CDN 2"
+    type: "vless"
+    server: "anecdotal-part.video-streams.org"
+    port: 443
+    network: "ws"
+    udp: true
+    uuid: "bd9c2c01-1de3-4e6d-af48-aabcb0e15b02"
+    packet-encoding: "xudp"
+    tls: true
+    servername: "anecdotal-part.video-streams.org"
+    client-fingerprint: "chrome"
+    ws-opts:
+      path: "/"
   - name: "vps-vless-ws-cf"
     type: "vless"
     server: "3x-sub.linzhonghong.com"

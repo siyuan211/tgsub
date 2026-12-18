@@ -1996,6 +1996,8 @@
         "剩余流量：0",
         "🚧 Subscription limited",
         "🏳[www.v2nodes.com] vless- #4",
+        "Kansas City via CDN 1",
+        "Kansas City via CDN 2",
         "vps-vless-ws-cf",
         "🏳[www.v2nodes.com] vless- #1",
         "🏳[www.v2nodes.com] vless- #3",
@@ -25544,6 +25546,38 @@
         "headers": {
           "Host": "ov-france1.09vpn.com"
         }
+      }
+    },
+    {
+      "tag": "Kansas City via CDN 1",
+      "type": "vless",
+      "server": "guessable-turnpikes.cdn-content.com",
+      "server_port": 443,
+      "uuid": "bd9c2c01-1de3-4e6d-af48-aabcb0e15b02",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "guessable-turnpikes.cdn-content.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "tag": "Kansas City via CDN 2",
+      "type": "vless",
+      "server": "anecdotal-part.video-streams.org",
+      "server_port": 443,
+      "uuid": "bd9c2c01-1de3-4e6d-af48-aabcb0e15b02",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "anecdotal-part.video-streams.org"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
       }
     },
     {

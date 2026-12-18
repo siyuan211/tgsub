@@ -6,45 +6,22 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: "台湾4|@ripaojiedian"
-    type: "vmess"
-    server: "136.176.200.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-    client-fingerprint: "chrome"
   - name: "日本6|@ripaojiedian"
     type: "vmess"
-    server: "163.8.44.8"
-    port: 1270
+    server: "82.47.148.33"
+    port: 11371
     uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
     alterId: 0
     cipher: "auto"
     tls: true
     servername: "xmfhlpy.com"
-    client-fingerprint: "chrome"
-  - name: "香港3|@ripaojiedian"
-    type: "vmess"
-    server: "87.83.171.8"
-    port: 1270
-    uuid: "5c040f1d-45db-43bd-8d46-e4950e433735"
-    alterId: 0
-    cipher: "auto"
-    tls: true
-    servername: "xmfhlpy.com"
-    client-fingerprint: "chrome"
 
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - DIRECT
-      - "台湾4|@ripaojiedian"
       - "日本6|@ripaojiedian"
-      - "香港3|@ripaojiedian"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

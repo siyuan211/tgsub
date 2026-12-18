@@ -6,40 +6,32 @@ log-level: info
 ipv6: false
 
 proxies:
-  - name: "Kansas City via CDN 1"
+  - name: "🚧 Subscription limited"
     type: "vless"
-    server: "guessable-turnpikes.cdn-content.com"
-    port: 443
-    network: "ws"
+    server: "0.0.0.0"
+    port: 1
+    network: "tcp"
     udp: true
-    uuid: "bd9c2c01-1de3-4e6d-af48-aabcb0e15b02"
+    uuid: "00000000-0000-0000-0000-000000000000"
     packet-encoding: "xudp"
-    tls: true
-    servername: "guessable-turnpikes.cdn-content.com"
     client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
-  - name: "Kansas City via CDN 2"
+  - name: "Contact support"
     type: "vless"
-    server: "anecdotal-part.video-streams.org"
-    port: 443
-    network: "ws"
+    server: "0.0.0.0"
+    port: 1
+    network: "tcp"
     udp: true
-    uuid: "bd9c2c01-1de3-4e6d-af48-aabcb0e15b02"
+    uuid: "00000000-0000-0000-0000-000000000000"
     packet-encoding: "xudp"
-    tls: true
-    servername: "anecdotal-part.video-streams.org"
     client-fingerprint: "chrome"
-    ws-opts:
-      path: "/"
 
 proxy-groups:
   - name: PROXY
     type: select
     proxies:
       - DIRECT
-      - "Kansas City via CDN 1"
-      - "Kansas City via CDN 2"
+      - "🚧 Subscription limited"
+      - "Contact support"
 
 rules:
   - GEOIP,LAN,DIRECT,no-resolve

@@ -5954,7 +5954,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "209.9.200.64"
+    server: "209.9.200.65"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -11498,7 +11498,7 @@ proxies:
     flow: "xtls-rprx-vision"
   - name: "🇸🇬 【亚洲】新加坡01丨Vless"
     type: "vless"
-    server: "47.130.151.143"
+    server: "54.169.177.214"
     port: 443
     uuid: "e45c8289-54d3-431f-9510-4bc14636862e"
     udp: true
@@ -12496,7 +12496,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇺🇸【北美洲】美国02原生丨直连【2x】"
-    server: "172.233.131.218"
+    server: "172.236.231.131"
     port: 20000
     udp: true
     skip-cert-verify: true

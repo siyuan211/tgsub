@@ -508,7 +508,7 @@ zhuhai.uk 🇬🇧英国 04,vmess,r5g9m.xiaoyan.io,16645,method=none,password=40
 zhuhai.uk 🇬🇧英国 05,vmess,b3z1a.xiaoyan.io,16645,method=none,password=40c97604-fae8-42cb-9c65-032432047f87,transport=ws,path=/,host=52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
 zhuhai.uk 🇬🇷希腊 01,hysteria2,128.254.186.190,13337,password=900c8c92-1979-4c7c-8f2f-63e87d53d8fe,tls-name=mother-earth.fyi
 🇭🇰【亚洲】香港02丨直连,hysteria2,42.200.176.196,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.78778m.cn
-🇭🇰【亚洲】香港03丨直连,hysteria2,209.9.200.64,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.78778m.cn
+🇭🇰【亚洲】香港03丨直连,hysteria2,209.9.200.65,443,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.78778m.cn
 🇭🇰【亚洲】香港01丨直连,hysteria2,42.200.231.41,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.78778m.cn
 zhuhai.uk 🇭🇰香港 04,socks5,61.142.113.42,6666,,
 zhuhai.uk 🇭🇰香港 01,socks5,47.242.19.215,8899,admin,admin
@@ -1032,7 +1032,7 @@ zhuhai.uk 🇺🇸美国 02,hysteria2,173.249.207.119,443,password=eed27b90bb03e
 zhuhai.uk 🇺🇸美国 04,hysteria2,176.122.147.114,443,password=bwh-hy2-9f4a7c2e8b1d6053,tls-name=mingabc.duckdns.org
 🇺🇸139909 | ⚡️Telegram = t.me/S...,hysteria2,54.213.89.22,443,password=qQe1z5kU8kN6SlKnDt9Ru3Qp,tls-name=vk.com
 🇺🇸【北美洲】美国01原生丨直连【2x】,hysteria2,172.235.33.118,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=bing.com
-🇺🇸【北美洲】美国02原生丨直连【2x】,hysteria2,172.233.131.218,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
+🇺🇸【北美洲】美国02原生丨直连【2x】,hysteria2,172.236.231.131,20000,password=e45c8289-54d3-431f-9510-4bc14636862e,tls-name=www.bing.com
 zhuhai.uk 🇺🇸美国 10,hysteria2,asb.arlozhang.qzz.io,34473,password=d088405a-7e24-48c7-851d-5a4b48aa9e2e,tls-name=asb.arlozhang.qzz.io
 zhuhai.uk 🇺🇸美国 09,socks5,disp.oxylabs.io,8001,user-disp_7bfce1e5,Elysia20009=
 zhuhai.uk 🇺🇸美国 08,socks5,183.60.148.6,20000,,

@@ -509,7 +509,7 @@ zhuhai.uk 🇬🇧英国 05 = vmess, b3z1a.xiaoyan.io, 16645, username=40c97604-
 zhuhai.uk 🇬🇷希腊 01 = hysteria2, 128.254.186.190, 13337, password=900c8c92-1979-4c7c-8f2f-63e87d53d8fe, sni=mother-earth.fyi, skip-cert-verify=true
 🇭🇰【亚洲】香港02丨直连 = hysteria2, 209.9.200.66, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
 🇭🇰【亚洲】香港03丨直连 = hysteria2, 209.9.200.65, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
-🇭🇰【亚洲】香港01丨直连 = hysteria2, 42.200.231.41, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
+🇭🇰【亚洲】香港01丨直连 = hysteria2, 209.9.200.67, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
 zhuhai.uk 🇭🇰香港 04 = socks5, 61.142.113.42, 6666
 zhuhai.uk 🇭🇰香港 01 = socks5, 47.242.19.215, 8899, admin, admin
 zhuhai.uk 🇭🇰香港 05 = socks5, 183.60.148.6, 20000

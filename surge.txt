@@ -528,7 +528,7 @@ zhuhai.uk 🇬🇧英国 04 = vmess, r5g9m.xiaoyan.io, 16645, username=40c97604-
 zhuhai.uk 🇬🇧英国 05 = vmess, b3z1a.xiaoyan.io, 16645, username=40c97604-fae8-42cb-9c65-032432047f87, ws=true, ws-path=/, ws-headers=Host:52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
 zhuhai.uk 🇬🇷希腊 01 = hysteria2, 128.254.186.190, 13337, password=900c8c92-1979-4c7c-8f2f-63e87d53d8fe, sni=mother-earth.fyi, skip-cert-verify=true
 🇭🇰【亚洲】香港02丨直连 = hysteria2, 42.200.231.42, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
-🇭🇰【亚洲】香港03丨直连 = hysteria2, 42.200.177.178, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
+🇭🇰【亚洲】香港03丨直连 = hysteria2, 42.200.173.93, 443, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
 🇭🇰【亚洲】香港01丨直连 = hysteria2, 42.200.231.41, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.78778m.cn, skip-cert-verify=true
 zhuhai.uk 🇭🇰香港 04 = socks5, 61.142.113.42, 6666
 zhuhai.uk 🇭🇰香港 01 = socks5, 47.242.19.215, 8899, admin, admin
@@ -936,8 +936,8 @@ zhuhai.uk 🇸🇪瑞典 162 = vmess, 45.159.13.6, 11371, username=5c040f1d-45db
 🇸🇪 瑞典 | SWE 2 = vmess, 151.247.88.33, 11371, username=5c040f1d-45db-43bd-8d46-e4950e433735, tls=true, sni=xmfhlpy.com
 🇸🇪 瑞典 | SWE 2 = vmess, 151.247.88.33, 11371, username=5c040f1d-45db-43bd-8d46-e4950e433735, tls=true, sni=xmfhlpy.com
 🇸🇬 16@exclavevpn = hysteria2, 66.42.62.253, 443, password=lcukeQcjj91y5esgo4RzHjczY4Dv4UJy, sni=www.cloudflare.com, skip-cert-verify=true
-🇸🇬【亚洲】新加坡01丨直连 = hysteria2, 139.162.63.240, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
-🇸🇬【亚洲】新加坡02丨直连 = hysteria2, 139.162.31.100, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇸🇬【亚洲】新加坡01丨直连 = hysteria2, 172.104.187.192, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
+🇸🇬【亚洲】新加坡02丨直连 = hysteria2, 172.104.48.9, 20000, password=e45c8289-54d3-431f-9510-4bc14636862e, sni=www.bing.com, skip-cert-verify=true
 zhuhai.uk 🇸🇬新加坡 01 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a
 zhuhai.uk 🇸🇬新加坡 02 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a
 zhuhai.uk 🇸🇬新加坡 03 = socks5, 66.80.2.252, 62000, usereb7d, c0a34a

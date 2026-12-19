@@ -63,7 +63,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港02丨直连"
-    server: "42.200.231.42"
+    server: "42.200.176.196"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -71,7 +71,7 @@ proxies:
     type: "hysteria2"
     password: "e45c8289-54d3-431f-9510-4bc14636862e"
   - name: "🇭🇰【亚洲】香港03丨直连"
-    server: "42.200.173.93"
+    server: "209.9.200.64"
     port: 443
     udp: true
     skip-cert-verify: true
@@ -141,7 +141,7 @@ proxies:
     sni: "m.sinsangmarket.kr"
     skip-cert-verify: true
   - name: "🇺🇸【北美洲】美国01原生丨直连【2x】"
-    server: "172.233.141.88"
+    server: "172.235.33.118"
     port: 20000
     udp: true
     skip-cert-verify: true

@@ -5946,7 +5946,7 @@ proxies:
     udp: true
     sni: "atlhk1.jueduibupao.top"
   - name: "🇭🇰【亚洲】香港02丨直连"
-    server: "42.200.176.196"
+    server: "209.9.200.66"
     port: 443
     udp: true
     skip-cert-verify: true
